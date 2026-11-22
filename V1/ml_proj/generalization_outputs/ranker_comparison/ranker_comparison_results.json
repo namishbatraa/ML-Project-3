@@ -1,0 +1,1047 @@
+{
+  "fingerprint": "3ee0a02e5a489eccff5e882d95fcf9c473ad124c2c42ca85787c0b67f27f29a7",
+  "species": {
+    "hyena": {
+      "development": {
+        "120067": {
+          "seed": 120067,
+          "mode": "random",
+          "metrics": {
+            "mlp_000": {
+              "map5": 0.8670054200542004,
+              "known_map5": 0.8377804487179487,
+              "unseen_map5": 0.9047619047619047,
+              "identity_macro_map5": 0.788881256570657,
+              "rare_gallery_1_or_2_map5": 0.5808823529411765,
+              "without_same_view_map5": 0.5719512195121951,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.8790464743589743
+            },
+            "mlp_025": {
+              "map5": 0.8731933152664861,
+              "known_map5": 0.8463541666666667,
+              "unseen_map5": 0.9078674948240165,
+              "identity_macro_map5": 0.8011153379426693,
+              "rare_gallery_1_or_2_map5": 0.6039215686274509,
+              "without_same_view_map5": 0.6134146341463415,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.8922676282051282
+            },
+            "mlp_050": {
+              "map5": 0.8752258355916892,
+              "known_map5": 0.8475560897435899,
+              "unseen_map5": 0.9109730848861283,
+              "identity_macro_map5": 0.8028696742392173,
+              "rare_gallery_1_or_2_map5": 0.6147058823529411,
+              "without_same_view_map5": 0.6195121951219512,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.9009214743589743
+            },
+            "mlp_075": {
+              "map5": 0.8748870822041553,
+              "known_map5": 0.8461538461538461,
+              "unseen_map5": 0.9120082815734989,
+              "identity_macro_map5": 0.8009969037279212,
+              "rare_gallery_1_or_2_map5": 0.6186274509803921,
+              "without_same_view_map5": 0.6276422764227643,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.9012419871794871
+            },
+            "mlp_100": {
+              "map5": 0.8757904245709124,
+              "known_map5": 0.8469551282051283,
+              "unseen_map5": 0.9130434782608695,
+              "identity_macro_map5": 0.8032090912849363,
+              "rare_gallery_1_or_2_map5": 0.6333333333333333,
+              "without_same_view_map5": 0.6398373983739838,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.899238782051282
+            },
+            "metric_reference": {
+              "map5": 0.8756549232158989,
+              "known_map5": 0.8358974358974359,
+              "unseen_map5": 0.9270186335403726,
+              "identity_macro_map5": 0.782684334630572,
+              "rare_gallery_1_or_2_map5": 0.5441176470588235,
+              "without_same_view_map5": 0.5203252032520325,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1435021792043121,
+              "conditional_known_map5": 0.8884214743589743
+            }
+          },
+          "mlp": {
+            "best_epoch": 17,
+            "epochs_run": 22,
+            "stopping_cross_entropy": [
+              1.288823127746582,
+              1.1537643671035767,
+              1.1120615005493164,
+              1.1248656511306763,
+              1.0914477109909058,
+              1.0893402099609375,
+              1.0831435918807983,
+              1.0883580446243286,
+              1.0915091037750244,
+              1.077478289604187,
+              1.065019965171814,
+              1.0700867176055908,
+              1.0572853088378906,
+              1.0659631490707397,
+              1.0605388879776,
+              1.0620002746582031,
+              1.0532413721084595,
+              1.0556087493896484,
+              1.0571192502975464,
+              1.0630829334259033,
+              1.053983449935913,
+              1.0560382604599
+            ],
+            "parameters": 4289,
+            "fitting_identities": 123,
+            "stopping_identities": 31,
+            "activation": "relu",
+            "hidden_initialization": "He normal",
+            "head_initialization": "normal std=1/sqrt(fan_in)",
+            "identity_weight_exponent": 0.25,
+            "stopping_active_fraction_hidden1": 0.49515625966235854,
+            "stopping_active_fraction_hidden2": 0.4110831117432441,
+            "stopping_dead_units_hidden1": 0,
+            "stopping_dead_units_hidden2": 0
+          },
+          "paired_identity_bootstrap_vs_gb_95": {
+            "mlp_025": [
+              0.0030462358751265424,
+              0.01009674947835159
+            ],
+            "mlp_050": [
+              0.0032359999097496196,
+              0.0129439183358314
+            ],
+            "mlp_075": [
+              0.002101592184226412,
+              0.013724044633527393
+            ],
+            "mlp_100": [
+              0.0028746324749845875,
+              0.015154510218463701
+            ]
+          },
+          "paired_query_comparison": {
+            "mlp_000": {
+              "wins_vs_gb": 0,
+              "losses_vs_gb": 0
+            },
+            "mlp_025": {
+              "wins_vs_gb": 20,
+              "losses_vs_gb": 3
+            },
+            "mlp_050": {
+              "wins_vs_gb": 27,
+              "losses_vs_gb": 5
+            },
+            "mlp_075": {
+              "wins_vs_gb": 30,
+              "losses_vs_gb": 10
+            },
+            "mlp_100": {
+              "wins_vs_gb": 33,
+              "losses_vs_gb": 14
+            }
+          },
+          "novelty_detector": "same HGB detector for every identity ranker"
+        },
+        "120071": {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics": {
+            "mlp_000": {
+              "map5": 0.8437810945273632,
+              "known_map5": 0.7197123519458545,
+              "unseen_map5": 0.9630081300813009,
+              "identity_macro_map5": 0.7235022297503187,
+              "rare_gallery_1_or_2_map5": 0.5655172413793103,
+              "without_same_view_map5": 0.42014925373134326,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8266074450084603
+            },
+            "mlp_025": {
+              "map5": 0.8475124378109454,
+              "known_map5": 0.727326565143824,
+              "unseen_map5": 0.9630081300813009,
+              "identity_macro_map5": 0.7305561432697495,
+              "rare_gallery_1_or_2_map5": 0.5810344827586206,
+              "without_same_view_map5": 0.4587064676616915,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8428510998307953
+            },
+            "mlp_050": {
+              "map5": 0.851679104477612,
+              "known_map5": 0.7341370558375635,
+              "unseen_map5": 0.9646341463414634,
+              "identity_macro_map5": 0.7386345700427577,
+              "rare_gallery_1_or_2_map5": 0.5942528735632183,
+              "without_same_view_map5": 0.4810945273631841,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8545262267343485
+            },
+            "mlp_075": {
+              "map5": 0.8508291873963515,
+              "known_map5": 0.7324027072758037,
+              "unseen_map5": 0.9646341463414634,
+              "identity_macro_map5": 0.7416564377936894,
+              "rare_gallery_1_or_2_map5": 0.6051724137931034,
+              "without_same_view_map5": 0.47661691542288553,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8543570219966159
+            },
+            "mlp_100": {
+              "map5": 0.8512852404643451,
+              "known_map5": 0.7333333333333334,
+              "unseen_map5": 0.9646341463414634,
+              "identity_macro_map5": 0.7438380000737739,
+              "rare_gallery_1_or_2_map5": 0.6080459770114942,
+              "without_same_view_map5": 0.47960199004975124,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8549915397631134
+            },
+            "metric_reference": {
+              "map5": 0.8383913764510779,
+              "known_map5": 0.7065989847715736,
+              "unseen_map5": 0.965040650406504,
+              "identity_macro_map5": 0.7159702151493388,
+              "rare_gallery_1_or_2_map5": 0.5574712643678161,
+              "without_same_view_map5": 0.3798507462686567,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1497937762491878,
+              "conditional_known_map5": 0.8257191201353639
+            }
+          },
+          "mlp": {
+            "best_epoch": 11,
+            "epochs_run": 16,
+            "stopping_cross_entropy": [
+              1.1103512048721313,
+              0.9746363162994385,
+              0.9483039379119873,
+              0.9487138986587524,
+              0.9554182887077332,
+              0.9589550495147705,
+              0.9558035731315613,
+              0.9451645016670227,
+              0.953726589679718,
+              0.9458677768707275,
+              0.9411342144012451,
+              0.9488531351089478,
+              0.9435691833496094,
+              0.9473731517791748,
+              0.9466027021408081,
+              0.9417826533317566
+            ],
+            "parameters": 4289,
+            "fitting_identities": 125,
+            "stopping_identities": 31,
+            "activation": "relu",
+            "hidden_initialization": "He normal",
+            "head_initialization": "normal std=1/sqrt(fan_in)",
+            "identity_weight_exponent": 0.25,
+            "stopping_active_fraction_hidden1": 0.5022502702631441,
+            "stopping_active_fraction_hidden2": 0.4265296234772979,
+            "stopping_dead_units_hidden1": 0,
+            "stopping_dead_units_hidden2": 0
+          },
+          "paired_identity_bootstrap_vs_gb_95": {
+            "mlp_025": [
+              -5.8017998866213006e-05,
+              0.008535957947615578
+            ],
+            "mlp_050": [
+              0.0028626050420168065,
+              0.014267561139884716
+            ],
+            "mlp_075": [
+              0.0011887591575091582,
+              0.013758415646960535
+            ],
+            "mlp_100": [
+              0.0014954572098475963,
+              0.014745943680818566
+            ]
+          },
+          "paired_query_comparison": {
+            "mlp_000": {
+              "wins_vs_gb": 0,
+              "losses_vs_gb": 0
+            },
+            "mlp_025": {
+              "wins_vs_gb": 15,
+              "losses_vs_gb": 3
+            },
+            "mlp_050": {
+              "wins_vs_gb": 28,
+              "losses_vs_gb": 4
+            },
+            "mlp_075": {
+              "wins_vs_gb": 31,
+              "losses_vs_gb": 12
+            },
+            "mlp_100": {
+              "wins_vs_gb": 34,
+              "losses_vs_gb": 14
+            }
+          },
+          "novelty_detector": "same HGB detector for every identity ranker"
+        }
+      },
+      "selection": {
+        "mlp_weight": 1.0,
+        "gb_weight": 0.0,
+        "selected_method": "MLP only",
+        "development_mean_map5": {
+          "mlp_000": 0.8553932572907819,
+          "mlp_025": 0.8603528765387158,
+          "mlp_050": 0.8634524700346506,
+          "mlp_075": 0.8628581348002534,
+          "mlp_100": 0.8635378325176287
+        },
+        "metric_reference_mean_map5": 0.8570231498334884,
+        "development_supported": true,
+        "blend_gain_over_best_single": 0.0,
+        "simplicity_tolerance": 0.001,
+        "selection_uses_confirmation": false
+      },
+      "confirmation": {
+        "seed": 120079,
+        "mode": "view",
+        "metrics": {
+          "mlp_000": {
+            "map5": 0.6704836131095124,
+            "known_map5": 0.45039855072463764,
+            "unseen_map5": 0.9411764705882353,
+            "identity_macro_map5": 0.5190095676600546,
+            "rare_gallery_1_or_2_map5": 0.26452599388379205,
+            "without_same_view_map5": 0.4404074074074074,
+            "queries": 834,
+            "known_queries": 460,
+            "unseen_queries": 374,
+            "gallery_identities": 164,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2772249257539428,
+            "conditional_known_map5": 0.5797463768115942
+          },
+          "mlp_050": {
+            "map5": 0.6818745003996803,
+            "known_map5": 0.47105072463768116,
+            "unseen_map5": 0.9411764705882353,
+            "identity_macro_map5": 0.5348689076804383,
+            "rare_gallery_1_or_2_map5": 0.281651376146789,
+            "without_same_view_map5": 0.46151851851851855,
+            "queries": 834,
+            "known_queries": 460,
+            "unseen_queries": 374,
+            "gallery_identities": 164,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2772249257539428,
+            "conditional_known_map5": 0.6108695652173913
+          },
+          "mlp_100": {
+            "map5": 0.6842925659472421,
+            "known_map5": 0.47471014492753616,
+            "unseen_map5": 0.9420677361853832,
+            "identity_macro_map5": 0.535423251805327,
+            "rare_gallery_1_or_2_map5": 0.28837920489296637,
+            "without_same_view_map5": 0.4652592592592592,
+            "queries": 834,
+            "known_queries": 460,
+            "unseen_queries": 374,
+            "gallery_identities": 164,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2772249257539428,
+            "conditional_known_map5": 0.6202898550724638
+          },
+          "metric_reference": {
+            "map5": 0.6571143085531574,
+            "known_map5": 0.42778985507246375,
+            "unseen_map5": 0.9391711229946524,
+            "identity_macro_map5": 0.5043629390317476,
+            "rare_gallery_1_or_2_map5": 0.24480122324159018,
+            "without_same_view_map5": 0.4172962962962963,
+            "queries": 834,
+            "known_queries": 460,
+            "unseen_queries": 374,
+            "gallery_identities": 164,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2772249257539428,
+            "conditional_known_map5": 0.5471739130434783
+          }
+        },
+        "mlp": {
+          "best_epoch": 11,
+          "epochs_run": 16,
+          "stopping_cross_entropy": [
+            0.9348824620246887,
+            0.8040064573287964,
+            0.7893668413162231,
+            0.7770724296569824,
+            0.7730148434638977,
+            0.7770346403121948,
+            0.763422429561615,
+            0.7647126317024231,
+            0.7635778188705444,
+            0.7616750001907349,
+            0.7573838829994202,
+            0.7729432582855225,
+            0.7674818634986877,
+            0.7646239399909973,
+            0.7672318816184998,
+            0.770693838596344
+          ],
+          "parameters": 4289,
+          "fitting_identities": 112,
+          "stopping_identities": 28,
+          "activation": "relu",
+          "hidden_initialization": "He normal",
+          "head_initialization": "normal std=1/sqrt(fan_in)",
+          "identity_weight_exponent": 0.25,
+          "stopping_active_fraction_hidden1": 0.4855346085802742,
+          "stopping_active_fraction_hidden2": 0.4392691287041132,
+          "stopping_dead_units_hidden1": 0,
+          "stopping_dead_units_hidden2": 0
+        },
+        "paired_identity_bootstrap_vs_gb_95": {
+          "mlp_050": [
+            0.0053170467542369955,
+            0.017969155283317884
+          ],
+          "mlp_100": [
+            0.00578581150900668,
+            0.02270625292066574
+          ]
+        },
+        "paired_query_comparison": {
+          "mlp_000": {
+            "wins_vs_gb": 0,
+            "losses_vs_gb": 0
+          },
+          "mlp_050": {
+            "wins_vs_gb": 55,
+            "losses_vs_gb": 17
+          },
+          "mlp_100": {
+            "wins_vs_gb": 73,
+            "losses_vs_gb": 31
+          }
+        },
+        "novelty_detector": "same HGB detector for every identity ranker"
+      },
+      "acceptance": {
+        "confirmed": true,
+        "checks": {
+          "development_supported": true,
+          "overall": true,
+          "known_map5": true,
+          "unseen_map5": true
+        },
+        "selected_confirmation_metrics": {
+          "map5": 0.6842925659472421,
+          "known_map5": 0.47471014492753616,
+          "unseen_map5": 0.9420677361853832,
+          "identity_macro_map5": 0.535423251805327,
+          "rare_gallery_1_or_2_map5": 0.28837920489296637,
+          "without_same_view_map5": 0.4652592592592592,
+          "queries": 834,
+          "known_queries": 460,
+          "unseen_queries": 374,
+          "gallery_identities": 164,
+          "candidate_coverage_known": 1.0,
+          "novelty_brier": 0.2772249257539428,
+          "conditional_known_map5": 0.6202898550724638
+        },
+        "note": "Failure rejects the locked choice; another weight is not selected on confirmation."
+      }
+    },
+    "leopard": {
+      "development": {
+        "120067": {
+          "seed": 120067,
+          "mode": "random",
+          "metrics": {
+            "mlp_000": {
+              "map5": 0.9129257641921399,
+              "known_map5": 0.8347581179589132,
+              "unseen_map5": 0.9741692627206647,
+              "identity_macro_map5": 0.677082638835052,
+              "rare_gallery_1_or_2_map5": 0.2804597701149425,
+              "without_same_view_map5": 0.3067656765676568,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8724320742213386
+            },
+            "mlp_025": {
+              "map5": 0.915443959243086,
+              "known_map5": 0.8406560636182903,
+              "unseen_map5": 0.9740394600207684,
+              "identity_macro_map5": 0.68829195352203,
+              "rare_gallery_1_or_2_map5": 0.29865900383141764,
+              "without_same_view_map5": 0.3305280528052805,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8816766070245196
+            },
+            "mlp_050": {
+              "map5": 0.9170596797671033,
+              "known_map5": 0.844002650762094,
+              "unseen_map5": 0.9742990654205608,
+              "identity_macro_map5": 0.6956303705395036,
+              "rare_gallery_1_or_2_map5": 0.3201149425287356,
+              "without_same_view_map5": 0.35033003300330035,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8860337972166998
+            },
+            "mlp_075": {
+              "map5": 0.9163828238719067,
+              "known_map5": 0.8456096752816434,
+              "unseen_map5": 0.9718328141225339,
+              "identity_macro_map5": 0.695599058630663,
+              "rare_gallery_1_or_2_map5": 0.3210727969348659,
+              "without_same_view_map5": 0.35115511551155115,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8867793240556661
+            },
+            "mlp_100": {
+              "map5": 0.9151382823871906,
+              "known_map5": 0.8436878727634195,
+              "unseen_map5": 0.9711188992731048,
+              "identity_macro_map5": 0.6928025247281655,
+              "rare_gallery_1_or_2_map5": 0.3170498084291188,
+              "without_same_view_map5": 0.3531353135313532,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8858515573227302
+            },
+            "metric_reference": {
+              "map5": 0.9120014556040758,
+              "known_map5": 0.8329854208084825,
+              "unseen_map5": 0.9739096573208723,
+              "identity_macro_map5": 0.6885017649659185,
+              "rare_gallery_1_or_2_map5": 0.30536398467432946,
+              "without_same_view_map5": 0.2962046204620462,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10289282491620584,
+              "conditional_known_map5": 0.8778992710404242
+            }
+          },
+          "mlp": {
+            "best_epoch": 12,
+            "epochs_run": 17,
+            "stopping_cross_entropy": [
+              1.5823004245758057,
+              1.5243687629699707,
+              1.5006680488586426,
+              1.4893262386322021,
+              1.4716455936431885,
+              1.4192161560058594,
+              1.425104022026062,
+              1.417343020439148,
+              1.4027466773986816,
+              1.4213898181915283,
+              1.407850742340088,
+              1.3799707889556885,
+              1.3902325630187988,
+              1.408943772315979,
+              1.42790949344635,
+              1.3983137607574463,
+              1.3942642211914062
+            ],
+            "parameters": 4289,
+            "fitting_identities": 122,
+            "stopping_identities": 31,
+            "activation": "relu",
+            "hidden_initialization": "He normal",
+            "head_initialization": "normal std=1/sqrt(fan_in)",
+            "identity_weight_exponent": 0.25,
+            "stopping_active_fraction_hidden1": 0.48596816714827185,
+            "stopping_active_fraction_hidden2": 0.4102513885240365,
+            "stopping_dead_units_hidden1": 0,
+            "stopping_dead_units_hidden2": 0
+          },
+          "paired_identity_bootstrap_vs_gb_95": {
+            "mlp_025": [
+              0.0008632865158409922,
+              0.005177188428210227
+            ],
+            "mlp_050": [
+              0.0020070893399601443,
+              0.007614090448996858
+            ],
+            "mlp_075": [
+              0.000600164764881784,
+              0.007894576894399711
+            ],
+            "mlp_100": [
+              -0.0005977477558683943,
+              0.006528068197289838
+            ]
+          },
+          "paired_query_comparison": {
+            "mlp_000": {
+              "wins_vs_gb": 0,
+              "losses_vs_gb": 0
+            },
+            "mlp_025": {
+              "wins_vs_gb": 29,
+              "losses_vs_gb": 11
+            },
+            "mlp_050": {
+              "wins_vs_gb": 43,
+              "losses_vs_gb": 16
+            },
+            "mlp_075": {
+              "wins_vs_gb": 45,
+              "losses_vs_gb": 28
+            },
+            "mlp_100": {
+              "wins_vs_gb": 48,
+              "losses_vs_gb": 36
+            }
+          },
+          "novelty_detector": "same HGB detector for every identity ranker"
+        },
+        "120071": {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics": {
+            "mlp_000": {
+              "map5": 0.8615590166437624,
+              "known_map5": 0.7638273981392365,
+              "unseen_map5": 0.9503205128205127,
+              "identity_macro_map5": 0.6490935180365741,
+              "rare_gallery_1_or_2_map5": 0.28115079365079365,
+              "without_same_view_map5": 0.29825396825396827,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.822698107154315
+            },
+            "mlp_025": {
+              "map5": 0.8634218964727439,
+              "known_map5": 0.7706288097529677,
+              "unseen_map5": 0.9476981351981351,
+              "identity_macro_map5": 0.662888051095062,
+              "rare_gallery_1_or_2_map5": 0.29464285714285715,
+              "without_same_view_map5": 0.33730158730158727,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.8399422521655439
+            },
+            "mlp_050": {
+              "map5": 0.8626736906397924,
+              "known_map5": 0.7728264356753288,
+              "unseen_map5": 0.9442744755244755,
+              "identity_macro_map5": 0.6684480765589499,
+              "rare_gallery_1_or_2_map5": 0.3142857142857143,
+              "without_same_view_map5": 0.359047619047619,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.8450593519409688
+            },
+            "mlp_075": {
+              "map5": 0.8614903038631851,
+              "known_map5": 0.7732274623034969,
+              "unseen_map5": 0.9416520979020979,
+              "identity_macro_map5": 0.6698749381441739,
+              "rare_gallery_1_or_2_map5": 0.31984126984126987,
+              "without_same_view_map5": 0.3755555555555556,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.8447866538338146
+            },
+            "mlp_100": {
+              "map5": 0.8574896930829135,
+              "known_map5": 0.7699550850176452,
+              "unseen_map5": 0.9369900932400931,
+              "identity_macro_map5": 0.669781173660678,
+              "rare_gallery_1_or_2_map5": 0.32996031746031745,
+              "without_same_view_map5": 0.38682539682539674,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.8407603464870068
+            },
+            "metric_reference": {
+              "map5": 0.8427927927927927,
+              "known_map5": 0.7279274943856272,
+              "unseen_map5": 0.9471153846153846,
+              "identity_macro_map5": 0.6457012747013819,
+              "rare_gallery_1_or_2_map5": 0.2926587301587302,
+              "without_same_view_map5": 0.27714285714285714,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14198276270610755,
+              "conditional_known_map5": 0.7863009303817774
+            }
+          },
+          "mlp": {
+            "best_epoch": 13,
+            "epochs_run": 18,
+            "stopping_cross_entropy": [
+              0.9756771326065063,
+              0.9591185450553894,
+              0.9498310089111328,
+              0.9501695036888123,
+              0.953630268573761,
+              0.9483866095542908,
+              0.9498044848442078,
+              0.9564825892448425,
+              0.937250554561615,
+              0.9394007921218872,
+              0.9396013617515564,
+              0.9512423872947693,
+              0.9354831576347351,
+              0.9421147704124451,
+              0.9395226836204529,
+              0.9447137713432312,
+              0.9428523182868958,
+              0.9355352520942688
+            ],
+            "parameters": 4289,
+            "fitting_identities": 118,
+            "stopping_identities": 29,
+            "activation": "relu",
+            "hidden_initialization": "He normal",
+            "head_initialization": "normal std=1/sqrt(fan_in)",
+            "identity_weight_exponent": 0.25,
+            "stopping_active_fraction_hidden1": 0.49561832605266354,
+            "stopping_active_fraction_hidden2": 0.4424762078111186,
+            "stopping_dead_units_hidden1": 0,
+            "stopping_dead_units_hidden2": 0
+          },
+          "paired_identity_bootstrap_vs_gb_95": {
+            "mlp_025": [
+              -0.0009331479572403893,
+              0.005708090191630382
+            ],
+            "mlp_050": [
+              -0.0028406823835553678,
+              0.006538145871848234
+            ],
+            "mlp_075": [
+              -0.005237715386902017,
+              0.0065984179324588485
+            ],
+            "mlp_100": [
+              -0.010731062080983867,
+              0.0038148378189800567
+            ]
+          },
+          "paired_query_comparison": {
+            "mlp_000": {
+              "wins_vs_gb": 0,
+              "losses_vs_gb": 0
+            },
+            "mlp_025": {
+              "wins_vs_gb": 45,
+              "losses_vs_gb": 24
+            },
+            "mlp_050": {
+              "wins_vs_gb": 61,
+              "losses_vs_gb": 47
+            },
+            "mlp_075": {
+              "wins_vs_gb": 77,
+              "losses_vs_gb": 63
+            },
+            "mlp_100": {
+              "wins_vs_gb": 78,
+              "losses_vs_gb": 90
+            }
+          },
+          "novelty_detector": "same HGB detector for every identity ranker"
+        }
+      },
+      "selection": {
+        "mlp_weight": 0.5,
+        "gb_weight": 0.5,
+        "selected_method": "blend",
+        "development_mean_map5": {
+          "mlp_000": 0.8872423904179512,
+          "mlp_025": 0.889432927857915,
+          "mlp_050": 0.8898666852034478,
+          "mlp_075": 0.8889365638675459,
+          "mlp_100": 0.8863139877350521
+        },
+        "metric_reference_mean_map5": 0.8773971241984342,
+        "development_supported": true,
+        "blend_gain_over_best_single": 0.002624294785496639,
+        "simplicity_tolerance": 0.001,
+        "selection_uses_confirmation": false
+      },
+      "confirmation": {
+        "seed": 120079,
+        "mode": "view",
+        "metrics": {
+          "mlp_000": {
+            "map5": 0.7009886215258346,
+            "known_map5": 0.5971786833855799,
+            "unseen_map5": 0.9602087410306588,
+            "identity_macro_map5": 0.48086233599004274,
+            "rare_gallery_1_or_2_map5": 0.16264775413711585,
+            "without_same_view_map5": 0.5960925039872408,
+            "queries": 1787,
+            "known_queries": 1276,
+            "unseen_queries": 511,
+            "gallery_identities": 276,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2380478905131093,
+            "conditional_known_map5": 0.7214994775339603
+          },
+          "mlp_050": {
+            "map5": 0.7214792016414848,
+            "known_map5": 0.6252220480668756,
+            "unseen_map5": 0.961839530332681,
+            "identity_macro_map5": 0.509424745367234,
+            "rare_gallery_1_or_2_map5": 0.18971631205673758,
+            "without_same_view_map5": 0.6248936735778841,
+            "queries": 1787,
+            "known_queries": 1276,
+            "unseen_queries": 511,
+            "gallery_identities": 276,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2380478905131093,
+            "conditional_known_map5": 0.767567920585162
+          },
+          "mlp_100": {
+            "map5": 0.7267953739973886,
+            "known_map5": 0.6351489028213166,
+            "unseen_map5": 0.9556425309849967,
+            "identity_macro_map5": 0.5148539267114374,
+            "rare_gallery_1_or_2_map5": 0.1942080378250591,
+            "without_same_view_map5": 0.6349946836788942,
+            "queries": 1787,
+            "known_queries": 1276,
+            "unseen_queries": 511,
+            "gallery_identities": 276,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2380478905131093,
+            "conditional_known_map5": 0.7743991640543364
+          },
+          "metric_reference": {
+            "map5": 0.6820369334079464,
+            "known_map5": 0.5729885057471265,
+            "unseen_map5": 0.9543378995433789,
+            "identity_macro_map5": 0.4878859918665661,
+            "rare_gallery_1_or_2_map5": 0.1829787234042553,
+            "without_same_view_map5": 0.5712519936204146,
+            "queries": 1787,
+            "known_queries": 1276,
+            "unseen_queries": 511,
+            "gallery_identities": 276,
+            "candidate_coverage_known": 1.0,
+            "novelty_brier": 0.2380478905131093,
+            "conditional_known_map5": 0.6881138975966562
+          }
+        },
+        "mlp": {
+          "best_epoch": 9,
+          "epochs_run": 14,
+          "stopping_cross_entropy": [
+            1.19247305393219,
+            1.1546605825424194,
+            1.1299896240234375,
+            1.145216703414917,
+            1.1225639581680298,
+            1.1356679201126099,
+            1.1369205713272095,
+            1.1175206899642944,
+            1.0988330841064453,
+            1.1590633392333984,
+            1.1097949743270874,
+            1.121135950088501,
+            1.1142933368682861,
+            1.1228306293487549
+          ],
+          "parameters": 4289,
+          "fitting_identities": 115,
+          "stopping_identities": 29,
+          "activation": "relu",
+          "hidden_initialization": "He normal",
+          "head_initialization": "normal std=1/sqrt(fan_in)",
+          "identity_weight_exponent": 0.25,
+          "stopping_active_fraction_hidden1": 0.48418529770903596,
+          "stopping_active_fraction_hidden2": 0.432734911036167,
+          "stopping_dead_units_hidden1": 0,
+          "stopping_dead_units_hidden2": 0
+        },
+        "paired_identity_bootstrap_vs_gb_95": {
+          "mlp_050": [
+            0.01309209511886321,
+            0.029210168942988456
+          ],
+          "mlp_100": [
+            0.015314717333948095,
+            0.03739747783990479
+          ]
+        },
+        "paired_query_comparison": {
+          "mlp_000": {
+            "wins_vs_gb": 0,
+            "losses_vs_gb": 0
+          },
+          "mlp_050": {
+            "wins_vs_gb": 136,
+            "losses_vs_gb": 21
+          },
+          "mlp_100": {
+            "wins_vs_gb": 175,
+            "losses_vs_gb": 36
+          }
+        },
+        "novelty_detector": "same HGB detector for every identity ranker"
+      },
+      "acceptance": {
+        "confirmed": true,
+        "checks": {
+          "development_supported": true,
+          "overall": true,
+          "known_map5": true,
+          "unseen_map5": true
+        },
+        "selected_confirmation_metrics": {
+          "map5": 0.7214792016414848,
+          "known_map5": 0.6252220480668756,
+          "unseen_map5": 0.961839530332681,
+          "identity_macro_map5": 0.509424745367234,
+          "rare_gallery_1_or_2_map5": 0.18971631205673758,
+          "without_same_view_map5": 0.6248936735778841,
+          "queries": 1787,
+          "known_queries": 1276,
+          "unseen_queries": 511,
+          "gallery_identities": 276,
+          "candidate_coverage_known": 1.0,
+          "novelty_brier": 0.2380478905131093,
+          "conditional_known_map5": 0.767567920585162
+        },
+        "note": "Failure rejects the locked choice; another weight is not selected on confirmation."
+      }
+    }
+  },
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "weight_meaning": "P = (1-w)*GB + w*MLP; w=0 and w=1 are standalone identity rankers.",
+  "shared_component": "The same HGB unseen-animal detector is used for all rankers, including MLP only.",
+  "confirmation_seed": 120079,
+  "limits": [
+    "The previously inspected 120073 split is not reused as a fresh holdout.",
+    "No weight is selected per query using its true label.",
+    "Scores do not establish improvement over the legacy Kaggle 0.8 submission."
+  ]
+}
