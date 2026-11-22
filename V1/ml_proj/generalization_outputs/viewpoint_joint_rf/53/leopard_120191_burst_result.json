@@ -1,0 +1,251 @@
+{
+  "fingerprint": "8b3f2d9d69ef8f4d350391d624c509e19c311fb86f208ed222ce6d713ae0b307_53",
+  "result": {
+    "seed": 120191,
+    "mode": "burst",
+    "metrics": {
+      "old_mlp": {
+        "map5": 0.8213588788362605,
+        "known_map5": 0.7568593111500291,
+        "unseen_map5": 0.921302578018996,
+        "identity_macro_map5": 0.6725083741129184,
+        "rare_gallery_1_or_2_map5": 0.3206349206349206,
+        "without_same_view_map5": 0.3104868913857678,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.1606016726153203,
+        "conditional_known_map5": 0.832165791009924
+      },
+      "old_rf25": {
+        "map5": 0.8213411389036721,
+        "known_map5": 0.7555166374781086,
+        "unseen_map5": 0.923337856173677,
+        "identity_macro_map5": 0.6710450096075496,
+        "rare_gallery_1_or_2_map5": 0.3146825396825396,
+        "without_same_view_map5": 0.3114232209737828,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.1606016726153203,
+        "conditional_known_map5": 0.8308231173380035
+      },
+      "old_rf50": {
+        "map5": 0.8179439418130211,
+        "known_map5": 0.7477378867483946,
+        "unseen_map5": 0.926729986431479,
+        "identity_macro_map5": 0.6693924775910959,
+        "rare_gallery_1_or_2_map5": 0.30277777777777776,
+        "without_same_view_map5": 0.3044943820224719,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.1606016726153203,
+        "conditional_known_map5": 0.828488032691185
+      },
+      "joint_mlp": {
+        "map5": 0.8241174383537343,
+        "known_map5": 0.7396526561587858,
+        "unseen_map5": 0.9549977385798282,
+        "identity_macro_map5": 0.6777235945929425,
+        "rare_gallery_1_or_2_map5": 0.3315476190476191,
+        "without_same_view_map5": 0.33295880149812734,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.16640344588074726,
+        "conditional_known_map5": 0.8276707530647985
+      },
+      "joint_rf25": {
+        "map5": 0.8245077168706759,
+        "known_map5": 0.739492119089317,
+        "unseen_map5": 0.9562415196743554,
+        "identity_macro_map5": 0.6736944449403012,
+        "rare_gallery_1_or_2_map5": 0.3232142857142857,
+        "without_same_view_map5": 0.3250936329588015,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.16640344588074726,
+        "conditional_known_map5": 0.827276707530648
+      },
+      "joint_rf50": {
+        "map5": 0.8223523150612027,
+        "known_map5": 0.7370402802101576,
+        "unseen_map5": 0.9545454545454546,
+        "identity_macro_map5": 0.6703424416004258,
+        "rare_gallery_1_or_2_map5": 0.3119047619047619,
+        "without_same_view_map5": 0.3153558052434457,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.16640344588074726,
+        "conditional_known_map5": 0.8249270286047868
+      },
+      "joint_rf25_shared_novelty": {
+        "map5": 0.821048430015966,
+        "known_map5": 0.74905137186223,
+        "unseen_map5": 0.9326096788783355,
+        "identity_macro_map5": 0.6786348830882514,
+        "rare_gallery_1_or_2_map5": 0.3351190476190476,
+        "without_same_view_map5": 0.3241573033707865,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.1606016726153203,
+        "conditional_known_map5": 0.827276707530648
+      },
+      "joint_rf50_shared_novelty": {
+        "map5": 0.8188930282064927,
+        "known_map5": 0.7459427904261529,
+        "unseen_map5": 0.9319312528267751,
+        "identity_macro_map5": 0.6766673878194797,
+        "rare_gallery_1_or_2_map5": 0.3238095238095238,
+        "without_same_view_map5": 0.3153558052434457,
+        "queries": 1879,
+        "known_queries": 1142,
+        "unseen_queries": 737,
+        "gallery_identities": 276,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.1606016726153203,
+        "conditional_known_map5": 0.8249270286047868
+      }
+    },
+    "comparisons": {
+      "joint_rf25_vs_old_rf25": {
+        "delta_map5": 0.003166577967003726,
+        "paired_identity_bootstrap_delta_95": [
+          -0.014233593437374943,
+          0.02210002548085221
+        ],
+        "wins": 101,
+        "losses": 103
+      },
+      "joint_rf25_shared_novelty_vs_old_rf25": {
+        "delta_map5": -0.00029270888770622675,
+        "paired_identity_bootstrap_delta_95": [
+          -0.00827475312026759,
+          0.006588964316657433
+        ],
+        "wins": 58,
+        "losses": 76
+      },
+      "joint_rf50_vs_old_rf50": {
+        "delta_map5": 0.004408373248181657,
+        "paired_identity_bootstrap_delta_95": [
+          -0.009551572603257516,
+          0.020780075983738235
+        ],
+        "wins": 91,
+        "losses": 85
+      },
+      "joint_rf50_shared_novelty_vs_old_rf50": {
+        "delta_map5": 0.0009490863934717048,
+        "paired_identity_bootstrap_delta_95": [
+          -0.003911698748900189,
+          0.005284759703575488
+        ],
+        "wins": 46,
+        "losses": 54
+      },
+      "joint_mlp_vs_old_mlp": {
+        "delta_map5": 0.0027585595174738336,
+        "paired_identity_bootstrap_delta_95": [
+          -0.015339307070590169,
+          0.02107306492933979
+        ],
+        "wins": 113,
+        "losses": 111
+      }
+    },
+    "diagnostics": {
+      "old_mlp": {
+        "known_top1_new": 338,
+        "unseen_top1_known": 116
+      },
+      "old_rf25": {
+        "known_top1_new": 345,
+        "unseen_top1_known": 113
+      },
+      "old_rf50": {
+        "known_top1_new": 359,
+        "unseen_top1_known": 108
+      },
+      "joint_mlp": {
+        "known_top1_new": 382,
+        "unseen_top1_known": 63
+      },
+      "joint_rf25": {
+        "known_top1_new": 382,
+        "unseen_top1_known": 62
+      },
+      "joint_rf50": {
+        "known_top1_new": 387,
+        "unseen_top1_known": 65
+      },
+      "joint_rf25_shared_novelty": {
+        "known_top1_new": 354,
+        "unseen_top1_known": 97
+      },
+      "joint_rf50_shared_novelty": {
+        "known_top1_new": 358,
+        "unseen_top1_known": 99
+      }
+    },
+    "joint_training": {
+      "best_epoch": 4,
+      "epochs_run": 10,
+      "stopping_cross_entropy": [
+        0.9271073341369629,
+        0.9282420873641968,
+        0.9037685394287109,
+        0.8969693183898926,
+        0.9392410516738892,
+        0.9130010008811951,
+        0.9520204663276672,
+        0.9623398184776306,
+        0.9315723180770874,
+        0.9450244307518005
+      ],
+      "fitting_identities": 186,
+      "stopping_identities": 46,
+      "activation": "ReLU",
+      "initialization": "He hidden, fan-in linear head",
+      "dropout": 0.1,
+      "l2": 0.001,
+      "parameters": 10626,
+      "fitting_unseen_fraction": 0.5632352941176471,
+      "stopping_unseen_fraction": 0.3075880758807588
+    },
+    "baseline_calibration_sources": [
+      {
+        "mode": "random",
+        "gallery": 1853,
+        "queries": 1519,
+        "known": 605,
+        "unseen": 914
+      },
+      {
+        "mode": "burst",
+        "gallery": 2019,
+        "queries": 1353,
+        "known": 666,
+        "unseen": 687
+      }
+    ]
+  }
+}

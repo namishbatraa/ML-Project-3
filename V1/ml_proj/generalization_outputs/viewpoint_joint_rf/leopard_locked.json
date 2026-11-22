@@ -1,0 +1,69 @@
+{
+  "fingerprint": "8b3f2d9d69ef8f4d350391d624c509e19c311fb86f208ed222ce6d713ae0b307",
+  "selection": {
+    "variant": null,
+    "candidates": {
+      "old_rf25": {
+        "mean_gain": -0.0006802777309525091,
+        "guard_failures": [
+          "view:map5",
+          "view:known_map5",
+          "view:rare_gallery_1_or_2_map5",
+          "view:without_same_view_map5"
+        ],
+        "eligible": false
+      },
+      "old_rf50": {
+        "mean_gain": -0.0008998563856334277,
+        "guard_failures": [
+          "view:map5",
+          "view:known_map5",
+          "view:rare_gallery_1_or_2_map5",
+          "view:without_same_view_map5"
+        ],
+        "eligible": false
+      },
+      "joint_rf25": {
+        "mean_gain": -0.00024910608681856977,
+        "guard_failures": [
+          "random:known_map5",
+          "random:rare_gallery_1_or_2_map5",
+          "random:without_same_view_map5",
+          "view:map5",
+          "view:unseen_map5"
+        ],
+        "eligible": false
+      },
+      "joint_rf50": {
+        "mean_gain": 5.294316312498548e-05,
+        "guard_failures": [
+          "random:known_map5",
+          "random:without_same_view_map5",
+          "view:map5",
+          "view:unseen_map5"
+        ],
+        "eligible": false
+      },
+      "joint_rf25_shared_novelty": {
+        "mean_gain": -0.002163225658032286,
+        "guard_failures": [
+          "burst:map5",
+          "view:map5",
+          "view:known_map5",
+          "view:without_same_view_map5"
+        ],
+        "eligible": false
+      },
+      "joint_rf50_shared_novelty": {
+        "mean_gain": -0.002156705485844753,
+        "guard_failures": [
+          "view:map5",
+          "view:known_map5",
+          "view:without_same_view_map5"
+        ],
+        "eligible": false
+      }
+    },
+    "uses_confirmation": false
+  }
+}

@@ -1,0 +1,1472 @@
+{
+  "fingerprint": "4c96c4d6aed0ece3e8d164559dddd557c29b9ef22d33b6ed2e2f0ce6cb9b3904",
+  "species": {
+    "hyena": {
+      "development": [
+        {
+          "seed": 120067,
+          "mode": "random",
+          "metrics": {
+            "baseline": {
+              "map5": 0.879855465221319,
+              "known_map5": 0.8409455128205129,
+              "unseen_map5": 0.9301242236024845,
+              "identity_macro_map5": 0.800740060337903,
+              "rare_gallery_1_or_2_map5": 0.6186274509803921,
+              "without_same_view_map5": 0.6276422764227643,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.899238782051282
+            },
+            "joint": {
+              "map5": 0.8853432700993676,
+              "known_map5": 0.8254407051282051,
+              "unseen_map5": 0.9627329192546584,
+              "identity_macro_map5": 0.7931700131619447,
+              "rare_gallery_1_or_2_map5": 0.6029411764705882,
+              "without_same_view_map5": 0.6479674796747968,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1355064330685835,
+              "conditional_known_map5": 0.8957532051282051
+            }
+          },
+          "delta_map5": 0.005487804878048781,
+          "paired_identity_bootstrap_delta_95": [
+            -0.013464903725175415,
+            0.03037240544698506
+          ],
+          "wins": 37,
+          "losses": 28,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.8498633838987101,
+              "joint": 0.8391699265408504
+            },
+            "0.3": {
+              "baseline": 0.8676991260551044,
+              "joint": 0.866628369366141
+            },
+            "0.5": {
+              "baseline": 0.8855348682114987,
+              "joint": 0.8940868121914318
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 91,
+              "unseen_top1_known": 45
+            },
+            "joint": {
+              "known_top1_new": 106,
+              "unseen_top1_known": 24
+            }
+          },
+          "training": {
+            "best_epoch": 6,
+            "epochs_run": 12,
+            "stopping_cross_entropy": [
+              0.8572755455970764,
+              0.8068404197692871,
+              0.8030946254730225,
+              0.8064448237419128,
+              0.7870631814002991,
+              0.7849931120872498,
+              0.7917498350143433,
+              0.7934584617614746,
+              0.8339194059371948,
+              0.7976118922233582,
+              0.8213372230529785,
+              0.8095184564590454
+            ],
+            "fitting_identities": 127,
+            "stopping_identities": 32,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5604133545310016,
+            "stopping_unseen_fraction": 0.5321637426900585
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 693,
+              "queries": 481,
+              "known": 245,
+              "unseen": 236
+            },
+            {
+              "mode": "burst",
+              "gallery": 638,
+              "queries": 536,
+              "known": 229,
+              "unseen": 307
+            }
+          ]
+        },
+        {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics": {
+            "baseline": {
+              "map5": 0.8500414593698177,
+              "known_map5": 0.738409475465313,
+              "unseen_map5": 0.9573170731707317,
+              "identity_macro_map5": 0.7397347701968051,
+              "rare_gallery_1_or_2_map5": 0.6080459770114942,
+              "without_same_view_map5": 0.5094527363184079,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.8549915397631134
+            },
+            "joint": {
+              "map5": 0.8520936981757876,
+              "known_map5": 0.7315989847715736,
+              "unseen_map5": 0.9678861788617886,
+              "identity_macro_map5": 0.7571828207810032,
+              "rare_gallery_1_or_2_map5": 0.6160919540229886,
+              "without_same_view_map5": 0.527860696517413,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16632108402505383,
+              "conditional_known_map5": 0.8526649746192894
+            }
+          },
+          "delta_map5": 0.0020522388059701496,
+          "paired_identity_bootstrap_delta_95": [
+            -0.009526275980005258,
+            0.01291392677683951
+          ],
+          "wins": 45,
+          "losses": 40,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.7603002352358549,
+              "joint": 0.7552277041805951
+            },
+            "0.3": {
+              "baseline": 0.8040817547769386,
+              "joint": 0.8024851429986382
+            },
+            "0.5": {
+              "baseline": 0.8478632743180223,
+              "joint": 0.849742581816681
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 143,
+              "unseen_top1_known": 35
+            },
+            "joint": {
+              "known_top1_new": 147,
+              "unseen_top1_known": 26
+            }
+          },
+          "training": {
+            "best_epoch": 19,
+            "epochs_run": 25,
+            "stopping_cross_entropy": [
+              0.9367552399635315,
+              0.9347838759422302,
+              0.932407796382904,
+              0.9275488257408142,
+              0.93986576795578,
+              0.9367417097091675,
+              0.9500866532325745,
+              0.926062285900116,
+              0.918002188205719,
+              0.915631115436554,
+              0.9239872694015503,
+              0.9589962363243103,
+              0.9025967121124268,
+              0.9125191569328308,
+              0.9477904438972473,
+              0.9052092432975769,
+              0.9290924668312073,
+              0.8988924622535706,
+              0.8971883058547974,
+              0.9305047988891602,
+              0.90314781665802,
+              0.9099594354629517,
+              0.8982625603675842,
+              0.8976117372512817,
+              0.916171133518219
+            ],
+            "fitting_identities": 130,
+            "stopping_identities": 32,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5238523852385238,
+            "stopping_unseen_fraction": 0.5133689839572193
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 636,
+              "queries": 472,
+              "known": 232,
+              "unseen": 240
+            },
+            {
+              "mode": "burst",
+              "gallery": 628,
+              "queries": 480,
+              "known": 229,
+              "unseen": 251
+            }
+          ]
+        },
+        {
+          "seed": 120111,
+          "mode": "view",
+          "metrics": {
+            "baseline": {
+              "map5": 0.6565749235474007,
+              "known_map5": 0.4218702865761689,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5498771354990567,
+              "rare_gallery_1_or_2_map5": 0.27474747474747474,
+              "without_same_view_map5": 0.4068992248062015,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6133107088989441
+            },
+            "joint": {
+              "map5": 0.655832241153342,
+              "known_map5": 0.41945701357466064,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5471905167902704,
+              "rare_gallery_1_or_2_map5": 0.26700336700336696,
+              "without_same_view_map5": 0.40441860465116275,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.29795415542994336,
+              "conditional_known_map5": 0.5977375565610858
+            }
+          },
+          "delta_map5": -0.0007426823940585407,
+          "paired_identity_bootstrap_delta_95": [
+            -0.007249977816229645,
+            0.0066409408146785405
+          ],
+          "wins": 32,
+          "losses": 43,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.477658335800172,
+              "joint": 0.4756421533386899
+            },
+            "0.3": {
+              "baseline": 0.589234434248178,
+              "joint": 0.5880124328667484
+            },
+            "0.5": {
+              "baseline": 0.7008105326961842,
+              "joint": 0.700382712394807
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 336,
+              "unseen_top1_known": 13
+            },
+            "joint": {
+              "known_top1_new": 335,
+              "unseen_top1_known": 12
+            }
+          },
+          "training": {
+            "best_epoch": 5,
+            "epochs_run": 11,
+            "stopping_cross_entropy": [
+              1.1293718814849854,
+              1.0859745740890503,
+              1.068971037864685,
+              1.0646936893463135,
+              1.0497276782989502,
+              1.0701873302459717,
+              1.0899723768234253,
+              1.0783416032791138,
+              1.0615708827972412,
+              1.0708284378051758,
+              1.0802536010742188
+            ],
+            "fitting_identities": 127,
+            "stopping_identities": 32,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5671641791044776,
+            "stopping_unseen_fraction": 0.527972027972028
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 694,
+              "queries": 455,
+              "known": 251,
+              "unseen": 204
+            },
+            {
+              "mode": "burst",
+              "gallery": 675,
+              "queries": 474,
+              "known": 252,
+              "unseen": 222
+            }
+          ]
+        }
+      ],
+      "selection": {
+        "variant": "baseline",
+        "development_gain": 0.0022657870966533342,
+        "guard_failures": [
+          "random:known_map5",
+          "random:rare_gallery_1_or_2_map5",
+          "burst:known_map5"
+        ],
+        "uses_confirmation": false
+      },
+      "confirmation": [
+        {
+          "seed": 120149,
+          "mode": "random",
+          "metrics": {
+            "baseline": {
+              "map5": 0.882012432012432,
+              "known_map5": 0.8295900178253119,
+              "unseen_map5": 0.9225206611570248,
+              "identity_macro_map5": 0.8094771584161412,
+              "rare_gallery_1_or_2_map5": 0.6106060606060606,
+              "without_same_view_map5": 0.615686274509804,
+              "queries": 858,
+              "known_queries": 374,
+              "unseen_queries": 484,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.149477183340909,
+              "conditional_known_map5": 0.9083333333333334
+            },
+            "joint": {
+              "map5": 0.8871600621600623,
+              "known_map5": 0.8422014260249555,
+              "unseen_map5": 0.9219008264462811,
+              "identity_macro_map5": 0.8280024454753084,
+              "rare_gallery_1_or_2_map5": 0.6348484848484848,
+              "without_same_view_map5": 0.6820261437908498,
+              "queries": 858,
+              "known_queries": 374,
+              "unseen_queries": 484,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14639219463752295,
+              "conditional_known_map5": 0.9086007130124776
+            }
+          },
+          "delta_map5": 0.005147630147630147,
+          "paired_identity_bootstrap_delta_95": [
+            -0.0008850406958704954,
+            0.013073149073009783
+          ],
+          "wins": 38,
+          "losses": 36,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.8388830821584833,
+              "joint": 0.8501713660670881
+            },
+            "0.3": {
+              "baseline": 0.8574692108248257,
+              "joint": 0.8661112461513532
+            },
+            "0.5": {
+              "baseline": 0.8760553394911683,
+              "joint": 0.8820511262356183
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 91,
+              "unseen_top1_known": 75
+            },
+            "joint": {
+              "known_top1_new": 83,
+              "unseen_top1_known": 69
+            }
+          },
+          "training": {
+            "best_epoch": 10,
+            "epochs_run": 16,
+            "stopping_cross_entropy": [
+              1.1452467441558838,
+              1.1048716306686401,
+              1.090542197227478,
+              1.061599612236023,
+              1.07394278049469,
+              1.0671875476837158,
+              1.0363495349884033,
+              1.0502220392227173,
+              1.0505785942077637,
+              1.0346553325653076,
+              1.0376251935958862,
+              1.1162220239639282,
+              1.0641283988952637,
+              1.057926893234253,
+              1.0523853302001953,
+              1.0658572912216187
+            ],
+            "fitting_identities": 130,
+            "stopping_identities": 32,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5536445536445537,
+            "stopping_unseen_fraction": 0.5092250922509225
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 640,
+              "queries": 414,
+              "known": 236,
+              "unseen": 178
+            },
+            {
+              "mode": "burst",
+              "gallery": 589,
+              "queries": 465,
+              "known": 214,
+              "unseen": 251
+            }
+          ]
+        },
+        {
+          "seed": 120151,
+          "mode": "burst",
+          "metrics": {
+            "baseline": {
+              "map5": 0.8472258344169917,
+              "known_map5": 0.720739817123857,
+              "unseen_map5": 0.9850543478260869,
+              "identity_macro_map5": 0.7462759079057704,
+              "rare_gallery_1_or_2_map5": 0.6489898989898989,
+              "without_same_view_map5": 0.5563380281690141,
+              "queries": 769,
+              "known_queries": 401,
+              "unseen_queries": 368,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1451883158146699,
+              "conditional_known_map5": 0.8368661679135495
+            },
+            "joint": {
+              "map5": 0.8523623753792805,
+              "known_map5": 0.72975893599335,
+              "unseen_map5": 0.9859601449275361,
+              "identity_macro_map5": 0.7718138702171318,
+              "rare_gallery_1_or_2_map5": 0.7070707070707071,
+              "without_same_view_map5": 0.5631455399061033,
+              "queries": 769,
+              "known_queries": 401,
+              "unseen_queries": 368,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1489196959968683,
+              "conditional_known_map5": 0.8443059019118869
+            }
+          },
+          "delta_map5": 0.005136540962288687,
+          "paired_identity_bootstrap_delta_95": [
+            -0.002472319480083454,
+            0.013463046658140111
+          ],
+          "wins": 36,
+          "losses": 19,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.74717127019408,
+              "joint": 0.7553790568867687
+            },
+            "0.3": {
+              "baseline": 0.800034176334526,
+              "joint": 0.8066192986736057
+            },
+            "0.5": {
+              "baseline": 0.852897082474972,
+              "joint": 0.857859540460443
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 150,
+              "unseen_top1_known": 11
+            },
+            "joint": {
+              "known_top1_new": 147,
+              "unseen_top1_known": 10
+            }
+          },
+          "training": {
+            "best_epoch": 20,
+            "epochs_run": 26,
+            "stopping_cross_entropy": [
+              1.0199450254440308,
+              1.0165462493896484,
+              1.0032997131347656,
+              0.9782823324203491,
+              0.9604842662811279,
+              0.9556979537010193,
+              0.9576941132545471,
+              0.9254115223884583,
+              0.9130311012268066,
+              0.9037090539932251,
+              0.9459258317947388,
+              0.9179739356040955,
+              0.9439350962638855,
+              0.9141945838928223,
+              0.8959939479827881,
+              0.9256055951118469,
+              0.9121650457382202,
+              0.9258811473846436,
+              0.9169436693191528,
+              0.8914040327072144,
+              0.9084420800209045,
+              0.9484391212463379,
+              0.9389718770980835,
+              0.9240033030509949,
+              0.9246251583099365,
+              0.9115875959396362
+            ],
+            "fitting_identities": 130,
+            "stopping_identities": 33,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.6011994002998501,
+            "stopping_unseen_fraction": 0.4644808743169399
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 734,
+              "queries": 409,
+              "known": 262,
+              "unseen": 147
+            },
+            {
+              "mode": "burst",
+              "gallery": 644,
+              "queries": 499,
+              "known": 230,
+              "unseen": 269
+            }
+          ]
+        },
+        {
+          "seed": 120157,
+          "mode": "view",
+          "metrics": {
+            "baseline": {
+              "map5": 0.6729328165374677,
+              "known_map5": 0.47269662921348315,
+              "unseen_map5": 0.9437689969604863,
+              "identity_macro_map5": 0.5557293427124254,
+              "rare_gallery_1_or_2_map5": 0.2968646864686469,
+              "without_same_view_map5": 0.4651724137931035,
+              "queries": 774,
+              "known_queries": 445,
+              "unseen_queries": 329,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.29957685433679326,
+              "conditional_known_map5": 0.6597378277153559
+            },
+            "joint": {
+              "map5": 0.674526270456503,
+              "known_map5": 0.4642322097378277,
+              "unseen_map5": 0.958966565349544,
+              "identity_macro_map5": 0.5539097766904352,
+              "rare_gallery_1_or_2_map5": 0.30280528052805283,
+              "without_same_view_map5": 0.45651340996168577,
+              "queries": 774,
+              "known_queries": 445,
+              "unseen_queries": 329,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.33271935496606714,
+              "conditional_known_map5": 0.651310861423221
+            }
+          },
+          "delta_map5": 0.001593453919035315,
+          "paired_identity_bootstrap_delta_95": [
+            -0.009088348455899177,
+            0.01392286793909973
+          ],
+          "wins": 37,
+          "losses": 50,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.5198038659881835,
+              "joint": 0.5137056452989993
+            },
+            "0.3": {
+              "baseline": 0.614018339537584,
+              "joint": 0.6126525164213426
+            },
+            "0.5": {
+              "baseline": 0.7082328130869847,
+              "joint": 0.7115993875436859
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 321,
+              "unseen_top1_known": 36
+            },
+            "joint": {
+              "known_top1_new": 326,
+              "unseen_top1_known": 27
+            }
+          },
+          "training": {
+            "best_epoch": 6,
+            "epochs_run": 12,
+            "stopping_cross_entropy": [
+              0.8321559429168701,
+              0.8280549645423889,
+              0.8202728033065796,
+              0.8347252011299133,
+              0.8088185787200928,
+              0.8054617047309875,
+              0.8474588394165039,
+              0.8313648104667664,
+              0.8429839611053467,
+              0.8342971205711365,
+              0.8509383797645569,
+              0.8428406119346619
+            ],
+            "fitting_identities": 125,
+            "stopping_identities": 31,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5086992543496272,
+            "stopping_unseen_fraction": 0.4806201550387597
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 708,
+              "queries": 430,
+              "known": 261,
+              "unseen": 169
+            },
+            {
+              "mode": "burst",
+              "gallery": 619,
+              "queries": 519,
+              "known": 228,
+              "unseen": 291
+            }
+          ]
+        }
+      ],
+      "confirmation_mean_gain": 0.003959208342984799,
+      "confirmation_guard_failures": [
+        "view:known_map5"
+      ],
+      "accepted": false
+    },
+    "leopard": {
+      "development": [
+        {
+          "seed": 120067,
+          "mode": "random",
+          "metrics": {
+            "baseline": {
+              "map5": 0.9172852983988354,
+              "known_map5": 0.8352385685884692,
+              "unseen_map5": 0.9815680166147457,
+              "identity_macro_map5": 0.6893249103324385,
+              "rare_gallery_1_or_2_map5": 0.3055555555555556,
+              "without_same_view_map5": 0.34818481848184824,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260072,
+              "conditional_known_map5": 0.8858515573227302
+            },
+            "joint": {
+              "map5": 0.918551673944687,
+              "known_map5": 0.8417660702451955,
+              "unseen_map5": 0.97871235721703,
+              "identity_macro_map5": 0.7047357064242554,
+              "rare_gallery_1_or_2_map5": 0.3486590038314176,
+              "without_same_view_map5": 0.35973597359735976,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08539789086498176,
+              "conditional_known_map5": 0.8920974155069583
+            }
+          },
+          "delta_map5": 0.0012663755458515282,
+          "paired_identity_bootstrap_delta_95": [
+            -0.004590640967461204,
+            0.006300352867972032
+          ],
+          "wins": 68,
+          "losses": 55,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.8498715133910969,
+              "joint": 0.8554606989423789
+            },
+            "0.3": {
+              "baseline": 0.8791374029963521,
+              "joint": 0.8828499563367458
+            },
+            "0.5": {
+              "baseline": 0.9084032926016075,
+              "joint": 0.9102392137311127
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 209,
+              "unseen_top1_known": 47
+            },
+            "joint": {
+              "known_top1_new": 201,
+              "unseen_top1_known": 49
+            }
+          },
+          "training": {
+            "best_epoch": 12,
+            "epochs_run": 18,
+            "stopping_cross_entropy": [
+              0.6323828101158142,
+              0.6207863688468933,
+              0.579501748085022,
+              0.6006420850753784,
+              0.5697124600410461,
+              0.5802292823791504,
+              0.5604817271232605,
+              0.5713577270507812,
+              0.5548381805419922,
+              0.5587732791900635,
+              0.5620046257972717,
+              0.5531014204025269,
+              0.5534655451774597,
+              0.5660011172294617,
+              0.559371292591095,
+              0.6173191666603088,
+              0.5555151700973511,
+              0.5675567984580994
+            ],
+            "fitting_identities": 184,
+            "stopping_identities": 46,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.6079900124843945,
+            "stopping_unseen_fraction": 0.8197135636057288
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 1773,
+              "queries": 1188,
+              "known": 582,
+              "unseen": 606
+            },
+            {
+              "mode": "burst",
+              "gallery": 1977,
+              "queries": 984,
+              "known": 653,
+              "unseen": 331
+            }
+          ]
+        },
+        {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics": {
+            "baseline": {
+              "map5": 0.8611162009467095,
+              "known_map5": 0.7526307346807828,
+              "unseen_map5": 0.9596445221445221,
+              "identity_macro_map5": 0.6665348082999075,
+              "rare_gallery_1_or_2_map5": 0.31607142857142856,
+              "without_same_view_map5": 0.3725396825396825,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1397461507237834,
+              "conditional_known_map5": 0.8407603464870068
+            },
+            "joint": {
+              "map5": 0.8546037562986715,
+              "known_map5": 0.7601379531600898,
+              "unseen_map5": 0.9403991841491843,
+              "identity_macro_map5": 0.6579718578528998,
+              "rare_gallery_1_or_2_map5": 0.27638888888888885,
+              "without_same_view_map5": 0.3841269841269841,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1463164915516425,
+              "conditional_known_map5": 0.8403111966634583
+            }
+          },
+          "delta_map5": -0.006512444648037869,
+          "paired_identity_bootstrap_delta_95": [
+            -0.0169819459752429,
+            0.003974721489599796
+          ],
+          "wins": 86,
+          "losses": 120,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.7733321134271567,
+              "joint": 0.7781640762589993
+            },
+            "0.3": {
+              "baseline": 0.8147348709199045,
+              "joint": 0.8142163224568181
+            },
+            "0.5": {
+              "baseline": 0.8561376284126525,
+              "joint": 0.8502685686546371
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 332,
+              "unseen_top1_known": 92
+            },
+            "joint": {
+              "known_top1_new": 307,
+              "unseen_top1_known": 123
+            }
+          },
+          "training": {
+            "best_epoch": 13,
+            "epochs_run": 19,
+            "stopping_cross_entropy": [
+              0.6856340169906616,
+              0.6752106547355652,
+              0.6460947394371033,
+              0.6467761993408203,
+              0.6283674240112305,
+              0.6223264932632446,
+              0.6108875274658203,
+              0.6141563057899475,
+              0.618885338306427,
+              0.6158753037452698,
+              0.6224088072776794,
+              0.5994481444358826,
+              0.58924400806427,
+              0.6045963168144226,
+              0.609988808631897,
+              0.6046263575553894,
+              0.5960445404052734,
+              0.6094210147857666,
+              0.6181237101554871
+            ],
+            "fitting_identities": 181,
+            "stopping_identities": 45,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.6651203247318063,
+            "stopping_unseen_fraction": 0.6359360301034808
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 1835,
+              "queries": 1233,
+              "known": 602,
+              "unseen": 631
+            },
+            {
+              "mode": "burst",
+              "gallery": 1824,
+              "queries": 1244,
+              "known": 597,
+              "unseen": 647
+            }
+          ]
+        },
+        {
+          "seed": 120111,
+          "mode": "view",
+          "metrics": {
+            "baseline": {
+              "map5": 0.8147576147576147,
+              "known_map5": 0.5849473684210527,
+              "unseen_map5": 0.9728457639391745,
+              "identity_macro_map5": 0.5223429805322998,
+              "rare_gallery_1_or_2_map5": 0.20306122448979594,
+              "without_same_view_map5": 0.58300935925126,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993795,
+              "conditional_known_map5": 0.7053157894736841
+            },
+            "joint": {
+              "map5": 0.8063849563849563,
+              "known_map5": 0.6021228070175438,
+              "unseen_map5": 0.9468983828143857,
+              "identity_macro_map5": 0.5253859891751549,
+              "rare_gallery_1_or_2_map5": 0.19965986394557825,
+              "without_same_view_map5": 0.5995500359971202,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.191363602318989,
+              "conditional_known_map5": 0.6993859649122808
+            }
+          },
+          "delta_map5": -0.008372658372658373,
+          "paired_identity_bootstrap_delta_95": [
+            -0.02289110091170507,
+            0.007857227046017184
+          ],
+          "wins": 108,
+          "losses": 161,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.6237372079728649,
+              "joint": 0.636600364597228
+            },
+            "0.3": {
+              "baseline": 0.7013168870764892,
+              "joint": 0.7055554797565964
+            },
+            "0.5": {
+              "baseline": 0.7788965661801136,
+              "joint": 0.7745105949159647
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 523,
+              "unseen_top1_known": 75
+            },
+            "joint": {
+              "known_top1_new": 471,
+              "unseen_top1_known": 138
+            }
+          },
+          "training": {
+            "best_epoch": 9,
+            "epochs_run": 15,
+            "stopping_cross_entropy": [
+              1.0409094095230103,
+              0.9991608262062073,
+              0.9863682985305786,
+              0.9542330503463745,
+              1.0053640604019165,
+              1.0192763805389404,
+              1.0340064764022827,
+              1.003819227218628,
+              0.9379348754882812,
+              1.0034620761871338,
+              0.9527766108512878,
+              0.9909393787384033,
+              0.9723976850509644,
+              1.0027369260787964,
+              0.9882315397262573
+            ],
+            "fitting_identities": 177,
+            "stopping_identities": 44,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.5895618556701031,
+            "stopping_unseen_fraction": 0.463855421686747
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 1634,
+              "queries": 1286,
+              "known": 533,
+              "unseen": 753
+            },
+            {
+              "mode": "burst",
+              "gallery": 1714,
+              "queries": 1206,
+              "known": 559,
+              "unseen": 647
+            }
+          ]
+        }
+      ],
+      "selection": {
+        "variant": "baseline",
+        "development_gain": -0.004539575824948276,
+        "guard_failures": [
+          "burst:map5",
+          "burst:unseen_map5",
+          "burst:rare_gallery_1_or_2_map5",
+          "view:map5",
+          "view:unseen_map5"
+        ],
+        "uses_confirmation": false
+      },
+      "confirmation": [
+        {
+          "seed": 120149,
+          "mode": "random",
+          "metrics": {
+            "baseline": {
+              "map5": 0.9134575136040184,
+              "known_map5": 0.8227554179566563,
+              "unseen_map5": 0.9753521126760564,
+              "identity_macro_map5": 0.699928102273665,
+              "rare_gallery_1_or_2_map5": 0.3152439024390244,
+              "without_same_view_map5": 0.3214776632302406,
+              "queries": 2389,
+              "known_queries": 969,
+              "unseen_queries": 1420,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10181799313389128,
+              "conditional_known_map5": 0.8866013071895424
+            },
+            "joint": {
+              "map5": 0.9061043672387331,
+              "known_map5": 0.7759029927760578,
+              "unseen_map5": 0.9949530516431926,
+              "identity_macro_map5": 0.682973601025908,
+              "rare_gallery_1_or_2_map5": 0.2853658536585366,
+              "without_same_view_map5": 0.3207903780068729,
+              "queries": 2389,
+              "known_queries": 969,
+              "unseen_queries": 1420,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10981323625805457,
+              "conditional_known_map5": 0.8861369109047127
+            }
+          },
+          "delta_map5": -0.007353146365285337,
+          "paired_identity_bootstrap_delta_95": [
+            -0.02770125240087598,
+            0.009212325598051595
+          ],
+          "wins": 73,
+          "losses": 108,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.8380150874285963,
+              "joint": 0.7978079986627713
+            },
+            "0.3": {
+              "baseline": 0.8685344263724762,
+              "joint": 0.8416180104361982
+            },
+            "0.5": {
+              "baseline": 0.8990537653163564,
+              "joint": 0.8854280222096251
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 231,
+              "unseen_top1_known": 70
+            },
+            "joint": {
+              "known_top1_new": 325,
+              "unseen_top1_known": 14
+            }
+          },
+          "training": {
+            "best_epoch": 10,
+            "epochs_run": 16,
+            "stopping_cross_entropy": [
+              0.7885850667953491,
+              0.7606000900268555,
+              0.7700313329696655,
+              0.7442656755447388,
+              0.7404876351356506,
+              0.7442324757575989,
+              0.7385739088058472,
+              0.7312742471694946,
+              0.721487820148468,
+              0.7193687558174133,
+              0.7220914363861084,
+              0.7286398410797119,
+              0.7275222539901733,
+              0.752433717250824,
+              0.7348867058753967,
+              0.7319029569625854
+            ],
+            "fitting_identities": 181,
+            "stopping_identities": 45,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.7098275390090337,
+            "stopping_unseen_fraction": 0.7032854209445585
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 1470,
+              "queries": 1392,
+              "known": 481,
+              "unseen": 911
+            },
+            {
+              "mode": "burst",
+              "gallery": 1558,
+              "queries": 1304,
+              "known": 512,
+              "unseen": 792
+            }
+          ]
+        },
+        {
+          "seed": 120151,
+          "mode": "burst",
+          "metrics": {
+            "baseline": {
+              "map5": 0.8196812596006144,
+              "known_map5": 0.7543874404261284,
+              "unseen_map5": 0.9616087751371115,
+              "identity_macro_map5": 0.6874544374889296,
+              "rare_gallery_1_or_2_map5": 0.305,
+              "without_same_view_map5": 0.3197530864197531,
+              "queries": 1736,
+              "known_queries": 1189,
+              "unseen_queries": 547,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1588663833914597,
+              "conditional_known_map5": 0.8361508270255116
+            },
+            "joint": {
+              "map5": 0.8112519201228878,
+              "known_map5": 0.7364732268012336,
+              "unseen_map5": 0.9737964655697745,
+              "identity_macro_map5": 0.6861987348562447,
+              "rare_gallery_1_or_2_map5": 0.3302083333333333,
+              "without_same_view_map5": 0.3117283950617284,
+              "queries": 1736,
+              "known_queries": 1189,
+              "unseen_queries": 547,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.17225036803978572,
+              "conditional_known_map5": 0.8350574712643678
+            }
+          },
+          "delta_map5": -0.008429339477726575,
+          "paired_identity_bootstrap_delta_95": [
+            -0.01945453385430417,
+            0.0019180669931619086
+          ],
+          "wins": 79,
+          "losses": 107,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.7751095738972267,
+              "joint": 0.7602055506780878
+            },
+            "0.3": {
+              "baseline": 0.8165538408394233,
+              "joint": 0.8076701984317958
+            },
+            "0.5": {
+              "baseline": 0.8579981077816199,
+              "joint": 0.8551348461855041
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 371,
+              "unseen_top1_known": 42
+            },
+            "joint": {
+              "known_top1_new": 420,
+              "unseen_top1_known": 27
+            }
+          },
+          "training": {
+            "best_epoch": 20,
+            "epochs_run": 26,
+            "stopping_cross_entropy": [
+              0.661645233631134,
+              0.6331583261489868,
+              0.610655665397644,
+              0.6385831236839294,
+              0.6280391812324524,
+              0.6096329689025879,
+              0.6098154783248901,
+              0.6054303050041199,
+              0.5877079367637634,
+              0.6129320859909058,
+              0.6019443869590759,
+              0.5980633497238159,
+              0.5941870808601379,
+              0.5787756443023682,
+              0.5948528051376343,
+              0.6533763408660889,
+              0.6475718021392822,
+              0.6221211552619934,
+              0.6338866949081421,
+              0.5758777260780334,
+              0.6075726747512817,
+              0.6029177308082581,
+              0.6023271083831787,
+              0.5923506021499634,
+              0.624944269657135,
+              0.5902899503707886
+            ],
+            "fitting_identities": 181,
+            "stopping_identities": 45,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.6402159244264507,
+            "stopping_unseen_fraction": 0.7941356139279169
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 2062,
+              "queries": 1453,
+              "known": 682,
+              "unseen": 771
+            },
+            {
+              "mode": "burst",
+              "gallery": 2134,
+              "queries": 1381,
+              "known": 704,
+              "unseen": 677
+            }
+          ]
+        },
+        {
+          "seed": 120157,
+          "mode": "view",
+          "metrics": {
+            "baseline": {
+              "map5": 0.7959463217911278,
+              "known_map5": 0.5948927038626609,
+              "unseen_map5": 0.9860660173160174,
+              "identity_macro_map5": 0.49730790546016523,
+              "rare_gallery_1_or_2_map5": 0.16412037037037036,
+              "without_same_view_map5": 0.5943421052631579,
+              "queries": 2397,
+              "known_queries": 1165,
+              "unseen_queries": 1232,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1965826742497388,
+              "conditional_known_map5": 0.7494849785407726
+            },
+            "joint": {
+              "map5": 0.8002920317062995,
+              "known_map5": 0.6140629470672389,
+              "unseen_map5": 0.9763933982683983,
+              "identity_macro_map5": 0.4874374532299024,
+              "rare_gallery_1_or_2_map5": 0.15613425925925928,
+              "without_same_view_map5": 0.6139327485380117,
+              "queries": 2397,
+              "known_queries": 1165,
+              "unseen_queries": 1232,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18668392035350553,
+              "conditional_known_map5": 0.7184978540772532
+            }
+          },
+          "delta_map5": 0.004345709915171742,
+          "paired_identity_bootstrap_delta_95": [
+            -0.00940328028452911,
+            0.020295908016862797
+          ],
+          "wins": 123,
+          "losses": 137,
+          "hypothetical_unseen_prevalence": {
+            "0.1": {
+              "baseline": 0.6340100352079966,
+              "joint": 0.6502959921873548
+            },
+            "0.3": {
+              "baseline": 0.7122446978986678,
+              "joint": 0.7227620824275867
+            },
+            "0.5": {
+              "baseline": 0.7904793605893392,
+              "joint": 0.7952281726678185
+            }
+          },
+          "diagnostics": {
+            "baseline": {
+              "known_top1_new": 652,
+              "unseen_top1_known": 34
+            },
+            "joint": {
+              "known_top1_new": 563,
+              "unseen_top1_known": 57
+            }
+          },
+          "training": {
+            "best_epoch": 3,
+            "epochs_run": 9,
+            "stopping_cross_entropy": [
+              1.2885091304779053,
+              1.2583054304122925,
+              1.1702429056167603,
+              1.1888707876205444,
+              1.1919676065444946,
+              1.222649097442627,
+              1.300250768661499,
+              1.1835129261016846,
+              1.2110298871994019
+            ],
+            "fitting_identities": 175,
+            "stopping_identities": 44,
+            "activation": "ReLU",
+            "initialization": "He hidden, fan-in linear head",
+            "dropout": 0.1,
+            "l2": 0.001,
+            "parameters": 9346,
+            "fitting_unseen_fraction": 0.621613832853026,
+            "stopping_unseen_fraction": 0.4683760683760684
+          },
+          "baseline_calibration_sources": [
+            {
+              "mode": "random",
+              "gallery": 1656,
+              "queries": 1198,
+              "known": 549,
+              "unseen": 649
+            },
+            {
+              "mode": "burst",
+              "gallery": 1769,
+              "queries": 1085,
+              "known": 587,
+              "unseen": 498
+            }
+          ]
+        }
+      ],
+      "confirmation_mean_gain": -0.003812258642613401,
+      "confirmation_guard_failures": [
+        "random:map5",
+        "random:known_map5",
+        "random:rare_gallery_1_or_2_map5",
+        "burst:map5",
+        "burst:known_map5",
+        "view:unseen_map5"
+      ],
+      "accepted": false
+    }
+  },
+  "development": [
+    [
+      120067,
+      "random"
+    ],
+    [
+      120071,
+      "burst"
+    ],
+    [
+      120111,
+      "view"
+    ]
+  ],
+  "confirmation": [
+    [
+      120149,
+      "random"
+    ],
+    [
+      120151,
+      "burst"
+    ],
+    [
+      120157,
+      "view"
+    ]
+  ],
+  "limits": [
+    "Development splits have been inspected; confirmation reuses the same dataset with new splits.",
+    "Joint training changes identity ranking and novelty together; it is not a pure calibrator ablation.",
+    "Softmax uses a fixed log gallery-count correction for known logits.",
+    "Early stopping groups query identities; gallery feature fitting still uses the available labelled gallery.",
+    "Prevalence sensitivity reweights scores, not a simulation of gallery changes.",
+    "No external data, uploaded CSV labels, hidden test labels or automatic submission.",
+    "Validation cannot guarantee a Kaggle score."
+  ]
+}

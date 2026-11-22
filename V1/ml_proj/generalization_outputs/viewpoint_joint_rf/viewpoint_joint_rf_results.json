@@ -1,0 +1,3835 @@
+{
+  "fingerprint": "8b3f2d9d69ef8f4d350391d624c509e19c311fb86f208ed222ce6d713ae0b307",
+  "species": {
+    "hyena": {
+      "development": [
+        {
+          "seed": 120067,
+          "mode": "random",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.879855465221319,
+              "known_map5": 0.8409455128205129,
+              "unseen_map5": 0.9301242236024845,
+              "identity_macro_map5": 0.800740060337903,
+              "rare_gallery_1_or_2_map5": 0.6186274509803921,
+              "without_same_view_map5": 0.6276422764227643,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.899238782051282
+            },
+            "old_rf25": {
+              "map5": 0.8808039747064137,
+              "known_map5": 0.841426282051282,
+              "unseen_map5": 0.9316770186335404,
+              "identity_macro_map5": 0.8015565171888427,
+              "rare_gallery_1_or_2_map5": 0.6186274509803921,
+              "without_same_view_map5": 0.6276422764227643,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.9002403846153846
+            },
+            "old_rf50": {
+              "map5": 0.8817073170731706,
+              "known_map5": 0.8430288461538461,
+              "unseen_map5": 0.9316770186335404,
+              "identity_macro_map5": 0.8031985533136374,
+              "rare_gallery_1_or_2_map5": 0.6137254901960784,
+              "without_same_view_map5": 0.6215447154471545,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.8996794871794871
+            },
+            "joint_mlp": {
+              "map5": 0.8853432700993676,
+              "known_map5": 0.8254407051282051,
+              "unseen_map5": 0.9627329192546584,
+              "identity_macro_map5": 0.7931700131619447,
+              "rare_gallery_1_or_2_map5": 0.6029411764705882,
+              "without_same_view_map5": 0.6479674796747968,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1355064330685835,
+              "conditional_known_map5": 0.8957532051282051
+            },
+            "joint_rf25": {
+              "map5": 0.8880984643179766,
+              "known_map5": 0.8291266025641026,
+              "unseen_map5": 0.9642857142857143,
+              "identity_macro_map5": 0.7968857063357657,
+              "rare_gallery_1_or_2_map5": 0.6176470588235294,
+              "without_same_view_map5": 0.6528455284552845,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1355064330685835,
+              "conditional_known_map5": 0.8970753205128206
+            },
+            "joint_rf50": {
+              "map5": 0.8866757000903341,
+              "known_map5": 0.8278044871794872,
+              "unseen_map5": 0.9627329192546584,
+              "identity_macro_map5": 0.7946671330827098,
+              "rare_gallery_1_or_2_map5": 0.6112745098039215,
+              "without_same_view_map5": 0.640650406504065,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1355064330685835,
+              "conditional_known_map5": 0.8971955128205129
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8826784101174346,
+              "known_map5": 0.8387419871794872,
+              "unseen_map5": 0.9394409937888198,
+              "identity_macro_map5": 0.7979960355249127,
+              "rare_gallery_1_or_2_map5": 0.6029411764705882,
+              "without_same_view_map5": 0.616260162601626,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.8970753205128206
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8819331526648598,
+              "known_map5": 0.8374198717948718,
+              "unseen_map5": 0.9394409937888198,
+              "identity_macro_map5": 0.7966805821404939,
+              "rare_gallery_1_or_2_map5": 0.5965686274509804,
+              "without_same_view_map5": 0.6040650406504064,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13821974032686965,
+              "conditional_known_map5": 0.8971955128205129
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.879810298102981,
+              "known_map5": 0.8396634615384616,
+              "unseen_map5": 0.9316770186335404,
+              "identity_macro_map5": 0.7985999399219206,
+              "rare_gallery_1_or_2_map5": 0.5916666666666667,
+              "without_same_view_map5": 0.6113821138211382,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.137898700537829,
+              "conditional_known_map5": 0.9018429487179487
+            },
+            "old_rf25": {
+              "map5": 0.8824751580849142,
+              "known_map5": 0.8431891025641025,
+              "unseen_map5": 0.9332298136645962,
+              "identity_macro_map5": 0.8022078581850111,
+              "rare_gallery_1_or_2_map5": 0.5990196078431371,
+              "without_same_view_map5": 0.6101626016260162,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.137898700537829,
+              "conditional_known_map5": 0.9059695512820513
+            },
+            "old_rf50": {
+              "map5": 0.8818428184281842,
+              "known_map5": 0.8432692307692308,
+              "unseen_map5": 0.9316770186335404,
+              "identity_macro_map5": 0.8011961814836794,
+              "rare_gallery_1_or_2_map5": 0.5941176470588235,
+              "without_same_view_map5": 0.6121951219512195,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.137898700537829,
+              "conditional_known_map5": 0.9049679487179488
+            },
+            "joint_mlp": {
+              "map5": 0.8830623306233062,
+              "known_map5": 0.8282051282051283,
+              "unseen_map5": 0.9539337474120082,
+              "identity_macro_map5": 0.7913193756585976,
+              "rare_gallery_1_or_2_map5": 0.588235294117647,
+              "without_same_view_map5": 0.6495934959349593,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13698810459757865,
+              "conditional_known_map5": 0.9024038461538461
+            },
+            "joint_rf25": {
+              "map5": 0.884304426377597,
+              "known_map5": 0.8312099358974359,
+              "unseen_map5": 0.9528985507246376,
+              "identity_macro_map5": 0.7953336563970164,
+              "rare_gallery_1_or_2_map5": 0.6029411764705881,
+              "without_same_view_map5": 0.6495934959349593,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13698810459757865,
+              "conditional_known_map5": 0.9008012820512821
+            },
+            "joint_rf50": {
+              "map5": 0.885230352303523,
+              "known_map5": 0.8328525641025641,
+              "unseen_map5": 0.9528985507246376,
+              "identity_macro_map5": 0.7971855082488681,
+              "rare_gallery_1_or_2_map5": 0.6078431372549019,
+              "without_same_view_map5": 0.6540650406504065,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13698810459757865,
+              "conditional_known_map5": 0.9036057692307692
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8818202348690153,
+              "known_map5": 0.8396233974358973,
+              "unseen_map5": 0.9363354037267081,
+              "identity_macro_map5": 0.7986103363383812,
+              "rare_gallery_1_or_2_map5": 0.6029411764705881,
+              "without_same_view_map5": 0.6008130081300813,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.137898700537829,
+              "conditional_known_map5": 0.9008012820512821
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8827461607949413,
+              "known_map5": 0.8424679487179488,
+              "unseen_map5": 0.9347826086956522,
+              "identity_macro_map5": 0.8009006149812162,
+              "rare_gallery_1_or_2_map5": 0.6078431372549019,
+              "without_same_view_map5": 0.6052845528455284,
+              "queries": 738,
+              "known_queries": 416,
+              "unseen_queries": 322,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.137898700537829,
+              "conditional_known_map5": 0.9036057692307692
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.0016711833785004514,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0011523228234766316,
+                0.004846375838926172
+              ],
+              "wins": 13,
+              "losses": 9
+            },
+            "old_rf50": {
+              "delta_map5": 0.00013550135501354995,
+              "paired_identity_bootstrap_delta_95": [
+                -0.002515473919913718,
+                0.002445625415268241
+              ],
+              "wins": 11,
+              "losses": 9
+            },
+            "joint_rf25": {
+              "delta_map5": -0.0037940379403794042,
+              "paired_identity_bootstrap_delta_95": [
+                -0.01684190766903397,
+                0.00726304771438394
+              ],
+              "wins": 21,
+              "losses": 27
+            },
+            "joint_rf50": {
+              "delta_map5": -0.0014453477868112017,
+              "paired_identity_bootstrap_delta_95": [
+                -0.01421019629127418,
+                0.009256250964655039
+              ],
+              "wins": 25,
+              "losses": 24
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -0.0008581752484191511,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005772294208661072,
+                0.00381625939849624
+              ],
+              "wins": 15,
+              "losses": 16
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.0008130081300813008,
+              "paired_identity_bootstrap_delta_95": [
+                -0.004307450864227282,
+                0.00581891983898449
+              ],
+              "wins": 19,
+              "losses": 14
+            }
+          }
+        },
+        {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8500414593698177,
+              "known_map5": 0.738409475465313,
+              "unseen_map5": 0.9573170731707317,
+              "identity_macro_map5": 0.7397347701968051,
+              "rare_gallery_1_or_2_map5": 0.6080459770114942,
+              "without_same_view_map5": 0.5094527363184079,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.8549915397631134
+            },
+            "old_rf25": {
+              "map5": 0.8499378109452737,
+              "known_map5": 0.7381979695431473,
+              "unseen_map5": 0.9573170731707317,
+              "identity_macro_map5": 0.7419788862340247,
+              "rare_gallery_1_or_2_map5": 0.6080459770114942,
+              "without_same_view_map5": 0.5094527363184079,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.8545685279187817
+            },
+            "old_rf50": {
+              "map5": 0.848818407960199,
+              "known_map5": 0.7371827411167512,
+              "unseen_map5": 0.9560975609756097,
+              "identity_macro_map5": 0.7410451410884568,
+              "rare_gallery_1_or_2_map5": 0.6057471264367815,
+              "without_same_view_map5": 0.5084577114427861,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.8571912013536379
+            },
+            "joint_mlp": {
+              "map5": 0.8520936981757876,
+              "known_map5": 0.7315989847715736,
+              "unseen_map5": 0.9678861788617886,
+              "identity_macro_map5": 0.7571828207810032,
+              "rare_gallery_1_or_2_map5": 0.6160919540229886,
+              "without_same_view_map5": 0.527860696517413,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16632108402505383,
+              "conditional_known_map5": 0.8526649746192894
+            },
+            "joint_rf25": {
+              "map5": 0.8529643449419568,
+              "known_map5": 0.7333756345177663,
+              "unseen_map5": 0.9678861788617886,
+              "identity_macro_map5": 0.757356036545352,
+              "rare_gallery_1_or_2_map5": 0.6160919540229886,
+              "without_same_view_map5": 0.5303482587064677,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16632108402505383,
+              "conditional_known_map5": 0.8550761421319798
+            },
+            "joint_rf50": {
+              "map5": 0.8516376451077944,
+              "known_map5": 0.7319373942470389,
+              "unseen_map5": 0.9666666666666667,
+              "identity_macro_map5": 0.754332640900927,
+              "rare_gallery_1_or_2_map5": 0.6074712643678161,
+              "without_same_view_map5": 0.531592039800995,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16632108402505383,
+              "conditional_known_map5": 0.856429780033841
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8508913764510779,
+              "known_map5": 0.7367597292724195,
+              "unseen_map5": 0.960569105691057,
+              "identity_macro_map5": 0.7453197271589491,
+              "rare_gallery_1_or_2_map5": 0.5988505747126437,
+              "without_same_view_map5": 0.48308457711442787,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.8550761421319798
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8506011608623549,
+              "known_map5": 0.7370135363790186,
+              "unseen_map5": 0.9597560975609756,
+              "identity_macro_map5": 0.744451128004296,
+              "rare_gallery_1_or_2_map5": 0.6074712643678161,
+              "without_same_view_map5": 0.48681592039800997,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1452939816440101,
+              "conditional_known_map5": 0.856429780033841
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8549751243781095,
+              "known_map5": 0.748477157360406,
+              "unseen_map5": 0.9573170731707317,
+              "identity_macro_map5": 0.7519599897865568,
+              "rare_gallery_1_or_2_map5": 0.6005747126436781,
+              "without_same_view_map5": 0.509950248756219,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14533445487025354,
+              "conditional_known_map5": 0.8662859560067682
+            },
+            "old_rf25": {
+              "map5": 0.8532752902155887,
+              "known_map5": 0.7450084602368866,
+              "unseen_map5": 0.9573170731707317,
+              "identity_macro_map5": 0.7477864813027035,
+              "rare_gallery_1_or_2_map5": 0.5988505747126437,
+              "without_same_view_map5": 0.5109452736318408,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14533445487025354,
+              "conditional_known_map5": 0.8653130287648054
+            },
+            "old_rf50": {
+              "map5": 0.8509121061359866,
+              "known_map5": 0.7418781725888325,
+              "unseen_map5": 0.9556910569105692,
+              "identity_macro_map5": 0.7429585041348248,
+              "rare_gallery_1_or_2_map5": 0.5890804597701149,
+              "without_same_view_map5": 0.49303482587064673,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14533445487025354,
+              "conditional_known_map5": 0.8588832487309644
+            },
+            "joint_mlp": {
+              "map5": 0.8548714759535656,
+              "known_map5": 0.7328257191201354,
+              "unseen_map5": 0.9721544715447153,
+              "identity_macro_map5": 0.750038092675684,
+              "rare_gallery_1_or_2_map5": 0.5856321839080458,
+              "without_same_view_map5": 0.5276119402985074,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1556773878654088,
+              "conditional_known_map5": 0.8579103214890017
+            },
+            "joint_rf25": {
+              "map5": 0.8562810945273631,
+              "known_map5": 0.7337986463620981,
+              "unseen_map5": 0.9739837398373983,
+              "identity_macro_map5": 0.7500995938455595,
+              "rare_gallery_1_or_2_map5": 0.5925287356321838,
+              "without_same_view_map5": 0.5221393034825871,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1556773878654088,
+              "conditional_known_map5": 0.8593908629441624
+            },
+            "joint_rf50": {
+              "map5": 0.8548922056384742,
+              "known_map5": 0.7309644670050761,
+              "unseen_map5": 0.9739837398373983,
+              "identity_macro_map5": 0.746029299060979,
+              "rare_gallery_1_or_2_map5": 0.5959770114942529,
+              "without_same_view_map5": 0.5253731343283582,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1556773878654088,
+              "conditional_known_map5": 0.8596023688663281
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8535862354892205,
+              "known_map5": 0.7409898477157361,
+              "unseen_map5": 0.961788617886179,
+              "identity_macro_map5": 0.7457813819063183,
+              "rare_gallery_1_or_2_map5": 0.5925287356321838,
+              "without_same_view_map5": 0.4898009950248757,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14533445487025354,
+              "conditional_known_map5": 0.8593908629441624
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8515754560530681,
+              "known_map5": 0.7419627749576989,
+              "unseen_map5": 0.9569105691056912,
+              "identity_macro_map5": 0.7443620540605422,
+              "rare_gallery_1_or_2_map5": 0.5959770114942529,
+              "without_same_view_map5": 0.500497512437811,
+              "queries": 804,
+              "known_queries": 394,
+              "unseen_queries": 410,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14533445487025354,
+              "conditional_known_map5": 0.8596023688663281
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.0033374792703150915,
+              "paired_identity_bootstrap_delta_95": [
+                -5.777456754397058e-05,
+                0.007092887716884505
+              ],
+              "wins": 23,
+              "losses": 9
+            },
+            "old_rf50": {
+              "delta_map5": 0.002093698175787728,
+              "paired_identity_bootstrap_delta_95": [
+                -0.001056306224498444,
+                0.005564286597428287
+              ],
+              "wins": 17,
+              "losses": 12
+            },
+            "joint_rf25": {
+              "delta_map5": 0.0033167495854063023,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0029401114953438753,
+                0.009871565202643807
+              ],
+              "wins": 27,
+              "losses": 22
+            },
+            "joint_rf50": {
+              "delta_map5": 0.0032545605306799337,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0027583490252020924,
+                0.009517813551428132
+              ],
+              "wins": 24,
+              "losses": 18
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.0026948590381426205,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0017393051041927063,
+                0.006997352666625926
+              ],
+              "wins": 21,
+              "losses": 17
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.000974295190713101,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0029872922117900567,
+                0.005101776474009244
+              ],
+              "wins": 15,
+              "losses": 14
+            }
+          }
+        },
+        {
+          "seed": 120111,
+          "mode": "view",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.6565749235474007,
+              "known_map5": 0.4218702865761689,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5498771354990567,
+              "rare_gallery_1_or_2_map5": 0.27474747474747474,
+              "without_same_view_map5": 0.4068992248062015,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6133107088989441
+            },
+            "old_rf25": {
+              "map5": 0.6581258191349935,
+              "known_map5": 0.42454751131221713,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5514575952691716,
+              "rare_gallery_1_or_2_map5": 0.27390572390572393,
+              "without_same_view_map5": 0.4096511627906977,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6140271493212669
+            },
+            "old_rf50": {
+              "map5": 0.6583005679335954,
+              "known_map5": 0.4248491704374057,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5514908269526496,
+              "rare_gallery_1_or_2_map5": 0.2717171717171717,
+              "without_same_view_map5": 0.4099612403100775,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6149321266968325
+            },
+            "joint_mlp": {
+              "map5": 0.655832241153342,
+              "known_map5": 0.41945701357466064,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5471905167902704,
+              "rare_gallery_1_or_2_map5": 0.26700336700336696,
+              "without_same_view_map5": 0.40441860465116275,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.29795415542994336,
+              "conditional_known_map5": 0.5977375565610858
+            },
+            "joint_rf25": {
+              "map5": 0.6580602883355178,
+              "known_map5": 0.4233031674208145,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5490540323114215,
+              "rare_gallery_1_or_2_map5": 0.26616161616161615,
+              "without_same_view_map5": 0.4083720930232559,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.29795415542994336,
+              "conditional_known_map5": 0.6037707390648567
+            },
+            "joint_rf50": {
+              "map5": 0.6590650939274793,
+              "known_map5": 0.4250377073906486,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5496903213097795,
+              "rare_gallery_1_or_2_map5": 0.264983164983165,
+              "without_same_view_map5": 0.41015503875968995,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.29795415542994336,
+              "conditional_known_map5": 0.6085218702865762
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.65478374836173,
+              "known_map5": 0.41877828054298644,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5479779122082078,
+              "rare_gallery_1_or_2_map5": 0.2712121212121212,
+              "without_same_view_map5": 0.4037209302325582,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6037707390648567
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.6564438619484491,
+              "known_map5": 0.4216440422322775,
+              "unseen_map5": 0.9797507788161994,
+              "identity_macro_map5": 0.5487373539159254,
+              "rare_gallery_1_or_2_map5": 0.27003367003367007,
+              "without_same_view_map5": 0.4066666666666667,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2646133720331292,
+              "conditional_known_map5": 0.6085218702865762
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.6637614678899082,
+              "known_map5": 0.43201357466063345,
+              "unseen_map5": 0.9828660436137072,
+              "identity_macro_map5": 0.5554602212237679,
+              "rare_gallery_1_or_2_map5": 0.29949494949494954,
+              "without_same_view_map5": 0.4173255813953488,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2657215322459027,
+              "conditional_known_map5": 0.6383861236802413
+            },
+            "old_rf25": {
+              "map5": 0.6649191786806464,
+              "known_map5": 0.43514328808446456,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5578744052881983,
+              "rare_gallery_1_or_2_map5": 0.2991582491582491,
+              "without_same_view_map5": 0.4205426356589147,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2657215322459027,
+              "conditional_known_map5": 0.6414027149321267
+            },
+            "old_rf50": {
+              "map5": 0.6652905198776758,
+              "known_map5": 0.43578431372549015,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5588872222923946,
+              "rare_gallery_1_or_2_map5": 0.2912457912457912,
+              "without_same_view_map5": 0.42120155038759693,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2657215322459027,
+              "conditional_known_map5": 0.6400452488687782
+            },
+            "joint_mlp": {
+              "map5": 0.6756225425950196,
+              "known_map5": 0.45060331825037714,
+              "unseen_map5": 0.9854620976116303,
+              "identity_macro_map5": 0.5660814106072727,
+              "rare_gallery_1_or_2_map5": 0.29393939393939394,
+              "without_same_view_map5": 0.4364341085271318,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.31681658383445743,
+              "conditional_known_map5": 0.6543740573152338
+            },
+            "joint_rf25": {
+              "map5": 0.6727173438182612,
+              "known_map5": 0.4452111613876319,
+              "unseen_map5": 0.985981308411215,
+              "identity_macro_map5": 0.5624517438864729,
+              "rare_gallery_1_or_2_map5": 0.29023569023569024,
+              "without_same_view_map5": 0.430891472868217,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.31681658383445743,
+              "conditional_known_map5": 0.6454374057315233
+            },
+            "joint_rf50": {
+              "map5": 0.6722367846221057,
+              "known_map5": 0.4443815987933635,
+              "unseen_map5": 0.985981308411215,
+              "identity_macro_map5": 0.5631774000493212,
+              "rare_gallery_1_or_2_map5": 0.28939393939393937,
+              "without_same_view_map5": 0.43003875968992245,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.31681658383445743,
+              "conditional_known_map5": 0.6479638009049773
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.6703145478374836,
+              "known_map5": 0.4444570135746606,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5633489993403786,
+              "rare_gallery_1_or_2_map5": 0.2952861952861953,
+              "without_same_view_map5": 0.4301162790697674,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2657215322459027,
+              "conditional_known_map5": 0.6454374057315233
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.669833988641328,
+              "known_map5": 0.44362745098039214,
+              "unseen_map5": 0.9813084112149533,
+              "identity_macro_map5": 0.5639822909712072,
+              "rare_gallery_1_or_2_map5": 0.29444444444444445,
+              "without_same_view_map5": 0.4292635658914728,
+              "queries": 763,
+              "known_queries": 442,
+              "unseen_queries": 321,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2657215322459027,
+              "conditional_known_map5": 0.6479638009049773
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.006793359545653124,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0013607083364105598,
+                0.015044917254058588
+              ],
+              "wins": 57,
+              "losses": 30
+            },
+            "old_rf50": {
+              "delta_map5": 0.006989951944080385,
+              "paired_identity_bootstrap_delta_95": [
+                0.00045437936775267617,
+                0.013952559187516813
+              ],
+              "wins": 55,
+              "losses": 25
+            },
+            "joint_rf25": {
+              "delta_map5": 0.014657055482743556,
+              "paired_identity_bootstrap_delta_95": [
+                0.007914915655784565,
+                0.02255202894610554
+              ],
+              "wins": 74,
+              "losses": 17
+            },
+            "joint_rf50": {
+              "delta_map5": 0.013171690694626476,
+              "paired_identity_bootstrap_delta_95": [
+                0.006897453624007807,
+                0.020083275254619923
+              ],
+              "wins": 71,
+              "losses": 16
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.015530799475753605,
+              "paired_identity_bootstrap_delta_95": [
+                0.009054721520628058,
+                0.022778668173808053
+              ],
+              "wins": 69,
+              "losses": 13
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.013390126692878984,
+              "paired_identity_bootstrap_delta_95": [
+                0.007427512457681919,
+                0.019575356012658227
+              ],
+              "wins": 66,
+              "losses": 12
+            }
+          }
+        }
+      ],
+      "selection": {
+        "variant": null,
+        "candidates": {
+          "old_rf25": {
+            "mean_gain": 0.0039340073981561545,
+            "guard_failures": [
+              "random:rare_gallery_1_or_2_map5",
+              "random:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "old_rf50": {
+            "mean_gain": 0.003073050491627205,
+            "guard_failures": [
+              "random:rare_gallery_1_or_2_map5",
+              "burst:rare_gallery_1_or_2_map5",
+              "burst:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf25": {
+            "mean_gain": 0.004726589042590046,
+            "guard_failures": [
+              "random:map5",
+              "random:unseen_map5",
+              "random:rare_gallery_1_or_2_map5",
+              "burst:rare_gallery_1_or_2_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf50": {
+            "mean_gain": 0.004993634479498373,
+            "guard_failures": [
+              "random:unseen_map5",
+              "burst:rare_gallery_1_or_2_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf25_shared_novelty": {
+            "mean_gain": 0.005789161088492256,
+            "guard_failures": [
+              "random:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf50_shared_novelty": {
+            "mean_gain": 0.005059143337891185,
+            "guard_failures": [
+              "burst:rare_gallery_1_or_2_map5"
+            ],
+            "eligible": false
+          }
+        },
+        "uses_confirmation": false
+      },
+      "confirmation": [
+        {
+          "seed": 120181,
+          "mode": "random",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.9218785796105383,
+              "known_map5": 0.8256064690026953,
+              "unseen_map5": 0.9930278884462151,
+              "identity_macro_map5": 0.8045948194973589,
+              "rare_gallery_1_or_2_map5": 0.6324324324324324,
+              "without_same_view_map5": 0.5687074829931973,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11218431382965251,
+              "conditional_known_map5": 0.8974842767295599
+            },
+            "old_rf25": {
+              "map5": 0.9231195112638412,
+              "known_map5": 0.829874213836478,
+              "unseen_map5": 0.9920318725099602,
+              "identity_macro_map5": 0.8093927992953387,
+              "rare_gallery_1_or_2_map5": 0.6270270270270271,
+              "without_same_view_map5": 0.5642857142857143,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11218431382965251,
+              "conditional_known_map5": 0.8988319856244383
+            },
+            "old_rf50": {
+              "map5": 0.9239786177930509,
+              "known_map5": 0.8332434860736747,
+              "unseen_map5": 0.9910358565737052,
+              "identity_macro_map5": 0.8124268342259254,
+              "rare_gallery_1_or_2_map5": 0.6279279279279278,
+              "without_same_view_map5": 0.5506802721088435,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11218431382965251,
+              "conditional_known_map5": 0.9042228212039534
+            },
+            "joint_mlp": {
+              "map5": 0.9130966017563954,
+              "known_map5": 0.8296495956873315,
+              "unseen_map5": 0.9747675962815405,
+              "identity_macro_map5": 0.8081303228308558,
+              "rare_gallery_1_or_2_map5": 0.6472972972972972,
+              "without_same_view_map5": 0.6051020408163265,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10803201615050118,
+              "conditional_known_map5": 0.9013926325247079
+            },
+            "joint_rf25": {
+              "map5": 0.9154448262695685,
+              "known_map5": 0.8333782569631626,
+              "unseen_map5": 0.9760956175298805,
+              "identity_macro_map5": 0.8111653351638977,
+              "rare_gallery_1_or_2_map5": 0.6509009009009009,
+              "without_same_view_map5": 0.6078231292517007,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10803201615050118,
+              "conditional_known_map5": 0.904941599281222
+            },
+            "joint_rf50": {
+              "map5": 0.9162848415425736,
+              "known_map5": 0.8340071877807725,
+              "unseen_map5": 0.9770916334661355,
+              "identity_macro_map5": 0.813259084588776,
+              "rare_gallery_1_or_2_map5": 0.6509009009009009,
+              "without_same_view_map5": 0.5976190476190476,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10803201615050118,
+              "conditional_known_map5": 0.9042677448337826
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.9211722031309659,
+              "known_map5": 0.8279874213836478,
+              "unseen_map5": 0.9900398406374502,
+              "identity_macro_map5": 0.8080327882062636,
+              "rare_gallery_1_or_2_map5": 0.6238738738738738,
+              "without_same_view_map5": 0.5568027210884353,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11218431382965251,
+              "conditional_known_map5": 0.904941599281222
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.9208667430316916,
+              "known_map5": 0.8286163522012577,
+              "unseen_map5": 0.9890438247011952,
+              "identity_macro_map5": 0.8061245431945704,
+              "rare_gallery_1_or_2_map5": 0.5968468468468469,
+              "without_same_view_map5": 0.5465986394557822,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11218431382965251,
+              "conditional_known_map5": 0.9042677448337826
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.9191485299732722,
+              "known_map5": 0.8218778077268643,
+              "unseen_map5": 0.9910358565737052,
+              "identity_macro_map5": 0.7998693451906038,
+              "rare_gallery_1_or_2_map5": 0.6022522522522522,
+              "without_same_view_map5": 0.5591836734693877,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11313894362798356,
+              "conditional_known_map5": 0.901392632524708
+            },
+            "old_rf25": {
+              "map5": 0.919663993890798,
+              "known_map5": 0.8257861635220126,
+              "unseen_map5": 0.9890438247011952,
+              "identity_macro_map5": 0.8040259712684122,
+              "rare_gallery_1_or_2_map5": 0.6157657657657657,
+              "without_same_view_map5": 0.5591836734693877,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11313894362798356,
+              "conditional_known_map5": 0.9023360287511231
+            },
+            "old_rf50": {
+              "map5": 0.9222985872470408,
+              "known_map5": 0.8319856244384547,
+              "unseen_map5": 0.9890438247011952,
+              "identity_macro_map5": 0.8073725972751369,
+              "rare_gallery_1_or_2_map5": 0.5990990990990991,
+              "without_same_view_map5": 0.5438775510204081,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11313894362798356,
+              "conditional_known_map5": 0.9030098831985625
+            },
+            "joint_mlp": {
+              "map5": 0.9163039327987782,
+              "known_map5": 0.8340521114106019,
+              "unseen_map5": 0.9770916334661355,
+              "identity_macro_map5": 0.8177512707004203,
+              "rare_gallery_1_or_2_map5": 0.6572072072072072,
+              "without_same_view_map5": 0.5982993197278912,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10294975830108294,
+              "conditional_known_map5": 0.9008535489667564
+            },
+            "joint_rf25": {
+              "map5": 0.9164948453608248,
+              "known_map5": 0.8358490566037735,
+              "unseen_map5": 0.9760956175298805,
+              "identity_macro_map5": 0.8185328372455337,
+              "rare_gallery_1_or_2_map5": 0.6585585585585585,
+              "without_same_view_map5": 0.5982993197278912,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10294975830108294,
+              "conditional_known_map5": 0.9008535489667564
+            },
+            "joint_rf50": {
+              "map5": 0.9169530355097365,
+              "known_map5": 0.8369272237196765,
+              "unseen_map5": 0.9760956175298805,
+              "identity_macro_map5": 0.8181736619268469,
+              "rare_gallery_1_or_2_map5": 0.6585585585585585,
+              "without_same_view_map5": 0.5948979591836734,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10294975830108294,
+              "conditional_known_map5": 0.9015723270440252
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.9210767468499428,
+              "known_map5": 0.8264150943396226,
+              "unseen_map5": 0.9910358565737052,
+              "identity_macro_map5": 0.8088301709001982,
+              "rare_gallery_1_or_2_map5": 0.6180180180180179,
+              "without_same_view_map5": 0.567687074829932,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11313894362798356,
+              "conditional_known_map5": 0.9008535489667564
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.9221076746849943,
+              "known_map5": 0.8301886792452831,
+              "unseen_map5": 0.9900398406374502,
+              "identity_macro_map5": 0.8084372551131936,
+              "rare_gallery_1_or_2_map5": 0.6045045045045044,
+              "without_same_view_map5": 0.5540816326530612,
+              "queries": 873,
+              "known_queries": 371,
+              "unseen_queries": 502,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.11313894362798356,
+              "conditional_known_map5": 0.9015723270440252
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": -0.0034555173730431467,
+              "paired_identity_bootstrap_delta_95": [
+                -0.007599017961082061,
+                -0.00037095867310116585
+              ],
+              "wins": 12,
+              "losses": 15
+            },
+            "old_rf50": {
+              "delta_map5": -0.0016800305460099273,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005203892569193263,
+                0.0014631697408871323
+              ],
+              "wins": 9,
+              "losses": 12
+            },
+            "joint_rf25": {
+              "delta_map5": 0.0010500190912562045,
+              "paired_identity_bootstrap_delta_95": [
+                -0.004388188015855097,
+                0.006000811182898889
+              ],
+              "wins": 21,
+              "losses": 18
+            },
+            "joint_rf50": {
+              "delta_map5": 0.0006681939671630397,
+              "paired_identity_bootstrap_delta_95": [
+                -0.00411617031604607,
+                0.005280624904565582
+              ],
+              "wins": 19,
+              "losses": 17
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -9.545628102329201e-05,
+              "paired_identity_bootstrap_delta_95": [
+                -0.00484147672667712,
+                0.004528845973393826
+              ],
+              "wins": 16,
+              "losses": 15
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.0012409316533027875,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0024788991234398817,
+                0.005121217963631557
+              ],
+              "wins": 15,
+              "losses": 12
+            }
+          }
+        },
+        {
+          "seed": 120191,
+          "mode": "burst",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8488190730837789,
+              "known_map5": 0.7461192810457515,
+              "unseen_map5": 0.9720588235294118,
+              "identity_macro_map5": 0.7344422609507998,
+              "rare_gallery_1_or_2_map5": 0.5116666666666666,
+              "without_same_view_map5": 0.5045454545454546,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13651173649949605,
+              "conditional_known_map5": 0.8543300653594771
+            },
+            "old_rf25": {
+              "map5": 0.8515597147950089,
+              "known_map5": 0.7486928104575165,
+              "unseen_map5": 0.975,
+              "identity_macro_map5": 0.7389535143769015,
+              "rare_gallery_1_or_2_map5": 0.5244444444444444,
+              "without_same_view_map5": 0.5114718614718615,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13651173649949605,
+              "conditional_known_map5": 0.8596813725490194
+            },
+            "old_rf50": {
+              "map5": 0.8519607843137255,
+              "known_map5": 0.7469771241830065,
+              "unseen_map5": 0.9779411764705882,
+              "identity_macro_map5": 0.7360884309046074,
+              "rare_gallery_1_or_2_map5": 0.5288888888888889,
+              "without_same_view_map5": 0.5043290043290044,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13651173649949605,
+              "conditional_known_map5": 0.8629901960784313
+            },
+            "joint_mlp": {
+              "map5": 0.8515819964349376,
+              "known_map5": 0.7566993464052286,
+              "unseen_map5": 0.9654411764705882,
+              "identity_macro_map5": 0.7530678161327277,
+              "rare_gallery_1_or_2_map5": 0.565,
+              "without_same_view_map5": 0.5532467532467533,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1484824078623701,
+              "conditional_known_map5": 0.8604166666666667
+            },
+            "joint_rf25": {
+              "map5": 0.8535427807486632,
+              "known_map5": 0.7576388888888889,
+              "unseen_map5": 0.9686274509803923,
+              "identity_macro_map5": 0.7560257038332622,
+              "rare_gallery_1_or_2_map5": 0.5788888888888888,
+              "without_same_view_map5": 0.5478354978354978,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1484824078623701,
+              "conditional_known_map5": 0.863562091503268
+            },
+            "joint_rf50": {
+              "map5": 0.8542112299465241,
+              "known_map5": 0.7576388888888888,
+              "unseen_map5": 0.9700980392156864,
+              "identity_macro_map5": 0.7558067815064968,
+              "rare_gallery_1_or_2_map5": 0.5827777777777777,
+              "without_same_view_map5": 0.5430735930735932,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1484824078623701,
+              "conditional_known_map5": 0.8635620915032679
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8526515151515152,
+              "known_map5": 0.7457924836601306,
+              "unseen_map5": 0.9808823529411764,
+              "identity_macro_map5": 0.7384061436022221,
+              "rare_gallery_1_or_2_map5": 0.5288888888888889,
+              "without_same_view_map5": 0.5045454545454545,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13651173649949605,
+              "conditional_known_map5": 0.863562091503268
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8522058823529413,
+              "known_map5": 0.7462009803921567,
+              "unseen_map5": 0.9794117647058823,
+              "identity_macro_map5": 0.7384812491430138,
+              "rare_gallery_1_or_2_map5": 0.5327777777777777,
+              "without_same_view_map5": 0.5019480519480519,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13651173649949605,
+              "conditional_known_map5": 0.8635620915032679
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8549019607843138,
+              "known_map5": 0.7511437908496733,
+              "unseen_map5": 0.9794117647058823,
+              "identity_macro_map5": 0.7410870262898251,
+              "rare_gallery_1_or_2_map5": 0.5038888888888888,
+              "without_same_view_map5": 0.5112554112554113,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13571758443459622,
+              "conditional_known_map5": 0.8594771241830065
+            },
+            "old_rf25": {
+              "map5": 0.8552139037433155,
+              "known_map5": 0.7517156862745098,
+              "unseen_map5": 0.9794117647058823,
+              "identity_macro_map5": 0.7441731218391561,
+              "rare_gallery_1_or_2_map5": 0.5355555555555555,
+              "without_same_view_map5": 0.5054112554112554,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13571758443459622,
+              "conditional_known_map5": 0.8644607843137256
+            },
+            "old_rf50": {
+              "map5": 0.8561051693404634,
+              "known_map5": 0.7521241830065359,
+              "unseen_map5": 0.9808823529411764,
+              "identity_macro_map5": 0.7434799323769913,
+              "rare_gallery_1_or_2_map5": 0.5305555555555556,
+              "without_same_view_map5": 0.4937229437229438,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13571758443459622,
+              "conditional_known_map5": 0.864297385620915
+            },
+            "joint_mlp": {
+              "map5": 0.8427807486631016,
+              "known_map5": 0.7325980392156862,
+              "unseen_map5": 0.975,
+              "identity_macro_map5": 0.7352205357542171,
+              "rare_gallery_1_or_2_map5": 0.5244444444444445,
+              "without_same_view_map5": 0.49372294372294373,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1512902587173309,
+              "conditional_known_map5": 0.8563316993464052
+            },
+            "joint_rf25": {
+              "map5": 0.8438948306595365,
+              "known_map5": 0.734640522875817,
+              "unseen_map5": 0.975,
+              "identity_macro_map5": 0.7360997114985888,
+              "rare_gallery_1_or_2_map5": 0.5355555555555556,
+              "without_same_view_map5": 0.4976190476190477,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1512902587173309,
+              "conditional_known_map5": 0.8611519607843137
+            },
+            "joint_rf50": {
+              "map5": 0.8447860962566844,
+              "known_map5": 0.7350490196078431,
+              "unseen_map5": 0.9764705882352941,
+              "identity_macro_map5": 0.7345587710483347,
+              "rare_gallery_1_or_2_map5": 0.5288888888888889,
+              "without_same_view_map5": 0.4906926406926407,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1512902587173309,
+              "conditional_known_map5": 0.8601715686274508
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8519162210338681,
+              "known_map5": 0.7444444444444445,
+              "unseen_map5": 0.9808823529411764,
+              "identity_macro_map5": 0.7387358588216432,
+              "rare_gallery_1_or_2_map5": 0.5188888888888888,
+              "without_same_view_map5": 0.4976190476190477,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13571758443459622,
+              "conditional_known_map5": 0.8611519607843137
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8508021390374331,
+              "known_map5": 0.7424019607843136,
+              "unseen_map5": 0.9808823529411764,
+              "identity_macro_map5": 0.7335592974563564,
+              "rare_gallery_1_or_2_map5": 0.5122222222222222,
+              "without_same_view_map5": 0.4777056277056277,
+              "queries": 748,
+              "known_queries": 408,
+              "unseen_queries": 340,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13571758443459622,
+              "conditional_known_map5": 0.8601715686274508
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.0036541889483065956,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0011270928041732038,
+                0.00877956449642171
+              ],
+              "wins": 28,
+              "losses": 15
+            },
+            "old_rf50": {
+              "delta_map5": 0.004144385026737967,
+              "paired_identity_bootstrap_delta_95": [
+                0.0005287099863479839,
+                0.008287749669051202
+              ],
+              "wins": 23,
+              "losses": 10
+            },
+            "joint_rf25": {
+              "delta_map5": -0.00964795008912656,
+              "paired_identity_bootstrap_delta_95": [
+                -0.019787418488428028,
+                -0.0008378180852906067
+              ],
+              "wins": 20,
+              "losses": 38
+            },
+            "joint_rf50": {
+              "delta_map5": -0.009425133689839571,
+              "paired_identity_bootstrap_delta_95": [
+                -0.018751380172013016,
+                -0.0015950367838922625
+              ],
+              "wins": 18,
+              "losses": 35
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -0.0007352941176470586,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005363691232882823,
+                0.0034716876205226305
+              ],
+              "wins": 16,
+              "losses": 20
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": -0.0014037433155080212,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005925827074567784,
+                0.0028242962712807136
+              ],
+              "wins": 14,
+              "losses": 19
+            }
+          }
+        },
+        {
+          "seed": 120193,
+          "mode": "view",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.6277369281045752,
+              "known_map5": 0.3954954954954955,
+              "unseen_map5": 0.9611940298507463,
+              "identity_macro_map5": 0.5081550881736525,
+              "rare_gallery_1_or_2_map5": 0.2237333333333333,
+              "without_same_view_map5": 0.38404558404558403,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3202338715049261,
+              "conditional_known_map5": 0.5602910602910602
+            },
+            "old_rf25": {
+              "map5": 0.6296364379084967,
+              "known_map5": 0.3987179487179487,
+              "unseen_map5": 0.9611940298507463,
+              "identity_macro_map5": 0.5095041402033976,
+              "rare_gallery_1_or_2_map5": 0.21813333333333332,
+              "without_same_view_map5": 0.38735754985754983,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3202338715049261,
+              "conditional_known_map5": 0.5645183645183645
+            },
+            "old_rf50": {
+              "map5": 0.6321282679738561,
+              "known_map5": 0.403984753984754,
+              "unseen_map5": 0.9597014925373134,
+              "identity_macro_map5": 0.5139187922913171,
+              "rare_gallery_1_or_2_map5": 0.21906666666666666,
+              "without_same_view_map5": 0.39277065527065524,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3202338715049261,
+              "conditional_known_map5": 0.565869715869716
+            },
+            "joint_mlp": {
+              "map5": 0.6445669934640523,
+              "known_map5": 0.43201663201663204,
+              "unseen_map5": 0.9497512437810944,
+              "identity_macro_map5": 0.5288155198303713,
+              "rare_gallery_1_or_2_map5": 0.22186666666666666,
+              "without_same_view_map5": 0.4215811965811966,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3448316035006281,
+              "conditional_known_map5": 0.5831947331947331
+            },
+            "joint_rf25": {
+              "map5": 0.6447099673202615,
+              "known_map5": 0.4322591822591822,
+              "unseen_map5": 0.9497512437810944,
+              "identity_macro_map5": 0.5291278106748403,
+              "rare_gallery_1_or_2_map5": 0.21946666666666667,
+              "without_same_view_map5": 0.4218304843304843,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3448316035006281,
+              "conditional_known_map5": 0.5819126819126819
+            },
+            "joint_rf50": {
+              "map5": 0.6441789215686274,
+              "known_map5": 0.431011781011781,
+              "unseen_map5": 0.9502487562189054,
+              "identity_macro_map5": 0.528600312183233,
+              "rare_gallery_1_or_2_map5": 0.2189333333333333,
+              "without_same_view_map5": 0.42054843304843303,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3448316035006281,
+              "conditional_known_map5": 0.577962577962578
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.6365400326797385,
+              "known_map5": 0.4104296604296604,
+              "unseen_map5": 0.9611940298507463,
+              "identity_macro_map5": 0.5185344779899236,
+              "rare_gallery_1_or_2_map5": 0.21946666666666667,
+              "without_same_view_map5": 0.3993945868945869,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3202338715049261,
+              "conditional_known_map5": 0.5819126819126819
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.6358047385620914,
+              "known_map5": 0.4112612612612613,
+              "unseen_map5": 0.9582089552238806,
+              "identity_macro_map5": 0.5191694618179767,
+              "rare_gallery_1_or_2_map5": 0.2189333333333333,
+              "without_same_view_map5": 0.40024928774928775,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3202338715049261,
+              "conditional_known_map5": 0.577962577962578
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.6158496732026143,
+              "known_map5": 0.3774081774081774,
+              "unseen_map5": 0.9582089552238806,
+              "identity_macro_map5": 0.49716387710199583,
+              "rare_gallery_1_or_2_map5": 0.2188,
+              "without_same_view_map5": 0.36545584045584045,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3196390802774787,
+              "conditional_known_map5": 0.5229036729036729
+            },
+            "old_rf25": {
+              "map5": 0.6233047385620915,
+              "known_map5": 0.39005544005544,
+              "unseen_map5": 0.9582089552238806,
+              "identity_macro_map5": 0.5072046146922384,
+              "rare_gallery_1_or_2_map5": 0.21919999999999998,
+              "without_same_view_map5": 0.3784544159544159,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3196390802774787,
+              "conditional_known_map5": 0.5431046431046431
+            },
+            "old_rf50": {
+              "map5": 0.632046568627451,
+              "known_map5": 0.40488565488565487,
+              "unseen_map5": 0.9582089552238806,
+              "identity_macro_map5": 0.5176816894143627,
+              "rare_gallery_1_or_2_map5": 0.22546666666666668,
+              "without_same_view_map5": 0.3936965811965812,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3196390802774787,
+              "conditional_known_map5": 0.5673250173250173
+            },
+            "joint_mlp": {
+              "map5": 0.6445465686274511,
+              "known_map5": 0.4285169785169785,
+              "unseen_map5": 0.954726368159204,
+              "identity_macro_map5": 0.5293704249087913,
+              "rare_gallery_1_or_2_map5": 0.23119999999999996,
+              "without_same_view_map5": 0.4175569800569801,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3236325345318783,
+              "conditional_known_map5": 0.596049896049896
+            },
+            "joint_rf25": {
+              "map5": 0.6463235294117646,
+              "known_map5": 0.43118503118503115,
+              "unseen_map5": 0.9552238805970149,
+              "identity_macro_map5": 0.5319699911841002,
+              "rare_gallery_1_or_2_map5": 0.23359999999999997,
+              "without_same_view_map5": 0.42029914529914525,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3236325345318783,
+              "conditional_known_map5": 0.60010395010395
+            },
+            "joint_rf50": {
+              "map5": 0.6469975490196079,
+              "known_map5": 0.4333679833679833,
+              "unseen_map5": 0.9537313432835821,
+              "identity_macro_map5": 0.5339770874981271,
+              "rare_gallery_1_or_2_map5": 0.23159999999999997,
+              "without_same_view_map5": 0.4224358974358975,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3236325345318783,
+              "conditional_known_map5": 0.6038115038115037
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.6420343137254901,
+              "known_map5": 0.4197505197505197,
+              "unseen_map5": 0.9611940298507463,
+              "identity_macro_map5": 0.525876304892394,
+              "rare_gallery_1_or_2_map5": 0.23359999999999997,
+              "without_same_view_map5": 0.40854700854700854,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3196390802774787,
+              "conditional_known_map5": 0.60010395010395
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.6439338235294119,
+              "known_map5": 0.4229729729729729,
+              "unseen_map5": 0.9611940298507463,
+              "identity_macro_map5": 0.5292860414704474,
+              "rare_gallery_1_or_2_map5": 0.23159999999999997,
+              "without_same_view_map5": 0.41175213675213673,
+              "queries": 816,
+              "known_queries": 481,
+              "unseen_queries": 335,
+              "gallery_identities": 164,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3196390802774787,
+              "conditional_known_map5": 0.6038115038115037
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": -0.006331699346405228,
+              "paired_identity_bootstrap_delta_95": [
+                -0.010962030032095373,
+                -0.0018594064776073145
+              ],
+              "wins": 22,
+              "losses": 50
+            },
+            "old_rf50": {
+              "delta_map5": -8.16993464052288e-05,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0035149466290581278,
+                0.003314766496896829
+              ],
+              "wins": 25,
+              "losses": 28
+            },
+            "joint_rf25": {
+              "delta_map5": 0.0016135620915032677,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0073854357704254275,
+                0.008564674150377727
+              ],
+              "wins": 54,
+              "losses": 33
+            },
+            "joint_rf50": {
+              "delta_map5": 0.002818627450980392,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0061224907846234855,
+                0.00962027936978361
+              ],
+              "wins": 53,
+              "losses": 29
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.005494281045751634,
+              "paired_identity_bootstrap_delta_95": [
+                0.0019047074336638564,
+                0.009363220960804374
+              ],
+              "wins": 49,
+              "losses": 24
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.00812908496732026,
+              "paired_identity_bootstrap_delta_95": [
+                0.004259160277020782,
+                0.012496297787120273
+              ],
+              "wins": 51,
+              "losses": 19
+            }
+          }
+        }
+      ],
+      "confirmation_check": null,
+      "accepted": false
+    },
+    "leopard": {
+      "development": [
+        {
+          "seed": 120067,
+          "mode": "random",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.9172852983988354,
+              "known_map5": 0.8352385685884692,
+              "unseen_map5": 0.9815680166147457,
+              "identity_macro_map5": 0.6893249103324385,
+              "rare_gallery_1_or_2_map5": 0.3055555555555556,
+              "without_same_view_map5": 0.34818481848184824,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260051,
+              "conditional_known_map5": 0.8858515573227302
+            },
+            "old_rf25": {
+              "map5": 0.9181077147016011,
+              "known_map5": 0.8351225977468524,
+              "unseen_map5": 0.9831256490134996,
+              "identity_macro_map5": 0.6874157230179304,
+              "rare_gallery_1_or_2_map5": 0.30517241379310345,
+              "without_same_view_map5": 0.3458745874587459,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260051,
+              "conditional_known_map5": 0.8864976805831676
+            },
+            "old_rf50": {
+              "map5": 0.9176055312954876,
+              "known_map5": 0.8338137839628893,
+              "unseen_map5": 0.9832554517133957,
+              "identity_macro_map5": 0.6863388654648022,
+              "rare_gallery_1_or_2_map5": 0.3013409961685824,
+              "without_same_view_map5": 0.3466996699669967,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260051,
+              "conditional_known_map5": 0.8868621603711068
+            },
+            "joint_mlp": {
+              "map5": 0.918551673944687,
+              "known_map5": 0.8417660702451955,
+              "unseen_map5": 0.97871235721703,
+              "identity_macro_map5": 0.7047357064242554,
+              "rare_gallery_1_or_2_map5": 0.3486590038314176,
+              "without_same_view_map5": 0.35973597359735976,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08539789086498176,
+              "conditional_known_map5": 0.8920974155069583
+            },
+            "joint_rf25": {
+              "map5": 0.9186681222707423,
+              "known_map5": 0.8402087475149106,
+              "unseen_map5": 0.9801401869158879,
+              "identity_macro_map5": 0.7037292469545531,
+              "rare_gallery_1_or_2_map5": 0.3467432950191571,
+              "without_same_view_map5": 0.3561056105610561,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08539789086498176,
+              "conditional_known_map5": 0.8917660702451955
+            },
+            "joint_rf50": {
+              "map5": 0.9180422125181951,
+              "known_map5": 0.8367958913187542,
+              "unseen_map5": 0.9816978193146417,
+              "identity_macro_map5": 0.6970620078930327,
+              "rare_gallery_1_or_2_map5": 0.325095785440613,
+              "without_same_view_map5": 0.34735973597359737,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08539789086498176,
+              "conditional_known_map5": 0.8897614314115307
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.9191921397379912,
+              "known_map5": 0.842064280980782,
+              "unseen_map5": 0.9796209761163032,
+              "identity_macro_map5": 0.6998377890488218,
+              "rare_gallery_1_or_2_map5": 0.3237547892720306,
+              "without_same_view_map5": 0.35115511551155115,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260051,
+              "conditional_known_map5": 0.8917660702451955
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.9181149927219797,
+              "known_map5": 0.8386182902584493,
+              "unseen_map5": 0.9803997923156801,
+              "identity_macro_map5": 0.6927010911802762,
+              "rare_gallery_1_or_2_map5": 0.3136015325670498,
+              "without_same_view_map5": 0.3424092409240924,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09913040889260051,
+              "conditional_known_map5": 0.8897614314115307
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.921302765647744,
+              "known_map5": 0.8438866799204772,
+              "unseen_map5": 0.9819574247144341,
+              "identity_macro_map5": 0.6939964798851307,
+              "rare_gallery_1_or_2_map5": 0.30938697318007663,
+              "without_same_view_map5": 0.3396039603960396,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10019752221430112,
+              "conditional_known_map5": 0.8870941020543407
+            },
+            "old_rf25": {
+              "map5": 0.9208951965065502,
+              "known_map5": 0.8419648774022531,
+              "unseen_map5": 0.9827362409138112,
+              "identity_macro_map5": 0.6899051482017325,
+              "rare_gallery_1_or_2_map5": 0.3044061302681992,
+              "without_same_view_map5": 0.3372937293729373,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10019752221430112,
+              "conditional_known_map5": 0.888833664678595
+            },
+            "old_rf50": {
+              "map5": 0.9199126637554584,
+              "known_map5": 0.839562624254473,
+              "unseen_map5": 0.9828660436137072,
+              "identity_macro_map5": 0.6907231472320021,
+              "rare_gallery_1_or_2_map5": 0.30670498084291187,
+              "without_same_view_map5": 0.3412541254125413,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10019752221430112,
+              "conditional_known_map5": 0.8891318754141816
+            },
+            "joint_mlp": {
+              "map5": 0.9179839883551674,
+              "known_map5": 0.8321073558648111,
+              "unseen_map5": 0.985267393561786,
+              "identity_macro_map5": 0.6944891238867492,
+              "rare_gallery_1_or_2_map5": 0.32681992337164745,
+              "without_same_view_map5": 0.32623762376237625,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08435876460873966,
+              "conditional_known_map5": 0.8859178263750829
+            },
+            "joint_rf25": {
+              "map5": 0.918580786026201,
+              "known_map5": 0.8318919814446654,
+              "unseen_map5": 0.9865005192107996,
+              "identity_macro_map5": 0.6964810660279125,
+              "rare_gallery_1_or_2_map5": 0.32854406130268204,
+              "without_same_view_map5": 0.3310231023102311,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08435876460873966,
+              "conditional_known_map5": 0.8873591782637509
+            },
+            "joint_rf50": {
+              "map5": 0.9181222707423581,
+              "known_map5": 0.8298542080848245,
+              "unseen_map5": 0.9872793354101765,
+              "identity_macro_map5": 0.694878783323786,
+              "rare_gallery_1_or_2_map5": 0.318007662835249,
+              "without_same_view_map5": 0.32359735973597364,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.08435876460873966,
+              "conditional_known_map5": 0.8864811133200796
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.9195633187772927,
+              "known_map5": 0.8405069582504969,
+              "unseen_map5": 0.9815031152647975,
+              "identity_macro_map5": 0.6956962426098439,
+              "rare_gallery_1_or_2_map5": 0.3227969348659004,
+              "without_same_view_map5": 0.3458745874587459,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10019752221430112,
+              "conditional_known_map5": 0.8873591782637509
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.9186681222707423,
+              "known_map5": 0.8374751491053678,
+              "unseen_map5": 0.9822819314641744,
+              "identity_macro_map5": 0.6907884055316401,
+              "rare_gallery_1_or_2_map5": 0.3122605363984674,
+              "without_same_view_map5": 0.3384488448844884,
+              "queries": 2290,
+              "known_queries": 1006,
+              "unseen_queries": 1284,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10019752221430112,
+              "conditional_known_map5": 0.8864811133200796
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.0027874818049490537,
+              "paired_identity_bootstrap_delta_95": [
+                -4.1128705916965795e-05,
+                0.007158760413092457
+              ],
+              "wins": 45,
+              "losses": 30
+            },
+            "old_rf50": {
+              "delta_map5": 0.0023071324599708877,
+              "paired_identity_bootstrap_delta_95": [
+                0.00018372798933350074,
+                0.00548919371021371
+              ],
+              "wins": 40,
+              "losses": 24
+            },
+            "joint_rf25": {
+              "delta_map5": -8.733624454148441e-05,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005930587095303238,
+                0.007319333792895379
+              ],
+              "wins": 50,
+              "losses": 53
+            },
+            "joint_rf50": {
+              "delta_map5": 8.005822416302776e-05,
+              "paired_identity_bootstrap_delta_95": [
+                -0.005135561668400463,
+                0.007188878310315022
+              ],
+              "wins": 49,
+              "losses": 49
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.00037117903930131,
+              "paired_identity_bootstrap_delta_95": [
+                -0.002858388637513637,
+                0.003741357004420542
+              ],
+              "wins": 36,
+              "losses": 38
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.0005531295487627365,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0018890561797839116,
+                0.003000854949328232
+              ],
+              "wins": 36,
+              "losses": 35
+            }
+          }
+        },
+        {
+          "seed": 120071,
+          "mode": "burst",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8611162009467095,
+              "known_map5": 0.7526307346807828,
+              "unseen_map5": 0.9596445221445221,
+              "identity_macro_map5": 0.6665348082999075,
+              "rare_gallery_1_or_2_map5": 0.31607142857142856,
+              "without_same_view_map5": 0.3725396825396825,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13974615072378335,
+              "conditional_known_map5": 0.8407603464870068
+            },
+            "old_rf25": {
+              "map5": 0.8659871736142922,
+              "known_map5": 0.756288097529676,
+              "unseen_map5": 0.9656177156177155,
+              "identity_macro_map5": 0.6657843767677692,
+              "rare_gallery_1_or_2_map5": 0.3121031746031746,
+              "without_same_view_map5": 0.36793650793650795,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13974615072378335,
+              "conditional_known_map5": 0.8461341033044594
+            },
+            "old_rf50": {
+              "map5": 0.867674454115132,
+              "known_map5": 0.7582290664100095,
+              "unseen_map5": 0.967074592074592,
+              "identity_macro_map5": 0.6654369021956958,
+              "rare_gallery_1_or_2_map5": 0.31170634920634915,
+              "without_same_view_map5": 0.3547619047619048,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13974615072378335,
+              "conditional_known_map5": 0.8490856592877768
+            },
+            "joint_mlp": {
+              "map5": 0.8546037562986715,
+              "known_map5": 0.7601379531600898,
+              "unseen_map5": 0.9403991841491843,
+              "identity_macro_map5": 0.6579718578528998,
+              "rare_gallery_1_or_2_map5": 0.27638888888888885,
+              "without_same_view_map5": 0.3841269841269841,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1463164915516425,
+              "conditional_known_map5": 0.8403111966634583
+            },
+            "joint_rf25": {
+              "map5": 0.8571995724538097,
+              "known_map5": 0.7629932627526468,
+              "unseen_map5": 0.9427593240093242,
+              "identity_macro_map5": 0.6562971546189685,
+              "rare_gallery_1_or_2_map5": 0.2716269841269841,
+              "without_same_view_map5": 0.37396825396825395,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1463164915516425,
+              "conditional_known_map5": 0.8432146294513956
+            },
+            "joint_rf50": {
+              "map5": 0.8593983814322798,
+              "known_map5": 0.76483798524222,
+              "unseen_map5": 0.9452797202797204,
+              "identity_macro_map5": 0.6544398407064842,
+              "rare_gallery_1_or_2_map5": 0.26428571428571423,
+              "without_same_view_map5": 0.3652380952380952,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1463164915516425,
+              "conditional_known_map5": 0.8451235162014757
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.865689418231791,
+              "known_map5": 0.7555020853384665,
+              "unseen_map5": 0.9657634032634032,
+              "identity_macro_map5": 0.6580355036393382,
+              "rare_gallery_1_or_2_map5": 0.2875,
+              "without_same_view_map5": 0.35333333333333333,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13974615072378335,
+              "conditional_known_map5": 0.8432146294513956
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8683005038937243,
+              "known_map5": 0.7581007378889959,
+              "unseen_map5": 0.9683857808857809,
+              "identity_macro_map5": 0.656576807275189,
+              "rare_gallery_1_or_2_map5": 0.28015873015873016,
+              "without_same_view_map5": 0.3446031746031746,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13974615072378335,
+              "conditional_known_map5": 0.8451235162014757
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8608031760574133,
+              "known_map5": 0.7535771575232596,
+              "unseen_map5": 0.9581876456876456,
+              "identity_macro_map5": 0.6686216793180955,
+              "rare_gallery_1_or_2_map5": 0.3327380952380952,
+              "without_same_view_map5": 0.37047619047619046,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14131780659941384,
+              "conditional_known_map5": 0.8454122553737569
+            },
+            "old_rf25": {
+              "map5": 0.8644907619483891,
+              "known_map5": 0.7542669233237087,
+              "unseen_map5": 0.9645979020979021,
+              "identity_macro_map5": 0.6694929894028576,
+              "rare_gallery_1_or_2_map5": 0.32757936507936514,
+              "without_same_view_map5": 0.3652380952380952,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14131780659941384,
+              "conditional_known_map5": 0.8464870067372473
+            },
+            "old_rf50": {
+              "map5": 0.8665216063521147,
+              "known_map5": 0.7548444016682707,
+              "unseen_map5": 0.9679487179487178,
+              "identity_macro_map5": 0.6687667640359677,
+              "rare_gallery_1_or_2_map5": 0.32123015873015875,
+              "without_same_view_map5": 0.360952380952381,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14131780659941384,
+              "conditional_known_map5": 0.8472569778633301
+            },
+            "joint_mlp": {
+              "map5": 0.8593907466788823,
+              "known_map5": 0.7665383381456529,
+              "unseen_map5": 0.9437208624708626,
+              "identity_macro_map5": 0.6687578107603412,
+              "rare_gallery_1_or_2_map5": 0.2998015873015873,
+              "without_same_view_map5": 0.3814285714285714,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13968945205019212,
+              "conditional_known_map5": 0.8338466474173886
+            },
+            "joint_rf25": {
+              "map5": 0.8623453962437013,
+              "known_map5": 0.7693776066730831,
+              "unseen_map5": 0.9467803030303029,
+              "identity_macro_map5": 0.6669197829186579,
+              "rare_gallery_1_or_2_map5": 0.29603174603174603,
+              "without_same_view_map5": 0.3717460317460317,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13968945205019212,
+              "conditional_known_map5": 0.8374879692011551
+            },
+            "joint_rf50": {
+              "map5": 0.8649183081386471,
+              "known_map5": 0.7715752325954444,
+              "unseen_map5": 0.949694055944056,
+              "identity_macro_map5": 0.6669816952761142,
+              "rare_gallery_1_or_2_map5": 0.2994047619047619,
+              "without_same_view_map5": 0.3736507936507937,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.13968945205019212,
+              "conditional_known_map5": 0.8418190567853705
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8628111162009466,
+              "known_map5": 0.7539461020211742,
+              "unseen_map5": 0.961684149184149,
+              "identity_macro_map5": 0.6603465425264142,
+              "rare_gallery_1_or_2_map5": 0.30793650793650795,
+              "without_same_view_map5": 0.35111111111111104,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14131780659941384,
+              "conditional_known_map5": 0.8374879692011551
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8664681630783325,
+              "known_map5": 0.7556945781199872,
+              "unseen_map5": 0.967074592074592,
+              "identity_macro_map5": 0.6639968306011941,
+              "rare_gallery_1_or_2_map5": 0.3113095238095238,
+              "without_same_view_map5": 0.3546031746031746,
+              "queries": 2183,
+              "known_queries": 1039,
+              "unseen_queries": 1144,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.14131780659941384,
+              "conditional_known_map5": 0.8418190567853705
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": -0.0014964116659031915,
+              "paired_identity_bootstrap_delta_95": [
+                -0.007686509463133263,
+                0.004413232116773108
+              ],
+              "wins": 55,
+              "losses": 58
+            },
+            "old_rf50": {
+              "delta_map5": -0.0011528477630172547,
+              "paired_identity_bootstrap_delta_95": [
+                -0.006322949024851088,
+                0.0036110826822274527
+              ],
+              "wins": 42,
+              "losses": 51
+            },
+            "joint_rf25": {
+              "delta_map5": 0.005145823789891587,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0014004633260658724,
+                0.011081433761515507
+              ],
+              "wins": 89,
+              "losses": 69
+            },
+            "joint_rf50": {
+              "delta_map5": 0.005519926706367384,
+              "paired_identity_bootstrap_delta_95": [
+                -0.00044697443642529124,
+                0.011223960998521788
+              ],
+              "wins": 87,
+              "losses": 63
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -0.0028783020308444035,
+              "paired_identity_bootstrap_delta_95": [
+                -0.008800569979572239,
+                0.00225163052602546
+              ],
+              "wins": 49,
+              "losses": 67
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": -0.0018323408153916637,
+              "paired_identity_bootstrap_delta_95": [
+                -0.00667800326543839,
+                0.0024567555422658986
+              ],
+              "wins": 45,
+              "losses": 56
+            }
+          }
+        },
+        {
+          "seed": 120111,
+          "mode": "view",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8147576147576147,
+              "known_map5": 0.5849473684210527,
+              "unseen_map5": 0.9728457639391745,
+              "identity_macro_map5": 0.5223429805322998,
+              "rare_gallery_1_or_2_map5": 0.20306122448979594,
+              "without_same_view_map5": 0.58300935925126,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993792,
+              "conditional_known_map5": 0.7053157894736841
+            },
+            "old_rf25": {
+              "map5": 0.8135707135707136,
+              "known_map5": 0.5794035087719298,
+              "unseen_map5": 0.9746560463432296,
+              "identity_macro_map5": 0.5188567343741747,
+              "rare_gallery_1_or_2_map5": 0.1973922902494331,
+              "without_same_view_map5": 0.5773218142548595,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993792,
+              "conditional_known_map5": 0.7039824561403508
+            },
+            "old_rf50": {
+              "map5": 0.8117045617045616,
+              "known_map5": 0.5732456140350877,
+              "unseen_map5": 0.9757422157856626,
+              "identity_macro_map5": 0.5154062895610362,
+              "rare_gallery_1_or_2_map5": 0.19013605442176873,
+              "without_same_view_map5": 0.5710043196544277,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993792,
+              "conditional_known_map5": 0.698859649122807
+            },
+            "joint_mlp": {
+              "map5": 0.8063849563849563,
+              "known_map5": 0.6021228070175438,
+              "unseen_map5": 0.9468983828143857,
+              "identity_macro_map5": 0.5253859891751549,
+              "rare_gallery_1_or_2_map5": 0.19965986394557825,
+              "without_same_view_map5": 0.5995500359971202,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.191363602318989,
+              "conditional_known_map5": 0.6993859649122808
+            },
+            "joint_rf25": {
+              "map5": 0.804997854997855,
+              "known_map5": 0.5988947368421053,
+              "unseen_map5": 0.9467776973207821,
+              "identity_macro_map5": 0.5240496426263394,
+              "rare_gallery_1_or_2_map5": 0.20056689342403627,
+              "without_same_view_map5": 0.596238300935925,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.191363602318989,
+              "conditional_known_map5": 0.6995964912280702
+            },
+            "joint_rf50": {
+              "map5": 0.8036465036465037,
+              "known_map5": 0.5941754385964912,
+              "unseen_map5": 0.9477431812696113,
+              "identity_macro_map5": 0.5203079000635029,
+              "rare_gallery_1_or_2_map5": 0.19444444444444445,
+              "without_same_view_map5": 0.5919366450683945,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.191363602318989,
+              "conditional_known_map5": 0.6995263157894737
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.812076362076362,
+              "known_map5": 0.572578947368421,
+              "unseen_map5": 0.9768283852280956,
+              "identity_macro_map5": 0.5124680981310059,
+              "rare_gallery_1_or_2_map5": 0.18356009070294785,
+              "without_same_view_map5": 0.5703203743700502,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993792,
+              "conditional_known_map5": 0.6995964912280702
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8118690118690118,
+              "known_map5": 0.5710175438596492,
+              "unseen_map5": 0.9775524981897176,
+              "identity_macro_map5": 0.5103005570943319,
+              "rare_gallery_1_or_2_map5": 0.1808390022675737,
+              "without_same_view_map5": 0.5687185025197984,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18486764717993792,
+              "conditional_known_map5": 0.6995263157894737
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8120835120835121,
+              "known_map5": 0.5741754385964911,
+              "unseen_map5": 0.9757422157856626,
+              "identity_macro_map5": 0.5064153601039687,
+              "rare_gallery_1_or_2_map5": 0.17811791383219955,
+              "without_same_view_map5": 0.5719582433405328,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18645620253976516,
+              "conditional_known_map5": 0.6889122807017544
+            },
+            "old_rf25": {
+              "map5": 0.8102388102388102,
+              "known_map5": 0.5670175438596492,
+              "unseen_map5": 0.9775524981897176,
+              "identity_macro_map5": 0.5046645505840573,
+              "rare_gallery_1_or_2_map5": 0.1707482993197279,
+              "without_same_view_map5": 0.5646148308135349,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18645620253976516,
+              "conditional_known_map5": 0.6885263157894737
+            },
+            "old_rf50": {
+              "map5": 0.8078507078507078,
+              "known_map5": 0.5601052631578948,
+              "unseen_map5": 0.9782766111513396,
+              "identity_macro_map5": 0.5002961009502148,
+              "rare_gallery_1_or_2_map5": 0.1693877551020408,
+              "without_same_view_map5": 0.5575233981281498,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18645620253976516,
+              "conditional_known_map5": 0.6833157894736843
+            },
+            "joint_mlp": {
+              "map5": 0.7983483483483482,
+              "known_map5": 0.5967017543859648,
+              "unseen_map5": 0.9370625150856868,
+              "identity_macro_map5": 0.520420317751152,
+              "rare_gallery_1_or_2_map5": 0.20510204081632652,
+              "without_same_view_map5": 0.5942584593232542,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.19537799073112158,
+              "conditional_known_map5": 0.6836666666666666
+            },
+            "joint_rf25": {
+              "map5": 0.7991920491920491,
+              "known_map5": 0.5940350877192982,
+              "unseen_map5": 0.9403210234129858,
+              "identity_macro_map5": 0.5204401834643747,
+              "rare_gallery_1_or_2_map5": 0.20294784580498867,
+              "without_same_view_map5": 0.5915766738660907,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.19537799073112158,
+              "conditional_known_map5": 0.6819649122807018
+            },
+            "joint_rf50": {
+              "map5": 0.7982053482053483,
+              "known_map5": 0.5896842105263158,
+              "unseen_map5": 0.9416485638426262,
+              "identity_macro_map5": 0.5179823902885379,
+              "rare_gallery_1_or_2_map5": 0.19625850340136056,
+              "without_same_view_map5": 0.5876529877609792,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.19537799073112158,
+              "conditional_known_map5": 0.6797017543859649
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.808093808093808,
+              "known_map5": 0.5629824561403509,
+              "unseen_map5": 0.976707699734492,
+              "identity_macro_map5": 0.5074414396363212,
+              "rare_gallery_1_or_2_map5": 0.18594104308390025,
+              "without_same_view_map5": 0.5602591792656588,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18645620253976516,
+              "conditional_known_map5": 0.6819649122807018
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8066781066781067,
+              "known_map5": 0.5563508771929826,
+              "unseen_map5": 0.978880038619358,
+              "identity_macro_map5": 0.5021590307940854,
+              "rare_gallery_1_or_2_map5": 0.17925170068027213,
+              "without_same_view_map5": 0.5534557235421166,
+              "queries": 2331,
+              "known_queries": 950,
+              "unseen_queries": 1381,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.18645620253976516,
+              "conditional_known_map5": 0.6797017543859649
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": -0.0033319033319033314,
+              "paired_identity_bootstrap_delta_95": [
+                -0.008473428121788995,
+                -2.1844771466558306e-05
+              ],
+              "wins": 57,
+              "losses": 89
+            },
+            "old_rf50": {
+              "delta_map5": -0.0038538538538538535,
+              "paired_identity_bootstrap_delta_95": [
+                -0.010037437857822283,
+                7.128684005552324e-05
+              ],
+              "wins": 47,
+              "losses": 87
+            },
+            "joint_rf25": {
+              "delta_map5": -0.005805805805805806,
+              "paired_identity_bootstrap_delta_95": [
+                -0.011723220881556268,
+                0.0014078480049483277
+              ],
+              "wins": 83,
+              "losses": 125
+            },
+            "joint_rf50": {
+              "delta_map5": -0.005441155441155441,
+              "paired_identity_bootstrap_delta_95": [
+                -0.011072788971640785,
+                0.002061639507134539
+              ],
+              "wins": 78,
+              "losses": 129
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -0.003982553982553982,
+              "paired_identity_bootstrap_delta_95": [
+                -0.008160696653495968,
+                -0.0009610353647890239
+              ],
+              "wins": 46,
+              "losses": 83
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": -0.005190905190905191,
+              "paired_identity_bootstrap_delta_95": [
+                -0.010249125249891921,
+                -0.0018160574760103583
+              ],
+              "wins": 35,
+              "losses": 89
+            }
+          }
+        }
+      ],
+      "selection": {
+        "variant": null,
+        "candidates": {
+          "old_rf25": {
+            "mean_gain": -0.0006802777309525091,
+            "guard_failures": [
+              "view:map5",
+              "view:known_map5",
+              "view:rare_gallery_1_or_2_map5",
+              "view:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "old_rf50": {
+            "mean_gain": -0.0008998563856334277,
+            "guard_failures": [
+              "view:map5",
+              "view:known_map5",
+              "view:rare_gallery_1_or_2_map5",
+              "view:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf25": {
+            "mean_gain": -0.00024910608681856977,
+            "guard_failures": [
+              "random:known_map5",
+              "random:rare_gallery_1_or_2_map5",
+              "random:without_same_view_map5",
+              "view:map5",
+              "view:unseen_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf50": {
+            "mean_gain": 5.294316312498548e-05,
+            "guard_failures": [
+              "random:known_map5",
+              "random:without_same_view_map5",
+              "view:map5",
+              "view:unseen_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf25_shared_novelty": {
+            "mean_gain": -0.002163225658032286,
+            "guard_failures": [
+              "burst:map5",
+              "view:map5",
+              "view:known_map5",
+              "view:without_same_view_map5"
+            ],
+            "eligible": false
+          },
+          "joint_rf50_shared_novelty": {
+            "mean_gain": -0.002156705485844753,
+            "guard_failures": [
+              "view:map5",
+              "view:known_map5",
+              "view:without_same_view_map5"
+            ],
+            "eligible": false
+          }
+        },
+        "uses_confirmation": false
+      },
+      "confirmation": [
+        {
+          "seed": 120181,
+          "mode": "random",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8989624976204074,
+              "known_map5": 0.8635531135531135,
+              "unseen_map5": 0.9727112676056338,
+              "identity_macro_map5": 0.7092499419885008,
+              "rare_gallery_1_or_2_map5": 0.3242798353909465,
+              "without_same_view_map5": 0.3851449275362319,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09489607171741624,
+              "conditional_known_map5": 0.9110876303183995
+            },
+            "old_rf25": {
+              "map5": 0.8970588235294118,
+              "known_map5": 0.8610171879402648,
+              "unseen_map5": 0.9721244131455399,
+              "identity_macro_map5": 0.7067896022466698,
+              "rare_gallery_1_or_2_map5": 0.3242798353909465,
+              "without_same_view_map5": 0.38695652173913037,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09489607171741624,
+              "conditional_known_map5": 0.9101577909270218
+            },
+            "old_rf50": {
+              "map5": 0.8982962116885588,
+              "known_map5": 0.8601718794026486,
+              "unseen_map5": 0.9776995305164318,
+              "identity_macro_map5": 0.7070267324333583,
+              "rare_gallery_1_or_2_map5": 0.3226337448559671,
+              "without_same_view_map5": 0.380072463768116,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09489607171741624,
+              "conditional_known_map5": 0.9102282333051563
+            },
+            "joint_mlp": {
+              "map5": 0.892204454597373,
+              "known_map5": 0.850662158354466,
+              "unseen_map5": 0.9787265258215961,
+              "identity_macro_map5": 0.7007642108215695,
+              "rare_gallery_1_or_2_map5": 0.30905349794238685,
+              "without_same_view_map5": 0.38387681159420284,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10416277402395947,
+              "conditional_known_map5": 0.9099323753169908
+            },
+            "joint_rf25": {
+              "map5": 0.8925756710451171,
+              "known_map5": 0.8503663003663003,
+              "unseen_map5": 0.9804870892018779,
+              "identity_macro_map5": 0.6975931925126263,
+              "rare_gallery_1_or_2_map5": 0.3022633744855967,
+              "without_same_view_map5": 0.38206521739130433,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10416277402395947,
+              "conditional_known_map5": 0.9088052972668357
+            },
+            "joint_rf50": {
+              "map5": 0.8925566343042072,
+              "known_map5": 0.8499154691462383,
+              "unseen_map5": 0.9813673708920188,
+              "identity_macro_map5": 0.6977462356851291,
+              "rare_gallery_1_or_2_map5": 0.3018518518518518,
+              "without_same_view_map5": 0.38423913043478264,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.10416277402395947,
+              "conditional_known_map5": 0.9086785009861933
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.897001713306682,
+              "known_map5": 0.8585376162299239,
+              "unseen_map5": 0.977112676056338,
+              "identity_macro_map5": 0.7062107576599328,
+              "rare_gallery_1_or_2_map5": 0.32078189300411525,
+              "without_same_view_map5": 0.37663043478260866,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09489607171741624,
+              "conditional_known_map5": 0.9088052972668357
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8958404721111745,
+              "known_map5": 0.8569597069597069,
+              "unseen_map5": 0.9768192488262911,
+              "identity_macro_map5": 0.7027878250630448,
+              "rare_gallery_1_or_2_map5": 0.31419753086419755,
+              "without_same_view_map5": 0.37880434782608696,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09489607171741624,
+              "conditional_known_map5": 0.9086785009861933
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8998286693318104,
+              "known_map5": 0.8641307410538179,
+              "unseen_map5": 0.9741784037558684,
+              "identity_macro_map5": 0.7097841711045045,
+              "rare_gallery_1_or_2_map5": 0.3139917695473251,
+              "without_same_view_map5": 0.3876811594202899,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09449370149103355,
+              "conditional_known_map5": 0.9069033530571993
+            },
+            "old_rf25": {
+              "map5": 0.898743575099943,
+              "known_map5": 0.8619611158072696,
+              "unseen_map5": 0.9753521126760564,
+              "identity_macro_map5": 0.7095392415683323,
+              "rare_gallery_1_or_2_map5": 0.3242798353909465,
+              "without_same_view_map5": 0.38605072463768114,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09449370149103355,
+              "conditional_known_map5": 0.907185122569738
+            },
+            "old_rf50": {
+              "map5": 0.8964210927089283,
+              "known_map5": 0.8596506058044519,
+              "unseen_map5": 0.9730046948356809,
+              "identity_macro_map5": 0.7057532081054545,
+              "rare_gallery_1_or_2_map5": 0.3199588477366255,
+              "without_same_view_map5": 0.39166666666666666,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09449370149103355,
+              "conditional_known_map5": 0.9091293322062552
+            },
+            "joint_mlp": {
+              "map5": 0.8999143346659052,
+              "known_map5": 0.8665116934347705,
+              "unseen_map5": 0.9694835680751175,
+              "identity_macro_map5": 0.7065527018753267,
+              "rare_gallery_1_or_2_map5": 0.3189300411522634,
+              "without_same_view_map5": 0.3759057971014492,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09441292184845083,
+              "conditional_known_map5": 0.9101296139757679
+            },
+            "joint_rf25": {
+              "map5": 0.8980106605749095,
+              "known_map5": 0.8627078050154974,
+              "unseen_map5": 0.9715375586854461,
+              "identity_macro_map5": 0.7016258368535739,
+              "rare_gallery_1_or_2_map5": 0.31522633744855966,
+              "without_same_view_map5": 0.3789855072463768,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09441292184845083,
+              "conditional_known_map5": 0.90919977458439
+            },
+            "joint_rf50": {
+              "map5": 0.8976204073862556,
+              "known_map5": 0.8617075232459848,
+              "unseen_map5": 0.9724178403755868,
+              "identity_macro_map5": 0.7008529102923935,
+              "rare_gallery_1_or_2_map5": 0.31666666666666665,
+              "without_same_view_map5": 0.37916666666666665,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09441292184845083,
+              "conditional_known_map5": 0.9073964497041419
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8979154768703598,
+              "known_map5": 0.8615807269653424,
+              "unseen_map5": 0.9735915492957746,
+              "identity_macro_map5": 0.7088826413037088,
+              "rare_gallery_1_or_2_map5": 0.33374485596707815,
+              "without_same_view_map5": 0.3789855072463768,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09449370149103355,
+              "conditional_known_map5": 0.90919977458439
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8953359984770609,
+              "known_map5": 0.8583262890955199,
+              "unseen_map5": 0.9724178403755869,
+              "identity_macro_map5": 0.7059706172456306,
+              "rare_gallery_1_or_2_map5": 0.3331275720164609,
+              "without_same_view_map5": 0.37916666666666665,
+              "queries": 1751,
+              "known_queries": 1183,
+              "unseen_queries": 568,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.09449370149103355,
+              "conditional_known_map5": 0.9073964497041419
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.0016847515705311258,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0013202105789289222,
+                0.004795376654666126
+              ],
+              "wins": 40,
+              "losses": 35
+            },
+            "old_rf50": {
+              "delta_map5": -0.001875118979630687,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0057968404505251495,
+                0.0014471952299948633
+              ],
+              "wins": 33,
+              "losses": 40
+            },
+            "joint_rf25": {
+              "delta_map5": 0.005434989529792499,
+              "paired_identity_bootstrap_delta_95": [
+                -0.001083226687722721,
+                0.011151846877103685
+              ],
+              "wins": 68,
+              "losses": 48
+            },
+            "joint_rf50": {
+              "delta_map5": 0.005063773082048354,
+              "paired_identity_bootstrap_delta_95": [
+                -0.000745029290028582,
+                0.010477061947481187
+              ],
+              "wins": 65,
+              "losses": 47
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.0009137635636778981,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0026750011812432073,
+                0.004722996167895187
+              ],
+              "wins": 38,
+              "losses": 34
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": -0.0005044736341138399,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0040153556260769975,
+                0.0026576086452713356
+              ],
+              "wins": 31,
+              "losses": 34
+            }
+          }
+        },
+        {
+          "seed": 120191,
+          "mode": "burst",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.8197800248359057,
+              "known_map5": 0.7552831290134268,
+              "unseen_map5": 0.9197195838986885,
+              "identity_macro_map5": 0.681043651382181,
+              "rare_gallery_1_or_2_map5": 0.33095238095238094,
+              "without_same_view_map5": 0.33857677902621724,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16032214892144667,
+              "conditional_known_map5": 0.8271161704611791
+            },
+            "old_rf25": {
+              "map5": 0.820986340251907,
+              "known_map5": 0.7542031523642732,
+              "unseen_map5": 0.924468566259611,
+              "identity_macro_map5": 0.681119973905173,
+              "rare_gallery_1_or_2_map5": 0.32857142857142857,
+              "without_same_view_map5": 0.34007490636704124,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16032214892144667,
+              "conditional_known_map5": 0.8287361354349095
+            },
+            "old_rf50": {
+              "map5": 0.8191502572290226,
+              "known_map5": 0.7489929947460595,
+              "unseen_map5": 0.927860696517413,
+              "identity_macro_map5": 0.6720105485350282,
+              "rare_gallery_1_or_2_map5": 0.30436507936507934,
+              "without_same_view_map5": 0.31760299625468164,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16032214892144667,
+              "conditional_known_map5": 0.8258026853473438
+            },
+            "joint_mlp": {
+              "map5": 0.8200904736562001,
+              "known_map5": 0.7474022183304144,
+              "unseen_map5": 0.9327227498869289,
+              "identity_macro_map5": 0.6777035986864516,
+              "rare_gallery_1_or_2_map5": 0.3275793650793651,
+              "without_same_view_map5": 0.33164794007490633,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.17078050227804814,
+              "conditional_known_map5": 0.8279626386456509
+            },
+            "joint_rf25": {
+              "map5": 0.8196469753414937,
+              "known_map5": 0.745140105078809,
+              "unseen_map5": 0.9350972410673905,
+              "identity_macro_map5": 0.6776262703028559,
+              "rare_gallery_1_or_2_map5": 0.3251984126984127,
+              "without_same_view_map5": 0.32752808988764043,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.17078050227804814,
+              "conditional_known_map5": 0.8271745475773497
+            },
+            "joint_rf50": {
+              "map5": 0.816755366329608,
+              "known_map5": 0.739798598949212,
+              "unseen_map5": 0.9360018091361375,
+              "identity_macro_map5": 0.671973621201822,
+              "rare_gallery_1_or_2_map5": 0.31686507936507935,
+              "without_same_view_map5": 0.3191011235955056,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.17078050227804814,
+              "conditional_known_map5": 0.8220519556333917
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.8206226716338478,
+              "known_map5": 0.7503940455341506,
+              "unseen_map5": 0.9294436906377205,
+              "identity_macro_map5": 0.6759435603124145,
+              "rare_gallery_1_or_2_map5": 0.3192460317460317,
+              "without_same_view_map5": 0.3106741573033708,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16032214892144667,
+              "conditional_known_map5": 0.8271745475773497
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8182632605996097,
+              "known_map5": 0.7457822533566841,
+              "unseen_map5": 0.9305744007236544,
+              "identity_macro_map5": 0.6708771054942304,
+              "rare_gallery_1_or_2_map5": 0.3049603174603175,
+              "without_same_view_map5": 0.3022471910112359,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16032214892144667,
+              "conditional_known_map5": 0.8220519556333917
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.8213588788362605,
+              "known_map5": 0.7568593111500291,
+              "unseen_map5": 0.921302578018996,
+              "identity_macro_map5": 0.6725083741129184,
+              "rare_gallery_1_or_2_map5": 0.3206349206349206,
+              "without_same_view_map5": 0.3104868913857678,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1606016726153203,
+              "conditional_known_map5": 0.832165791009924
+            },
+            "old_rf25": {
+              "map5": 0.8213411389036721,
+              "known_map5": 0.7555166374781086,
+              "unseen_map5": 0.923337856173677,
+              "identity_macro_map5": 0.6710450096075496,
+              "rare_gallery_1_or_2_map5": 0.3146825396825396,
+              "without_same_view_map5": 0.3114232209737828,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1606016726153203,
+              "conditional_known_map5": 0.8308231173380035
+            },
+            "old_rf50": {
+              "map5": 0.8179439418130211,
+              "known_map5": 0.7477378867483946,
+              "unseen_map5": 0.926729986431479,
+              "identity_macro_map5": 0.6693924775910959,
+              "rare_gallery_1_or_2_map5": 0.30277777777777776,
+              "without_same_view_map5": 0.3044943820224719,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1606016726153203,
+              "conditional_known_map5": 0.828488032691185
+            },
+            "joint_mlp": {
+              "map5": 0.8241174383537343,
+              "known_map5": 0.7396526561587858,
+              "unseen_map5": 0.9549977385798282,
+              "identity_macro_map5": 0.6777235945929425,
+              "rare_gallery_1_or_2_map5": 0.3315476190476191,
+              "without_same_view_map5": 0.33295880149812734,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16640344588074726,
+              "conditional_known_map5": 0.8276707530647985
+            },
+            "joint_rf25": {
+              "map5": 0.8245077168706759,
+              "known_map5": 0.739492119089317,
+              "unseen_map5": 0.9562415196743554,
+              "identity_macro_map5": 0.6736944449403012,
+              "rare_gallery_1_or_2_map5": 0.3232142857142857,
+              "without_same_view_map5": 0.3250936329588015,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16640344588074726,
+              "conditional_known_map5": 0.827276707530648
+            },
+            "joint_rf50": {
+              "map5": 0.8223523150612027,
+              "known_map5": 0.7370402802101576,
+              "unseen_map5": 0.9545454545454546,
+              "identity_macro_map5": 0.6703424416004258,
+              "rare_gallery_1_or_2_map5": 0.3119047619047619,
+              "without_same_view_map5": 0.3153558052434457,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.16640344588074726,
+              "conditional_known_map5": 0.8249270286047868
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.821048430015966,
+              "known_map5": 0.74905137186223,
+              "unseen_map5": 0.9326096788783355,
+              "identity_macro_map5": 0.6786348830882514,
+              "rare_gallery_1_or_2_map5": 0.3351190476190476,
+              "without_same_view_map5": 0.3241573033707865,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1606016726153203,
+              "conditional_known_map5": 0.827276707530648
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.8188930282064927,
+              "known_map5": 0.7459427904261529,
+              "unseen_map5": 0.9319312528267751,
+              "identity_macro_map5": 0.6766673878194797,
+              "rare_gallery_1_or_2_map5": 0.3238095238095238,
+              "without_same_view_map5": 0.3153558052434457,
+              "queries": 1879,
+              "known_queries": 1142,
+              "unseen_queries": 737,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.1606016726153203,
+              "conditional_known_map5": 0.8249270286047868
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": 0.00035479865176512345,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0068338367339884016,
+                0.008154369448027114
+              ],
+              "wins": 73,
+              "losses": 68
+            },
+            "old_rf50": {
+              "delta_map5": -0.0012063154160014192,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0067216079347450575,
+                0.0037539833985912397
+              ],
+              "wins": 49,
+              "losses": 56
+            },
+            "joint_rf25": {
+              "delta_map5": 0.0048607415291821885,
+              "paired_identity_bootstrap_delta_95": [
+                -0.003904000092340898,
+                0.014002115224897154
+              ],
+              "wins": 78,
+              "losses": 62
+            },
+            "joint_rf50": {
+              "delta_map5": 0.00559694873159482,
+              "paired_identity_bootstrap_delta_95": [
+                -0.002427966290677024,
+                0.014230385745266865
+              ],
+              "wins": 74,
+              "losses": 52
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": 0.0004257583821181481,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0038164305353177897,
+                0.003943733474271582
+              ],
+              "wins": 55,
+              "losses": 58
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": 0.0006297676068830938,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0032377634780331537,
+                0.004376508936908095
+              ],
+              "wins": 48,
+              "losses": 47
+            }
+          }
+        },
+        {
+          "seed": 120193,
+          "mode": "view",
+          "metrics_33": {
+            "old_mlp": {
+              "map5": 0.6939280018227387,
+              "known_map5": 0.5909416900530091,
+              "unseen_map5": 0.9733502538071066,
+              "identity_macro_map5": 0.49289232919844794,
+              "rare_gallery_1_or_2_map5": 0.14950248756218903,
+              "without_same_view_map5": 0.5919688295165394,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2730869299735885,
+              "conditional_known_map5": 0.7227782974742751
+            },
+            "old_rf25": {
+              "map5": 0.691786283891547,
+              "known_map5": 0.5856719675709385,
+              "unseen_map5": 0.9796954314720813,
+              "identity_macro_map5": 0.4901634550961627,
+              "rare_gallery_1_or_2_map5": 0.14191542288557213,
+              "without_same_view_map5": 0.5865935114503816,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2730869299735885,
+              "conditional_known_map5": 0.7200031181789834
+            },
+            "old_rf50": {
+              "map5": 0.6870699475962634,
+              "known_map5": 0.5787496102276272,
+              "unseen_map5": 0.9809644670050761,
+              "identity_macro_map5": 0.48666226745394436,
+              "rare_gallery_1_or_2_map5": 0.1366915422885572,
+              "without_same_view_map5": 0.5795324427480916,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2730869299735885,
+              "conditional_known_map5": 0.715325849703773
+            },
+            "joint_mlp": {
+              "map5": 0.6696627933470038,
+              "known_map5": 0.5625662613033988,
+              "unseen_map5": 0.9602368866328258,
+              "identity_macro_map5": 0.48926923824227087,
+              "rare_gallery_1_or_2_map5": 0.1503731343283582,
+              "without_same_view_map5": 0.5625477099236641,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.30570855803775027,
+              "conditional_known_map5": 0.7116152167134394
+            },
+            "joint_rf25": {
+              "map5": 0.6685919343814081,
+              "known_map5": 0.5618802619270347,
+              "unseen_map5": 0.9581218274111675,
+              "identity_macro_map5": 0.48900343262633966,
+              "rare_gallery_1_or_2_map5": 0.15000000000000002,
+              "without_same_view_map5": 0.5618479643765902,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.30570855803775027,
+              "conditional_known_map5": 0.7104458995946368
+            },
+            "joint_rf50": {
+              "map5": 0.6689564821143769,
+              "known_map5": 0.5613657623947614,
+              "unseen_map5": 0.9608714043993232,
+              "identity_macro_map5": 0.48643942084109265,
+              "rare_gallery_1_or_2_map5": 0.14477611940298507,
+              "without_same_view_map5": 0.5614821882951655,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.30570855803775027,
+              "conditional_known_map5": 0.7107265357031494
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.6826839826839827,
+              "known_map5": 0.5732148425319613,
+              "unseen_map5": 0.9796954314720813,
+              "identity_macro_map5": 0.48956527128893845,
+              "rare_gallery_1_or_2_map5": 0.14626865671641792,
+              "without_same_view_map5": 0.5734096692111958,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2730869299735885,
+              "conditional_known_map5": 0.7104458995946368
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.6808270676691729,
+              "known_map5": 0.5706735266604303,
+              "unseen_map5": 0.9796954314720813,
+              "identity_macro_map5": 0.4865424967119992,
+              "rare_gallery_1_or_2_map5": 0.14104477611940297,
+              "without_same_view_map5": 0.5709764631043256,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.2730869299735885,
+              "conditional_known_map5": 0.7107265357031494
+            }
+          },
+          "metrics_53": {
+            "old_mlp": {
+              "map5": 0.6486785144679882,
+              "known_map5": 0.5285469285937012,
+              "unseen_map5": 0.9746192893401016,
+              "identity_macro_map5": 0.46200821816939996,
+              "rare_gallery_1_or_2_map5": 0.10771144278606966,
+              "without_same_view_map5": 0.5276876590330789,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.28025681439058187,
+              "conditional_known_map5": 0.6561739943872779
+            },
+            "old_rf25": {
+              "map5": 0.6515379357484621,
+              "known_map5": 0.5310570626753977,
+              "unseen_map5": 0.9784263959390863,
+              "identity_macro_map5": 0.4626992323971338,
+              "rare_gallery_1_or_2_map5": 0.10472636815920398,
+              "without_same_view_map5": 0.5307251908396947,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.28025681439058187,
+              "conditional_known_map5": 0.6634081696289368
+            },
+            "old_rf50": {
+              "map5": 0.657678286625655,
+              "known_map5": 0.538525101340817,
+              "unseen_map5": 0.9809644670050761,
+              "identity_macro_map5": 0.46950183869283696,
+              "rare_gallery_1_or_2_map5": 0.11007462686567164,
+              "without_same_view_map5": 0.5383428753180662,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.28025681439058187,
+              "conditional_known_map5": 0.6725444340505146
+            },
+            "joint_mlp": {
+              "map5": 0.644565960355434,
+              "known_map5": 0.5300904271905208,
+              "unseen_map5": 0.955160744500846,
+              "identity_macro_map5": 0.4716048643914385,
+              "rare_gallery_1_or_2_map5": 0.1373134328358209,
+              "without_same_view_map5": 0.5300572519083969,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3186637911145357,
+              "conditional_known_map5": 0.6630963517305893
+            },
+            "joint_rf25": {
+              "map5": 0.6471064023695603,
+              "known_map5": 0.5326005612722169,
+              "unseen_map5": 0.9577834179357022,
+              "identity_macro_map5": 0.47412546133019007,
+              "rare_gallery_1_or_2_map5": 0.13706467661691543,
+              "without_same_view_map5": 0.5326176844783715,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3186637911145357,
+              "conditional_known_map5": 0.6687714374805115
+            },
+            "joint_rf50": {
+              "map5": 0.6490772385509227,
+              "known_map5": 0.5347832865606486,
+              "unseen_map5": 0.9591793570219965,
+              "identity_macro_map5": 0.4755098075799707,
+              "rare_gallery_1_or_2_map5": 0.13644278606965174,
+              "without_same_view_map5": 0.5348441475826972,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.3186637911145357,
+              "conditional_known_map5": 0.6741347053320861
+            },
+            "joint_rf25_shared_novelty": {
+              "map5": 0.6608111187058555,
+              "known_map5": 0.5437480511381353,
+              "unseen_map5": 0.9784263959390863,
+              "identity_macro_map5": 0.4762861668877453,
+              "rare_gallery_1_or_2_map5": 0.13333333333333333,
+              "without_same_view_map5": 0.5439885496183207,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.28025681439058187,
+              "conditional_known_map5": 0.6687714374805115
+            },
+            "joint_rf50_shared_novelty": {
+              "map5": 0.6630895420369105,
+              "known_map5": 0.5459307764265668,
+              "unseen_map5": 0.9809644670050761,
+              "identity_macro_map5": 0.4779832301573003,
+              "rare_gallery_1_or_2_map5": 0.13271144278606964,
+              "without_same_view_map5": 0.5462150127226464,
+              "queries": 1463,
+              "known_queries": 1069,
+              "unseen_queries": 394,
+              "gallery_identities": 276,
+              "candidate_coverage_known": 1.0,
+              "novelty_brier": 0.28025681439058187,
+              "conditional_known_map5": 0.6741347053320861
+            }
+          },
+          "paired_53_vs_33": {
+            "old_rf25": {
+              "delta_map5": -0.040248348143084985,
+              "paired_identity_bootstrap_delta_95": [
+                -0.060565678564250776,
+                -0.023201700152178862
+              ],
+              "wins": 33,
+              "losses": 200
+            },
+            "old_rf50": {
+              "delta_map5": -0.02939166097060834,
+              "paired_identity_bootstrap_delta_95": [
+                -0.04365673374613002,
+                -0.014884148403709139
+              ],
+              "wins": 37,
+              "losses": 165
+            },
+            "joint_rf25": {
+              "delta_map5": -0.021485532011847802,
+              "paired_identity_bootstrap_delta_95": [
+                -0.040043522533175675,
+                -0.005074091580773362
+              ],
+              "wins": 63,
+              "losses": 172
+            },
+            "joint_rf50": {
+              "delta_map5": -0.01987924356345409,
+              "paired_identity_bootstrap_delta_95": [
+                -0.03634009382217273,
+                -0.005548836614505618
+              ],
+              "wins": 49,
+              "losses": 160
+            },
+            "joint_rf25_shared_novelty": {
+              "delta_map5": -0.021872863978127138,
+              "paired_identity_bootstrap_delta_95": [
+                -0.0385990345037465,
+                -0.004920813680969798
+              ],
+              "wins": 53,
+              "losses": 165
+            },
+            "joint_rf50_shared_novelty": {
+              "delta_map5": -0.017737525632262472,
+              "paired_identity_bootstrap_delta_95": [
+                -0.030718360540635422,
+                -0.004437994098248272
+              ],
+              "wins": 43,
+              "losses": 149
+            }
+          }
+        }
+      ],
+      "confirmation_check": null,
+      "accepted": false
+    }
+  },
+  "development": [
+    [
+      120067,
+      "random"
+    ],
+    [
+      120071,
+      "burst"
+    ],
+    [
+      120111,
+      "view"
+    ]
+  ],
+  "confirmation": [
+    [
+      120181,
+      "random"
+    ],
+    [
+      120191,
+      "burst"
+    ],
+    [
+      120193,
+      "view"
+    ]
+  ],
+  "models": [
+    "old_rf25",
+    "old_rf50",
+    "joint_rf25",
+    "joint_rf50",
+    "joint_rf25_shared_novelty",
+    "joint_rf50_shared_novelty"
+  ],
+  "limits": [
+    "33 and 53 feature variants are separately trained on identical gallery/query splits.",
+    "Each feature variant has its own fitted novelty model and calibration; the full-pipeline comparison is not an identity-only ablation.",
+    "Shared novelty means shared within each schema between old and joint identity rankers, not shared between 33 and 53 schemas.",
+    "Previously inspected development splits; new confirmation resplits use the same dataset.",
+    "No hidden labels, uploaded submission labels, or Kaggle score used; no submission produced.",
+    "No exact view can include missing viewpoint metadata.",
+    "Uses supplied features and approved NumPy, pandas, SciPy and scikit-learn."
+  ]
+}

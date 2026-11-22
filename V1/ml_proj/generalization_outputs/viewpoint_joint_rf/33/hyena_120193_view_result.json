@@ -1,0 +1,258 @@
+{
+  "fingerprint": "8b3f2d9d69ef8f4d350391d624c509e19c311fb86f208ed222ce6d713ae0b307_33",
+  "result": {
+    "seed": 120193,
+    "mode": "view",
+    "metrics": {
+      "old_mlp": {
+        "map5": 0.6277369281045752,
+        "known_map5": 0.3954954954954955,
+        "unseen_map5": 0.9611940298507463,
+        "identity_macro_map5": 0.5081550881736525,
+        "rare_gallery_1_or_2_map5": 0.2237333333333333,
+        "without_same_view_map5": 0.38404558404558403,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3202338715049261,
+        "conditional_known_map5": 0.5602910602910602
+      },
+      "old_rf25": {
+        "map5": 0.6296364379084967,
+        "known_map5": 0.3987179487179487,
+        "unseen_map5": 0.9611940298507463,
+        "identity_macro_map5": 0.5095041402033976,
+        "rare_gallery_1_or_2_map5": 0.21813333333333332,
+        "without_same_view_map5": 0.38735754985754983,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3202338715049261,
+        "conditional_known_map5": 0.5645183645183645
+      },
+      "old_rf50": {
+        "map5": 0.6321282679738561,
+        "known_map5": 0.403984753984754,
+        "unseen_map5": 0.9597014925373134,
+        "identity_macro_map5": 0.5139187922913171,
+        "rare_gallery_1_or_2_map5": 0.21906666666666666,
+        "without_same_view_map5": 0.39277065527065524,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3202338715049261,
+        "conditional_known_map5": 0.565869715869716
+      },
+      "joint_mlp": {
+        "map5": 0.6445669934640523,
+        "known_map5": 0.43201663201663204,
+        "unseen_map5": 0.9497512437810944,
+        "identity_macro_map5": 0.5288155198303713,
+        "rare_gallery_1_or_2_map5": 0.22186666666666666,
+        "without_same_view_map5": 0.4215811965811966,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3448316035006281,
+        "conditional_known_map5": 0.5831947331947331
+      },
+      "joint_rf25": {
+        "map5": 0.6447099673202615,
+        "known_map5": 0.4322591822591822,
+        "unseen_map5": 0.9497512437810944,
+        "identity_macro_map5": 0.5291278106748403,
+        "rare_gallery_1_or_2_map5": 0.21946666666666667,
+        "without_same_view_map5": 0.4218304843304843,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3448316035006281,
+        "conditional_known_map5": 0.5819126819126819
+      },
+      "joint_rf50": {
+        "map5": 0.6441789215686274,
+        "known_map5": 0.431011781011781,
+        "unseen_map5": 0.9502487562189054,
+        "identity_macro_map5": 0.528600312183233,
+        "rare_gallery_1_or_2_map5": 0.2189333333333333,
+        "without_same_view_map5": 0.42054843304843303,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3448316035006281,
+        "conditional_known_map5": 0.577962577962578
+      },
+      "joint_rf25_shared_novelty": {
+        "map5": 0.6365400326797385,
+        "known_map5": 0.4104296604296604,
+        "unseen_map5": 0.9611940298507463,
+        "identity_macro_map5": 0.5185344779899236,
+        "rare_gallery_1_or_2_map5": 0.21946666666666667,
+        "without_same_view_map5": 0.3993945868945869,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3202338715049261,
+        "conditional_known_map5": 0.5819126819126819
+      },
+      "joint_rf50_shared_novelty": {
+        "map5": 0.6358047385620914,
+        "known_map5": 0.4112612612612613,
+        "unseen_map5": 0.9582089552238806,
+        "identity_macro_map5": 0.5191694618179767,
+        "rare_gallery_1_or_2_map5": 0.2189333333333333,
+        "without_same_view_map5": 0.40024928774928775,
+        "queries": 816,
+        "known_queries": 481,
+        "unseen_queries": 335,
+        "gallery_identities": 164,
+        "candidate_coverage_known": 1.0,
+        "novelty_brier": 0.3202338715049261,
+        "conditional_known_map5": 0.577962577962578
+      }
+    },
+    "comparisons": {
+      "joint_rf25_vs_old_rf25": {
+        "delta_map5": 0.015073529411764703,
+        "paired_identity_bootstrap_delta_95": [
+          0.00354384531590414,
+          0.027513286367568904
+        ],
+        "wins": 77,
+        "losses": 36
+      },
+      "joint_rf25_shared_novelty_vs_old_rf25": {
+        "delta_map5": 0.00690359477124183,
+        "paired_identity_bootstrap_delta_95": [
+          0.0015905544533520476,
+          0.012403976226110981
+        ],
+        "wins": 55,
+        "losses": 26
+      },
+      "joint_rf50_vs_old_rf50": {
+        "delta_map5": 0.012050653594771242,
+        "paired_identity_bootstrap_delta_95": [
+          0.002374351457402894,
+          0.02342677984334045
+        ],
+        "wins": 68,
+        "losses": 34
+      },
+      "joint_rf50_shared_novelty_vs_old_rf50": {
+        "delta_map5": 0.0036764705882352936,
+        "paired_identity_bootstrap_delta_95": [
+          -0.0007184371928227603,
+          0.008002643317868603
+        ],
+        "wins": 47,
+        "losses": 26
+      },
+      "joint_mlp_vs_old_mlp": {
+        "delta_map5": 0.016830065359477123,
+        "paired_identity_bootstrap_delta_95": [
+          0.004553779407700506,
+          0.02948816089969803
+        ],
+        "wins": 85,
+        "losses": 41
+      }
+    },
+    "diagnostics": {
+      "old_mlp": {
+        "known_top1_new": 378,
+        "unseen_top1_known": 26
+      },
+      "old_rf25": {
+        "known_top1_new": 378,
+        "unseen_top1_known": 26
+      },
+      "old_rf50": {
+        "known_top1_new": 375,
+        "unseen_top1_known": 27
+      },
+      "joint_mlp": {
+        "known_top1_new": 350,
+        "unseen_top1_known": 33
+      },
+      "joint_rf25": {
+        "known_top1_new": 350,
+        "unseen_top1_known": 33
+      },
+      "joint_rf50": {
+        "known_top1_new": 350,
+        "unseen_top1_known": 33
+      },
+      "joint_rf25_shared_novelty": {
+        "known_top1_new": 377,
+        "unseen_top1_known": 26
+      },
+      "joint_rf50_shared_novelty": {
+        "known_top1_new": 375,
+        "unseen_top1_known": 28
+      }
+    },
+    "joint_training": {
+      "best_epoch": 11,
+      "epochs_run": 17,
+      "stopping_cross_entropy": [
+        0.8350231647491455,
+        0.8315197825431824,
+        0.8160295486450195,
+        0.817499041557312,
+        0.8197276592254639,
+        0.8137836456298828,
+        0.8013314604759216,
+        0.7983183264732361,
+        0.8110385537147522,
+        0.7996944785118103,
+        0.7800196409225464,
+        0.7889246344566345,
+        0.807856023311615,
+        0.8199405074119568,
+        0.8086042404174805,
+        0.7941800951957703,
+        0.827775239944458
+      ],
+      "fitting_identities": 122,
+      "stopping_identities": 30,
+      "activation": "ReLU",
+      "initialization": "He hidden, fan-in linear head",
+      "dropout": 0.1,
+      "l2": 0.001,
+      "parameters": 9346,
+      "fitting_unseen_fraction": 0.5340167753960857,
+      "stopping_unseen_fraction": 0.5536480686695279
+    },
+    "baseline_calibration_sources": [
+      {
+        "mode": "random",
+        "gallery": 556,
+        "queries": 540,
+        "known": 210,
+        "unseen": 330
+      },
+      {
+        "mode": "burst",
+        "gallery": 579,
+        "queries": 517,
+        "known": 213,
+        "unseen": 304
+      }
+    ]
+  }
+}

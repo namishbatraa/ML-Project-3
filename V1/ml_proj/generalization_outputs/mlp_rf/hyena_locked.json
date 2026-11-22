@@ -1,0 +1,30 @@
+{
+  "fingerprint": "3d2c999f47c7a5b9496e476a7735c5162cacba04536d8670173421f1e7e8225b",
+  "development": [
+    [
+      120067,
+      "random"
+    ],
+    [
+      120071,
+      "burst"
+    ]
+  ],
+  "selection": {
+    "rf_weight": 0.0,
+    "mlp_weight": 1.0,
+    "development_mean_map5": {
+      "0.0": 0.8649484622955683,
+      "0.25": 0.8653708928258437,
+      "0.5": 0.8652628625166848,
+      "1.0": 0.8599561474470466
+    },
+    "eligible_weights": [
+      0.0,
+      0.25,
+      0.5
+    ],
+    "minimum_development_gain": 0.001,
+    "selection_uses_confirmation": false
+  }
+}

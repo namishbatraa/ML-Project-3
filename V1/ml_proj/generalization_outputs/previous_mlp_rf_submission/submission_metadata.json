@@ -1,0 +1,126 @@
+{
+  "fingerprint": "a87f6726e0586393784bf0abfeba29baf92bc1cd984dd647a371c1b4845c7c6e",
+  "rf_identity_weights": {
+    "hyena": 0.25,
+    "leopard": 0.5
+  },
+  "features": "33 original identity features",
+  "novelty": "separate RF novelty detector and 25% RF calibration blend",
+  "limits": [
+    "Hyena 25% RF is a fixed mixture; earlier development selected 0% RF.",
+    "Leopard 50% RF was selected in development but failed viewpoint confirmation.",
+    "No verified Kaggle score for this candidate.",
+    "No test labels or existing team CSV predictions used."
+  ],
+  "species": {
+    "hyena": {
+      "gallery": 1912,
+      "queries": 1217,
+      "calibration_sources": [
+        {
+          "mode": "random",
+          "gallery": 1102,
+          "queries": 810,
+          "known": 393,
+          "unseen": 417
+        },
+        {
+          "mode": "burst",
+          "gallery": 1086,
+          "queries": 826,
+          "known": 380,
+          "unseen": 446
+        }
+      ],
+      "mlp_diagnostics": {
+        "best_epoch": 5,
+        "epochs_run": 10,
+        "stopping_cross_entropy": [
+          0.9360066056251526,
+          0.8647288084030151,
+          0.8434807062149048,
+          0.8295960426330566,
+          0.8236832022666931,
+          0.8260070085525513,
+          0.8315702080726624,
+          0.8474665880203247,
+          0.8490620255470276,
+          0.8386070132255554
+        ],
+        "parameters": 4289,
+        "fitting_identities": 158,
+        "stopping_identities": 40,
+        "activation": "relu",
+        "hidden_initialization": "He normal",
+        "head_initialization": "normal std=1/sqrt(fan_in)",
+        "identity_weight_exponent": 0.25,
+        "stopping_active_fraction_hidden1": 0.49444085906909185,
+        "stopping_active_fraction_hidden2": 0.4112501184160667,
+        "stopping_dead_units_hidden1": 0,
+        "stopping_dead_units_hidden2": 0
+      }
+    },
+    "leopard": {
+      "gallery": 5251,
+      "queries": 1574,
+      "calibration_sources": [
+        {
+          "mode": "random",
+          "gallery": 2740,
+          "queries": 2511,
+          "known": 933,
+          "unseen": 1578
+        },
+        {
+          "mode": "burst",
+          "gallery": 2970,
+          "queries": 2281,
+          "known": 1004,
+          "unseen": 1277
+        }
+      ],
+      "mlp_diagnostics": {
+        "best_epoch": 19,
+        "epochs_run": 24,
+        "stopping_cross_entropy": [
+          2.0366437435150146,
+          1.9493582248687744,
+          1.9154140949249268,
+          1.9015443325042725,
+          1.871301531791687,
+          1.9000773429870605,
+          1.8895726203918457,
+          1.8633185625076294,
+          1.885949969291687,
+          1.9000787734985352,
+          1.8672311305999756,
+          1.8531147241592407,
+          1.8559253215789795,
+          1.8540570735931396,
+          1.885109543800354,
+          1.8659473657608032,
+          1.8418076038360596,
+          1.8542722463607788,
+          1.8371665477752686,
+          1.8535027503967285,
+          1.8457825183868408,
+          1.8572723865509033,
+          1.8442751169204712,
+          1.870461106300354
+        ],
+        "parameters": 4289,
+        "fitting_identities": 194,
+        "stopping_identities": 48,
+        "activation": "relu",
+        "hidden_initialization": "He normal",
+        "head_initialization": "normal std=1/sqrt(fan_in)",
+        "identity_weight_exponent": 0.25,
+        "stopping_active_fraction_hidden1": 0.48590507389527904,
+        "stopping_active_fraction_hidden2": 0.40979727679715205,
+        "stopping_dead_units_hidden1": 0,
+        "stopping_dead_units_hidden2": 0
+      }
+    }
+  },
+  "submission_sha256": "c3e9d4af12f66cc4dbf5e3cc5b69ec65837b069b19f8102c1f7cd73288d3e2e5"
+}

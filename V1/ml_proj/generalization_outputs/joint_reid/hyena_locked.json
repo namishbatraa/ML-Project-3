@@ -1,0 +1,13 @@
+{
+  "fingerprint": "4c96c4d6aed0ece3e8d164559dddd557c29b9ef22d33b6ed2e2f0ce6cb9b3904",
+  "selection": {
+    "variant": "baseline",
+    "development_gain": 0.0022657870966533342,
+    "guard_failures": [
+      "random:known_map5",
+      "random:rare_gallery_1_or_2_map5",
+      "burst:known_map5"
+    ],
+    "uses_confirmation": false
+  }
+}
