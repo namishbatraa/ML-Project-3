@@ -1,0 +1,186 @@
+{
+  "hyena": {
+    "6300": {
+      "pooled_metric": {
+        "known": 0.8886650868878356,
+        "other_view": 0.5596969696969697
+      },
+      "view_metric": {
+        "known": 0.8899684044233809,
+        "other_view": 0.5712121212121212
+      },
+      "mean_halves": {
+        "known": 0.887045813586098,
+        "other_view": 0.5563636363636363
+      },
+      "stable_halves": {
+        "known": 0.8845181674565561,
+        "other_view": 0.5436363636363636
+      },
+      "same_photo_halves": {
+        "known": 0.8886650868878356,
+        "other_view": 0.5596969696969697
+      },
+      "gallery_trust": {
+        "known": 0.8791469194312795,
+        "other_view": 0.5584848484848485
+      },
+      "combined": {
+        "known": 0.8875592417061612,
+        "other_view": 0.5612121212121213
+      }
+    },
+    "51901": {
+      "pooled_metric": {
+        "known": 0.8150709219858157,
+        "other_view": 0.5293248945147679
+      },
+      "view_metric": {
+        "known": 0.8248226950354609,
+        "other_view": 0.5537974683544304
+      },
+      "mean_halves": {
+        "known": 0.8213475177304964,
+        "other_view": 0.5415611814345991
+      },
+      "stable_halves": {
+        "known": 0.8249290780141845,
+        "other_view": 0.5415611814345991
+      },
+      "same_photo_halves": {
+        "known": 0.8156737588652483,
+        "other_view": 0.5324894514767932
+      },
+      "gallery_trust": {
+        "known": 0.8157446808510638,
+        "other_view": 0.5362869198312237
+      },
+      "combined": {
+        "known": 0.8205319148936171,
+        "other_view": 0.5470464135021096
+      }
+    },
+    "44291": {
+      "pooled_metric": {
+        "known": 0.8547319932998324,
+        "other_view": 0.5705357142857144
+      },
+      "view_metric": {
+        "known": 0.8580820770519263,
+        "other_view": 0.6226190476190476
+      },
+      "mean_halves": {
+        "known": 0.8623953098827469,
+        "other_view": 0.5928571428571429
+      },
+      "stable_halves": {
+        "known": 0.8582914572864321,
+        "other_view": 0.5922619047619049
+      },
+      "same_photo_halves": {
+        "known": 0.8553601340033501,
+        "other_view": 0.5750000000000001
+      },
+      "gallery_trust": {
+        "known": 0.8424204355108877,
+        "other_view": 0.5830357142857144
+      },
+      "combined": {
+        "known": 0.8567001675041876,
+        "other_view": 0.5815476190476191
+      }
+    }
+  },
+  "leopard": {
+    "6300": {
+      "pooled_metric": {
+        "known": 0.8659210935073004,
+        "other_view": 0.2594298245614035
+      },
+      "view_metric": {
+        "known": 0.8698198198198198,
+        "other_view": 0.27653508771929824
+      },
+      "mean_halves": {
+        "known": 0.8668841255048151,
+        "other_view": 0.2537280701754386
+      },
+      "stable_halves": {
+        "known": 0.8682976079527803,
+        "other_view": 0.2618421052631579
+      },
+      "same_photo_halves": {
+        "known": 0.8653929791860827,
+        "other_view": 0.2600877192982456
+      },
+      "gallery_trust": {
+        "known": 0.8602671637154395,
+        "other_view": 0.23092105263157894
+      },
+      "combined": {
+        "known": 0.8685305995650824,
+        "other_view": 0.268640350877193
+      }
+    },
+    "51901": {
+      "pooled_metric": {
+        "known": 0.8034501061571125,
+        "other_view": 0.3038690476190476
+      },
+      "view_metric": {
+        "known": 0.8123274946921445,
+        "other_view": 0.31636904761904766
+      },
+      "mean_halves": {
+        "known": 0.81583067940552,
+        "other_view": 0.29970238095238094
+      },
+      "stable_halves": {
+        "known": 0.8165870488322716,
+        "other_view": 0.299702380952381
+      },
+      "same_photo_halves": {
+        "known": 0.8035031847133758,
+        "other_view": 0.3019345238095238
+      },
+      "gallery_trust": {
+        "known": 0.804498407643312,
+        "other_view": 0.28511904761904766
+      },
+      "combined": {
+        "known": 0.8114251592356687,
+        "other_view": 0.3049107142857143
+      }
+    },
+    "44291": {
+      "pooled_metric": {
+        "known": 0.7613128124177848,
+        "other_view": 0.38901234567901233
+      },
+      "view_metric": {
+        "known": 0.7670744540910287,
+        "other_view": 0.4209876543209876
+      },
+      "mean_halves": {
+        "known": 0.7724809260720863,
+        "other_view": 0.40049382716049386
+      },
+      "stable_halves": {
+        "known": 0.772336227308603,
+        "other_view": 0.4025925925925926
+      },
+      "same_photo_halves": {
+        "known": 0.7606945540647198,
+        "other_view": 0.39172839506172846
+      },
+      "gallery_trust": {
+        "known": 0.7609181794264667,
+        "other_view": 0.3923456790123457
+      },
+      "combined": {
+        "known": 0.7690607734806629,
+        "other_view": 0.408395061728395
+      }
+    }
+  }
+}

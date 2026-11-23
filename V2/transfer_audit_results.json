@@ -1,0 +1,494 @@
+{
+  "reference": "submission_joint_specialists_leopard.csv",
+  "official_test_labels_used": false,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "0": [
+          0,
+          0.0,
+          0.07,
+          1.8
+        ],
+        "1": [
+          1,
+          0.0,
+          0.07,
+          1.8
+        ],
+        "2": [
+          2,
+          1.0,
+          0.014,
+          2.8
+        ],
+        "3": [
+          3,
+          0.0,
+          0.07,
+          1.8
+        ]
+      },
+      "validation": {
+        "0": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.0,
+            "queries": 524,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.862097611630322,
+            "weighted_gain": 0.0,
+            "queries": 642,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7636171497584541,
+            "weighted_gain": 0.0,
+            "queries": 552,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8800184162062616,
+            "weighted_gain": 0.0,
+            "queries": 905,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.8655864197530864,
+            "weighted_gain": -0.0013278569829108743,
+            "queries": 648,
+            "known_gain": 0.0,
+            "unseen_gain": -0.0025906735751295338,
+            "first_changes": 1
+          }
+        },
+        "1": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.0,
+            "queries": 524,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.862097611630322,
+            "weighted_gain": 0.0,
+            "queries": 642,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7636171497584541,
+            "weighted_gain": 0.0,
+            "queries": 552,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8800184162062616,
+            "weighted_gain": 0.0,
+            "queries": 905,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.866358024691358,
+            "weighted_gain": 0.0,
+            "queries": 648,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          }
+        },
+        "2": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.0,
+            "queries": 524,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.8628764278296989,
+            "weighted_gain": 0.0007003729130316699,
+            "queries": 642,
+            "known_gain": 0.0010638297872340426,
+            "unseen_gain": 0.0,
+            "first_changes": 3
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7645229468599034,
+            "weighted_gain": 0.000493411267009474,
+            "queries": 552,
+            "known_gain": 0.0012077294685990338,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.878913443830571,
+            "weighted_gain": -0.0008152688336949849,
+            "queries": 905,
+            "known_gain": -0.0017857142857142857,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.8671296296296296,
+            "weighted_gain": 0.0009509640545077627,
+            "queries": 648,
+            "known_gain": 0.001098901098901099,
+            "unseen_gain": 0.0,
+            "first_changes": 4
+          }
+        },
+        "3": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.0,
+            "queries": 524,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.862097611630322,
+            "weighted_gain": 0.0,
+            "queries": 642,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7636171497584541,
+            "weighted_gain": 0.0,
+            "queries": 552,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8800184162062616,
+            "weighted_gain": 0.0,
+            "queries": 905,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.8655864197530864,
+            "weighted_gain": -0.0013278569829108743,
+            "queries": 648,
+            "known_gain": 0.0,
+            "unseen_gain": -0.0025906735751295338,
+            "first_changes": 1
+          }
+        }
+      },
+      "risk_validation": {
+        "73991": {
+          "top_decile_rows": 90,
+          "all_rank1_error": 0.1878453038674033,
+          "top_decile_rank1_error": 0.5666666666666667,
+          "top_decile_rank2_is_correct": 33,
+          "top_decile_truth_outside_top5": 10,
+          "rank1_error_auroc": 0.8365746298519408
+        },
+        "69761": {
+          "top_decile_rows": 64,
+          "all_rank1_error": 0.19290123456790123,
+          "top_decile_rank1_error": 0.515625,
+          "top_decile_rank2_is_correct": 15,
+          "top_decile_truth_outside_top5": 11,
+          "rank1_error_auroc": 0.8308145315487572
+        }
+      },
+      "high_risk_test_count": 121,
+      "high_risk_test_low_support": 0,
+      "high_risk_kind_counts": {
+        "new_individual_first": 70,
+        "new_individual_second": 43,
+        "two_known_leaders": 8
+      }
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "0": [
+          0,
+          0.0,
+          0.035,
+          1.8
+        ],
+        "1": [
+          1,
+          0.55,
+          0.11,
+          1.8
+        ],
+        "2": [
+          2,
+          0.0,
+          0.014,
+          1.8
+        ],
+        "3": [
+          3,
+          0.55,
+          0.11,
+          1.8
+        ]
+      },
+      "validation": {
+        "0": {
+          "6300": {
+            "baseline": 0.9052839851024208,
+            "candidate": 0.9059823091247672,
+            "weighted_gain": 0.0014617578042548662,
+            "queries": 1432,
+            "known_gain": 0.0013979496738117428,
+            "unseen_gain": -0.001392757660167131,
+            "first_changes": 5
+          },
+          "51901": {
+            "baseline": 0.8915565766800688,
+            "candidate": 0.8921309592188397,
+            "weighted_gain": 0.0008348943801431087,
+            "queries": 1741,
+            "known_gain": 0.0007961783439490446,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "44291": {
+            "baseline": 0.8493298870381008,
+            "candidate": 0.8499042695768716,
+            "weighted_gain": 0.0009463166473923945,
+            "queries": 1741,
+            "known_gain": 0.0007892659826361484,
+            "unseen_gain": 0.0,
+            "first_changes": 3
+          },
+          "73991": {
+            "baseline": 0.836436170212766,
+            "candidate": 0.836436170212766,
+            "weighted_gain": 0.0011191025632527958,
+            "queries": 1692,
+            "known_gain": 0.001781895937277263,
+            "unseen_gain": -0.00865051903114187,
+            "first_changes": 12
+          },
+          "8881": {
+            "baseline": 0.9170963995354239,
+            "candidate": 0.9170963995354239,
+            "weighted_gain": 0.00039354818239179966,
+            "queries": 1435,
+            "known_gain": 0.000942507068803016,
+            "unseen_gain": -0.00267379679144385,
+            "first_changes": 5
+          }
+        },
+        "1": {
+          "6300": {
+            "baseline": 0.9052839851024208,
+            "candidate": 0.905633147113594,
+            "weighted_gain": 0.0004376035779506047,
+            "queries": 1432,
+            "known_gain": 0.0,
+            "unseen_gain": 0.001392757660167131,
+            "first_changes": 2
+          },
+          "51901": {
+            "baseline": 0.8915565766800688,
+            "candidate": 0.8915565766800688,
+            "weighted_gain": 0.00010353559691439583,
+            "queries": 1741,
+            "known_gain": -0.0007961783439490446,
+            "unseen_gain": 0.002061855670103093,
+            "first_changes": 4
+          },
+          "44291": {
+            "baseline": 0.8493298870381008,
+            "candidate": 0.8496170783074861,
+            "weighted_gain": 0.00026945829357422524,
+            "queries": 1741,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0010548523206751054,
+            "first_changes": 1
+          },
+          "73991": {
+            "baseline": 0.836436170212766,
+            "candidate": 0.8358451536643026,
+            "weighted_gain": -0.0007234332660296795,
+            "queries": 1692,
+            "known_gain": -0.0007127583749109052,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "8881": {
+            "baseline": 0.9170963995354239,
+            "candidate": 0.9174448315911731,
+            "weighted_gain": 0.0007465917626183051,
+            "queries": 1435,
+            "known_gain": 0.0,
+            "unseen_gain": 0.001336898395721925,
+            "first_changes": 1
+          }
+        },
+        "2": {
+          "6300": {
+            "baseline": 0.9052839851024208,
+            "candidate": 0.9052839851024208,
+            "weighted_gain": 0.0,
+            "queries": 1432,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.8915565766800688,
+            "candidate": 0.8915565766800688,
+            "weighted_gain": 0.0,
+            "queries": 1741,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "44291": {
+            "baseline": 0.8493298870381008,
+            "candidate": 0.8493298870381008,
+            "weighted_gain": 0.0,
+            "queries": 1741,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.836436170212766,
+            "candidate": 0.836436170212766,
+            "weighted_gain": 0.0,
+            "queries": 1692,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "8881": {
+            "baseline": 0.9170963995354239,
+            "candidate": 0.9170963995354239,
+            "weighted_gain": 0.0,
+            "queries": 1435,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          }
+        },
+        "3": {
+          "6300": {
+            "baseline": 0.9052839851024208,
+            "candidate": 0.9059823091247672,
+            "weighted_gain": 0.0012041553498375165,
+            "queries": 1432,
+            "known_gain": 0.00046598322460391424,
+            "unseen_gain": 0.001392757660167131,
+            "first_changes": 3
+          },
+          "51901": {
+            "baseline": 0.8915565766800688,
+            "candidate": 0.8918437679494542,
+            "weighted_gain": 0.0006315379413563528,
+            "queries": 1741,
+            "known_gain": 0.0003980891719745223,
+            "unseen_gain": 0.0,
+            "first_changes": 9
+          },
+          "44291": {
+            "baseline": 0.8493298870381008,
+            "candidate": 0.8499042695768716,
+            "weighted_gain": 0.0007211443398400945,
+            "queries": 1741,
+            "known_gain": 0.0003946329913180742,
+            "unseen_gain": 0.0010548523206751054,
+            "first_changes": 3
+          },
+          "73991": {
+            "baseline": 0.836436170212766,
+            "candidate": 0.837322695035461,
+            "weighted_gain": 0.0018138332385532014,
+            "queries": 1692,
+            "known_gain": 0.002851033499643621,
+            "unseen_gain": -0.00865051903114187,
+            "first_changes": 18
+          },
+          "8881": {
+            "baseline": 0.9170963995354239,
+            "candidate": 0.9170963995354239,
+            "weighted_gain": 0.0004885154782502841,
+            "queries": 1435,
+            "known_gain": 0.000942507068803016,
+            "unseen_gain": -0.00267379679144385,
+            "first_changes": 6
+          }
+        }
+      },
+      "risk_validation": {
+        "73991": {
+          "top_decile_rows": 169,
+          "all_rank1_error": 0.2186761229314421,
+          "top_decile_rank1_error": 0.6272189349112426,
+          "top_decile_rank2_is_correct": 37,
+          "top_decile_truth_outside_top5": 40,
+          "rank1_error_auroc": 0.869904321871039
+        },
+        "8881": {
+          "top_decile_rows": 143,
+          "all_rank1_error": 0.110801393728223,
+          "top_decile_rank1_error": 0.45454545454545453,
+          "top_decile_rank2_is_correct": 26,
+          "top_decile_truth_outside_top5": 28,
+          "rank1_error_auroc": 0.8996470889769524
+        }
+      },
+      "high_risk_test_count": 157,
+      "high_risk_test_low_support": 0,
+      "high_risk_kind_counts": {
+        "new_individual_first": 98,
+        "new_individual_second": 58,
+        "two_known_leaders": 1
+      }
+    }
+  }
+}

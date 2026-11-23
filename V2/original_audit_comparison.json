@@ -1,0 +1,56 @@
+{
+  "old_csv": "submission_private_candidate.csv",
+  "new_csv": "submission_pose_sift.csv",
+  "audit": 6300,
+  "test_predictions": {
+    "rows": 2791,
+    "rank_one_changes": 161,
+    "ranking_changes": 2507,
+    "by_species": {
+      "leopard": {
+        "rows": 1574,
+        "rank_one_changes": 108,
+        "ranking_changes": 1424
+      },
+      "hyena": {
+        "rows": 1217,
+        "rank_one_changes": 53,
+        "ranking_changes": 1083
+      }
+    }
+  },
+  "species": {
+    "hyena": {
+      "queries": 524,
+      "old_map5": 0.8624999999999999,
+      "new_map5": 0.8588740458015266,
+      "old_known_map5": 0.8947077409162716,
+      "new_known_map5": 0.8929699842022117,
+      "old_unseen_map5": 0.7292483660130716,
+      "new_unseen_map5": 0.7178104575163398,
+      "wins": 19,
+      "losses": 24
+    },
+    "leopard": {
+      "queries": 1432,
+      "old_map5": 0.8913756983240222,
+      "new_map5": 0.8942621042830541,
+      "old_known_map5": 0.8774464119291705,
+      "new_known_map5": 0.8833178005591799,
+      "old_unseen_map5": 0.9330083565459609,
+      "new_unseen_map5": 0.9269730733519034,
+      "wins": 49,
+      "losses": 49
+    }
+  },
+  "overall": {
+    "old_map5": 0.883640081799591,
+    "new_map5": 0.8847818677573279,
+    "queries": 1956,
+    "map5_change": 0.0011417859577369516,
+    "paired_identity_bootstrap_95_percent": [
+      -0.00902147364643339,
+      0.009279716816856033
+    ]
+  }
+}

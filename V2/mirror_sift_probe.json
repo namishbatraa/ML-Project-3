@@ -1,0 +1,42 @@
+{
+  "6300": {
+    "12": {
+      "predictions": 0,
+      "matched": 0,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    },
+    "18": {
+      "predictions": 0,
+      "matched": 0,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    },
+    "27": {
+      "predictions": 0,
+      "matched": 0,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    }
+  },
+  "51901": {
+    "12": {
+      "predictions": 1,
+      "matched": 1,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    },
+    "18": {
+      "predictions": 0,
+      "matched": 0,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    },
+    "27": {
+      "predictions": 0,
+      "matched": 0,
+      "recoveries": 0,
+      "would_disrupt_correct_first": 0
+    }
+  }
+}

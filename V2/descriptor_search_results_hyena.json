@@ -1,0 +1,72 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": false,
+      "settings": [
+        11.0,
+        0.52
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "candidate": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "known_queries": 422,
+          "known_missing_top5": 26,
+          "independent_retrieval_recoveries": 3,
+          "geometry_confirmed_recoveries": 1,
+          "first_changes": 3
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8472741433021808,
+            "known": 0.8293262411347518,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "candidate": {
+            "all": 0.8480529595015577,
+            "known": 0.8303900709219859,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "known_queries": 470,
+          "known_missing_top5": 29,
+          "independent_retrieval_recoveries": 7,
+          "geometry_confirmed_recoveries": 1,
+          "first_changes": 4
+        },
+        "90131": {
+          "baseline": {
+            "all": 0.7130434782608696,
+            "known": 0.6379227053140096,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "candidate": {
+            "all": 0.7127415458937197,
+            "known": 0.6375201288244766,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "known_queries": 414,
+          "known_missing_top5": 65,
+          "independent_retrieval_recoveries": 8,
+          "geometry_confirmed_recoveries": 1,
+          "first_changes": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "reference": "submission_portfolio_ranker.csv",
+  "species": "leopard",
+  "signal": "scene",
+  "selected": null,
+  "channels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "settings": {
+    "all": [
+      0,
+      0.29,
+      "all"
+    ],
+    "cross_view": [
+      3,
+      0.035,
+      "cross_view"
+    ],
+    "learned": [
+      "trees",
+      0.016
+    ],
+    "density": [
+      4,
+      0.18,
+      "density"
+    ]
+  },
+  "validation": {
+    "all": {
+      "6300": {
+        "baseline": 0.9053421787709496,
+        "candidate": 0.905481843575419,
+        "weighted_gain": 0.0003575479345667721,
+        "queries": 1432,
+        "known_gain": 0.0001863932898415657,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.8916044418916331,
+        "candidate": 0.8915757227646947,
+        "weighted_gain": -5.297764262804552e-05,
+        "queries": 1741,
+        "known_gain": -3.980891719745222e-05,
+        "unseen_gain": 0.0,
+        "first_changes": 1
+      },
+      "44291": {
+        "baseline": 0.8490235496840897,
+        "candidate": 0.8490905609802796,
+        "weighted_gain": 0.00012783858497972893,
+        "queries": 1741,
+        "known_gain": 9.208103130755067e-05,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "73991": {
+        "baseline": 0.8359535066981876,
+        "candidate": 0.8359042553191489,
+        "weighted_gain": 5.97374225776075e-05,
+        "queries": 1692,
+        "known_gain": -5.939653124257546e-05,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "8881": {
+        "baseline": 0.9169802555168408,
+        "candidate": 0.91725900116144,
+        "weighted_gain": 0.0004280891436338251,
+        "queries": 1435,
+        "known_gain": 0.00037700282752120643,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    },
+    "cross_view": {
+      "6300": {
+        "baseline": 0.9053421787709496,
+        "candidate": 0.9053421787709496,
+        "weighted_gain": 0.0,
+        "queries": 1432,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.8916044418916331,
+        "candidate": 0.8917193183993873,
+        "weighted_gain": 0.00013944636064612485,
+        "queries": 1741,
+        "known_gain": 0.00015923566878980894,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "44291": {
+        "baseline": 0.8490235496840897,
+        "candidate": 0.8490235496840897,
+        "weighted_gain": 0.0,
+        "queries": 1741,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "73991": {
+        "baseline": 0.8359535066981876,
+        "candidate": 0.835687549251379,
+        "weighted_gain": -0.0001993479938545857,
+        "queries": 1692,
+        "known_gain": -0.00032074126870990734,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "8881": {
+        "baseline": 0.9169802555168408,
+        "candidate": 0.9172125435540068,
+        "weighted_gain": 0.00044759397633738153,
+        "queries": 1435,
+        "known_gain": 0.00031416902293433867,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    },
+    "learned": {
+      "6300": {
+        "baseline": 0.9053421787709496,
+        "candidate": 0.9053421787709496,
+        "weighted_gain": 0.0,
+        "queries": 1432,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.8916044418916331,
+        "candidate": 0.8916044418916331,
+        "weighted_gain": 0.0,
+        "queries": 1741,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "44291": {
+        "baseline": 0.8490235496840897,
+        "candidate": 0.8490235496840897,
+        "weighted_gain": 0.0,
+        "queries": 1741,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "73991": {
+        "baseline": 0.8359535066981876,
+        "candidate": 0.8360520094562647,
+        "weighted_gain": 4.333459063603708e-05,
+        "queries": 1692,
+        "known_gain": 0.00011879306248515088,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "8881": {
+        "baseline": 0.9169802555168408,
+        "candidate": 0.9169802555168408,
+        "weighted_gain": 0.0,
+        "queries": 1435,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    },
+    "density": {
+      "6300": {
+        "baseline": 0.9053421787709496,
+        "candidate": 0.9050861266294227,
+        "weighted_gain": -0.0002906332271630321,
+        "queries": 1432,
+        "known_gain": -0.00034172103137620384,
+        "unseen_gain": 0.0,
+        "first_changes": 1
+      },
+      "51901": {
+        "baseline": 0.8916044418916331,
+        "candidate": 0.8909439019720466,
+        "weighted_gain": 0.00016144172578911727,
+        "queries": 1741,
+        "known_gain": -0.0009156050955414012,
+        "unseen_gain": 0.0,
+        "first_changes": 6
+      },
+      "44291": {
+        "baseline": 0.8490235496840897,
+        "candidate": 0.8485353245261346,
+        "weighted_gain": -0.0013408162180589464,
+        "queries": 1741,
+        "known_gain": -0.0006708760852407261,
+        "unseen_gain": 0.0,
+        "first_changes": 1
+      },
+      "73991": {
+        "baseline": 0.8359535066981876,
+        "candidate": 0.8359141055949567,
+        "weighted_gain": 0.0001396156538627572,
+        "queries": 1692,
+        "known_gain": -4.7517224994060335e-05,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "8881": {
+        "baseline": 0.9169802555168408,
+        "candidate": 0.9172357723577235,
+        "weighted_gain": 0.0006723301493557341,
+        "queries": 1435,
+        "known_gain": 0.0003455859252277726,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    }
+  }
+}

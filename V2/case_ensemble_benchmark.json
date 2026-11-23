@@ -1,0 +1,104 @@
+{
+  "reference_submission": "submission_multi_retrieval.csv",
+  "local_candidate": "submission_corroborated_ensemble.csv",
+  "rows": 2791,
+  "top1_changes": 4,
+  "ranking_changes": 40,
+  "combined_local_map5": {
+    "6300": {
+      "baseline": 0.8991479209270622,
+      "candidate": 0.9001278118609408
+    },
+    "51901": {
+      "baseline": 0.8755630158064063,
+      "candidate": 0.8765421737305915
+    }
+  },
+  "baseline_user_reported_kaggle_map5": 0.84985,
+  "candidate_kaggle_map5": null,
+  "leopard_fusion": {
+    "6300": {
+      "baseline": {
+        "all": 0.9015479515828679,
+        "known": 0.8895464429947189,
+        "unseen": 0.9374187558031568,
+        "queries": 1432
+      },
+      "candidate": {
+        "all": 0.9028864059590317,
+        "known": 0.8913327120223673,
+        "unseen": 0.9374187558031568,
+        "queries": 1432
+      },
+      "test_like_baseline": 0.8598675509948284,
+      "test_like_candidate": 0.8614631135563918,
+      "top1_changes": 2,
+      "new_top5_hits": 2
+    },
+    "51901": {
+      "baseline": {
+        "all": 0.8859946390963047,
+        "known": 0.864397558386412,
+        "unseen": 0.9419243986254295,
+        "queries": 1741
+      },
+      "candidate": {
+        "all": 0.8873348650201034,
+        "known": 0.8662553078556261,
+        "unseen": 0.9419243986254295,
+        "queries": 1741
+      },
+      "test_like_baseline": 0.8444847478285281,
+      "test_like_candidate": 0.8463272027352563,
+      "top1_changes": 1,
+      "new_top5_hits": 8
+    },
+    "44291": {
+      "baseline": {
+        "all": 0.8440072755121577,
+        "known": 0.7988687187582214,
+        "unseen": 0.9646624472573839,
+        "queries": 1741
+      },
+      "candidate": {
+        "all": 0.8441030059352863,
+        "known": 0.7990002630886608,
+        "unseen": 0.9646624472573839,
+        "queries": 1741
+      },
+      "test_like_baseline": 0.8122450453383706,
+      "test_like_candidate": 0.8123317287042968,
+      "top1_changes": 3,
+      "new_top5_hits": 1
+    }
+  },
+  "fourth_leopard_holdout": {
+    "baseline": {
+      "all": 0.9131010452961672,
+      "known": 0.891894439208294,
+      "unseen": 0.9732620320855615,
+      "queries": 1435
+    },
+    "candidate": {
+      "all": 0.9143786295005807,
+      "known": 0.8936223688344329,
+      "unseen": 0.9732620320855615,
+      "queries": 1435
+    },
+    "test_like_baseline": 0.8794745892247448,
+    "test_like_candidate": 0.8811962904154409,
+    "top1_changes": 2,
+    "new_top5_hits": 5
+  },
+  "reports": [
+    "case_ensemble_results.json",
+    "counterfactual_novelty_results.json",
+    "large_margin_results.json",
+    "descriptor_search_results_leopard.json",
+    "descriptor_search_results_hyena.json",
+    "sighting_tree_results.json",
+    "relaxed_geometry_results.json",
+    "corroborated_ensemble_results.json",
+    "additional_ensemble_audit_results.json"
+  ]
+}

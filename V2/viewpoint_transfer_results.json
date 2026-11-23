@@ -1,0 +1,396 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "direct_blend": [
+          0,
+          0.0,
+          "all"
+        ],
+        "missing_view": [
+          0,
+          0.0,
+          "all"
+        ]
+      },
+      "validation": {
+        "direct_blend": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8772906793048973,
+                "cross_view": 0.37580645161290316
+              },
+              "transferred": {
+                "known": 0.8786334913112164,
+                "cross_view": 0.36075268817204303
+              },
+              "combined": {
+                "known": 0.8784360189573459,
+                "cross_view": 0.360752688172043
+              },
+              "cross_view_queries": 31
+            }
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8360992907801419,
+                "cross_view": 0.497463768115942
+              },
+              "transferred": {
+                "known": 0.8335815602836879,
+                "cross_view": 0.4952898550724638
+              },
+              "combined": {
+                "known": 0.8368794326241135,
+                "cross_view": 0.505072463768116
+              },
+              "cross_view_queries": 46
+            }
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.5637278582930757,
+                "cross_view": 0.4211817168338908
+              },
+              "transferred": {
+                "known": 0.5749194847020933,
+                "cross_view": 0.43734671125975466
+              },
+              "combined": {
+                "known": 0.572584541062802,
+                "cross_view": 0.4334448160535117
+              },
+              "cross_view_queries": 299
+            }
+          }
+        },
+        "missing_view": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8772906793048973,
+                "cross_view": 0.37580645161290316
+              },
+              "transferred": {
+                "known": 0.8786334913112164,
+                "cross_view": 0.36075268817204303
+              },
+              "combined": {
+                "known": 0.8784360189573459,
+                "cross_view": 0.360752688172043
+              },
+              "cross_view_queries": 31
+            }
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8360992907801419,
+                "cross_view": 0.497463768115942
+              },
+              "transferred": {
+                "known": 0.8335815602836879,
+                "cross_view": 0.4952898550724638
+              },
+              "combined": {
+                "known": 0.8368794326241135,
+                "cross_view": 0.505072463768116
+              },
+              "cross_view_queries": 46
+            }
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.5637278582930757,
+                "cross_view": 0.4211817168338908
+              },
+              "transferred": {
+                "known": 0.5749194847020933,
+                "cross_view": 0.43734671125975466
+              },
+              "combined": {
+                "known": 0.572584541062802,
+                "cross_view": 0.4334448160535117
+              },
+              "cross_view_queries": 299
+            }
+          }
+        }
+      }
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "direct_blend": [
+          2,
+          0.3,
+          "all"
+        ],
+        "missing_view": [
+          1,
+          0.15,
+          "missing"
+        ]
+      },
+      "validation": {
+        "direct_blend": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9026303538175046,
+              "known": 0.890990990990991,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8610127368748058,
+                "cross_view": 0.27018779342723004
+              },
+              "transferred": {
+                "known": 0.8509785647716682,
+                "cross_view": 0.29530516431924886
+              },
+              "combined": {
+                "known": 0.8569276172724448,
+                "cross_view": 0.2791079812206573
+              },
+              "cross_view_queries": 71
+            }
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8836683898142829,
+              "known": 0.8611730360934181,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8110138004246285,
+                "cross_view": 0.3431372549019608
+              },
+              "transferred": {
+                "known": 0.7962314225053078,
+                "cross_view": 0.35032679738562095
+              },
+              "combined": {
+                "known": 0.80682059447983,
+                "cross_view": 0.3506535947712418
+              },
+              "cross_view_queries": 102
+            }
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8413268236645606,
+              "known": 0.7951854775059195,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.7666140489344909,
+                "cross_view": 0.4038167938931298
+              },
+              "transferred": {
+                "known": 0.7585372270455144,
+                "cross_view": 0.42531806615776085
+              },
+              "combined": {
+                "known": 0.770902394106814,
+                "cross_view": 0.4324427480916031
+              },
+              "cross_view_queries": 131
+            }
+          }
+        },
+        "missing_view": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9019553072625699,
+              "known": 0.8900900900900901,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8610127368748058,
+                "cross_view": 0.27018779342723004
+              },
+              "transferred": {
+                "known": 0.8509785647716682,
+                "cross_view": 0.29530516431924886
+              },
+              "combined": {
+                "known": 0.8569276172724448,
+                "cross_view": 0.2791079812206573
+              },
+              "cross_view_queries": 71
+            }
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8856117174037909,
+              "known": 0.863866772823779,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.8110138004246285,
+                "cross_view": 0.3431372549019608
+              },
+              "transferred": {
+                "known": 0.7962314225053078,
+                "cross_view": 0.35032679738562095
+              },
+              "combined": {
+                "known": 0.80682059447983,
+                "cross_view": 0.3506535947712418
+              },
+              "cross_view_queries": 102
+            }
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8436434999042696,
+              "known": 0.7983688503025519,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "retrieval": {
+              "centroids": {
+                "known": 0.7666140489344909,
+                "cross_view": 0.4038167938931298
+              },
+              "transferred": {
+                "known": 0.7585372270455144,
+                "cross_view": 0.42531806615776085
+              },
+              "combined": {
+                "known": 0.770902394106814,
+                "cross_view": 0.4324427480916031
+              },
+              "cross_view_queries": 131
+            }
+          }
+        }
+      }
+    }
+  }
+}

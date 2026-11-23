@@ -1,0 +1,130 @@
+{
+  "reference": "submission_shared_view_ensemble.csv",
+  "species": {
+    "hyena": {
+      "selected": "joint",
+      "settings": {
+        "joint": [
+          "listwise",
+          0.68,
+          0.028,
+          "joint"
+        ],
+        "keep_novelty": [
+          "ensemble",
+          0.68,
+          0.0,
+          "keep_novelty"
+        ]
+      },
+      "validation": {
+        "joint": {
+          "6300": {
+            "baseline": 0.8930661577608142,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.006694976421885902,
+            "queries": 524,
+            "known_gain": -0.004146919431279621,
+            "unseen_gain": 0.05392156862745098,
+            "first_changes": 33
+          },
+          "51901": {
+            "baseline": 0.8526998961578401,
+            "candidate": 0.862097611630322,
+            "weighted_gain": 0.01184056124216285,
+            "queries": 642,
+            "known_gain": 0.007872340425531916,
+            "unseen_gain": 0.01356589147286822,
+            "first_changes": 33
+          },
+          "90131": {
+            "baseline": 0.7227657004830919,
+            "candidate": 0.7636171497584541,
+            "weighted_gain": 0.033118368460986335,
+            "queries": 552,
+            "known_gain": 0.07016908212560385,
+            "unseen_gain": -0.04710144927536232,
+            "first_changes": 104
+          },
+          "73991": {
+            "baseline": 0.8763351749539595,
+            "candidate": 0.8800184162062616,
+            "weighted_gain": 0.0009499110607476208,
+            "queries": 905,
+            "known_gain": 0.00625,
+            "unseen_gain": -0.00048309178743961373,
+            "first_changes": 55
+          },
+          "69761": {
+            "baseline": 0.8601851851851852,
+            "candidate": 0.866358024691358,
+            "weighted_gain": -0.00010240285180330081,
+            "queries": 648,
+            "known_gain": 0.018315018315018312,
+            "unseen_gain": -0.022452504317789296,
+            "first_changes": 54
+          }
+        },
+        "keep_novelty": {
+          "6300": {
+            "baseline": 0.8930661577608142,
+            "candidate": 0.8947201017811705,
+            "weighted_gain": 0.0027631828406095927,
+            "queries": 524,
+            "known_gain": 0.0020537124802527647,
+            "unseen_gain": 0.0,
+            "first_changes": 5
+          },
+          "51901": {
+            "baseline": 0.8526998961578401,
+            "candidate": 0.8538421599169264,
+            "weighted_gain": 0.0010006207028204425,
+            "queries": 642,
+            "known_gain": 0.0015602836879432622,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "90131": {
+            "baseline": 0.7227657004830919,
+            "candidate": 0.7273248792270531,
+            "weighted_gain": 0.0036985714115790854,
+            "queries": 552,
+            "known_gain": 0.00607890499194847,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "73991": {
+            "baseline": 0.8763351749539595,
+            "candidate": 0.8768508287292818,
+            "weighted_gain": -0.00010318104945589062,
+            "queries": 905,
+            "known_gain": 0.0008333333333333335,
+            "unseen_gain": 0.0,
+            "first_changes": 3
+          },
+          "69761": {
+            "baseline": 0.8601851851851852,
+            "candidate": 0.863477366255144,
+            "weighted_gain": 0.006453696212442259,
+            "queries": 648,
+            "known_gain": 0.0046886446886446895,
+            "unseen_gain": 0.0,
+            "first_changes": 5
+          }
+        }
+      },
+      "paired_95_percent_intervals": {
+        "73991": [
+          -0.004772861500811682,
+          0.01367480820288958
+        ],
+        "69761": [
+          -0.009106621760561252,
+          0.024093979317857835
+        ]
+      },
+      "test_first_changes": 70
+    }
+  },
+  "candidate": "submission_portfolio_ranker_hyena.csv"
+}

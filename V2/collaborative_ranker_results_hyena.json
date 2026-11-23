@@ -1,0 +1,176 @@
+{
+  "reference": "submission_portfolio_ranker.csv",
+  "species": "hyena",
+  "selected": "all",
+  "settings": {
+    "all": [
+      2,
+      0.035,
+      "all"
+    ],
+    "cross_view": [
+      5,
+      0.16,
+      "cross_view"
+    ],
+    "learned": [
+      "trees",
+      0.034
+    ]
+  },
+  "validation": {
+    "all": {
+      "6300": {
+        "baseline": 0.9002226463104326,
+        "candidate": 0.9002226463104326,
+        "weighted_gain": 0.0,
+        "queries": 524,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.862097611630322,
+        "candidate": 0.8616562824506749,
+        "weighted_gain": -0.0003343737562424939,
+        "queries": 642,
+        "known_gain": -0.0006028368794326241,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "90131": {
+        "baseline": 0.7636171497584541,
+        "candidate": 0.7630736714975846,
+        "weighted_gain": -0.0005301636352633844,
+        "queries": 552,
+        "known_gain": -0.0007246376811594203,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "73991": {
+        "baseline": 0.8800184162062616,
+        "candidate": 0.8802946593001842,
+        "weighted_gain": 0.0002741466316511034,
+        "queries": 905,
+        "known_gain": 0.0004464285714285714,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "69761": {
+        "baseline": 0.866358024691358,
+        "candidate": 0.8670524691358024,
+        "weighted_gain": 0.0008703973570541116,
+        "queries": 648,
+        "known_gain": 0.000989010989010989,
+        "unseen_gain": 0.0,
+        "first_changes": 1
+      }
+    },
+    "cross_view": {
+      "6300": {
+        "baseline": 0.9002226463104326,
+        "candidate": 0.9002226463104326,
+        "weighted_gain": 0.0,
+        "queries": 524,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.862097611630322,
+        "candidate": 0.862097611630322,
+        "weighted_gain": 0.0,
+        "queries": 642,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "90131": {
+        "baseline": 0.7636171497584541,
+        "candidate": 0.763828502415459,
+        "weighted_gain": 0.0006591084386306647,
+        "queries": 552,
+        "known_gain": 0.00028180354267310785,
+        "unseen_gain": 0.0,
+        "first_changes": 1
+      },
+      "73991": {
+        "baseline": 0.8800184162062616,
+        "candidate": 0.8805709023941068,
+        "weighted_gain": 0.0013185592337978734,
+        "queries": 905,
+        "known_gain": 0.0008928571428571428,
+        "unseen_gain": 0.0,
+        "first_changes": 2
+      },
+      "69761": {
+        "baseline": 0.866358024691358,
+        "candidate": 0.866358024691358,
+        "weighted_gain": 0.0,
+        "queries": 648,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    },
+    "learned": {
+      "6300": {
+        "baseline": 0.9002226463104326,
+        "candidate": 0.9002226463104326,
+        "weighted_gain": 0.0,
+        "queries": 524,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "51901": {
+        "baseline": 0.862097611630322,
+        "candidate": 0.862097611630322,
+        "weighted_gain": 0.0,
+        "queries": 642,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "90131": {
+        "baseline": 0.7636171497584541,
+        "candidate": 0.7636171497584541,
+        "weighted_gain": 0.0,
+        "queries": 552,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "73991": {
+        "baseline": 0.8800184162062616,
+        "candidate": 0.8800184162062616,
+        "weighted_gain": 0.0,
+        "queries": 905,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      },
+      "69761": {
+        "baseline": 0.866358024691358,
+        "candidate": 0.866358024691358,
+        "weighted_gain": 0.0,
+        "queries": 648,
+        "known_gain": 0.0,
+        "unseen_gain": 0.0,
+        "first_changes": 0
+      }
+    }
+  },
+  "candidate": "submission_collaborative_hyena.csv",
+  "first_changes": 0,
+  "paired_95_percent_intervals": {
+    "73991": [
+      -0.00018769297764506328,
+      0.0009440872308289703
+    ],
+    "69761": [
+      -0.00018878851897719817,
+      0.002463206227574043
+    ]
+  }
+}

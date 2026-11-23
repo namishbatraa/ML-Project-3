@@ -1,0 +1,77 @@
+{
+  "recommendation": "submission_hard_examples.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": "baseline",
+      "frozen": {
+        "cohort": [
+          "cohort",
+          [
+            0.88,
+            0.5
+          ]
+        ],
+        "bootstrap": [
+          "bootstrap",
+          [
+            0.25,
+            "known"
+          ]
+        ]
+      },
+      "scores": {
+        "6300": {
+          "baseline": {
+            "all": 0.8890267175572519,
+            "known": 0.8998420221169037,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "cohort": {
+            "all": 0.8889631043256996,
+            "known": 0.8997630331753554,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "bootstrap": {
+            "all": 0.8876590330788804,
+            "known": 0.8981437598736176,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8453530633437176,
+            "known": 0.8267021276595744,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "cohort": {
+            "all": 0.8430944963655244,
+            "known": 0.8236170212765958,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "bootstrap": {
+            "all": 0.8465732087227414,
+            "known": 0.8283687943262411,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          }
+        }
+      }
+    }
+  },
+  "6300": {
+    "queries": 524,
+    "baseline": 0.8890267175572519,
+    "selected": 0.8890267175572519
+  },
+  "51901": {
+    "queries": 642,
+    "baseline": 0.8453530633437176,
+    "selected": 0.8453530633437176
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "recommended_file": "submission_v2.csv",
+  "user_reported_v1_public_score": 0.8,
+  "shared_query_v1_map": 0.8812665286880533,
+  "shared_query_v2_grouped_map": 0.889617109348051,
+  "extra_simulation_v2_map": 0.9041858875790193,
+  "rows": 2791,
+  "rank1_changes": 291,
+  "kaggle_v2_score": null,
+  "richer_ranker_recommended": false
+}

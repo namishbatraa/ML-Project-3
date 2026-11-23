@@ -1,0 +1,16 @@
+{
+  "hyena": {
+    "blend": 0.01,
+    "mix": 0.6,
+    "sift_weight": 0.02,
+    "threshold": 0.2700000000000004,
+    "development_map": 0.9138763480849352
+  },
+  "leopard": {
+    "blend": 0.03,
+    "mix": 0.2,
+    "sift_weight": 0.05,
+    "threshold": 0.32000000000000045,
+    "development_map": 0.8962090038449163
+  }
+}

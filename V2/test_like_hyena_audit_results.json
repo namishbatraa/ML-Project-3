@@ -1,0 +1,30 @@
+{
+  "split": 73991,
+  "species": "hyena",
+  "policy": [
+    "ridge",
+    0.008,
+    "known_neighbor"
+  ],
+  "validation": {
+    "baseline": {
+      "all": 0.874659300184162,
+      "known": 0.8441666666666667,
+      "unseen": 0.9241545893719806,
+      "queries": 905
+    },
+    "candidate": {
+      "all": 0.8757642725598526,
+      "known": 0.845952380952381,
+      "unseen": 0.9241545893719806,
+      "queries": 905
+    },
+    "test_like_baseline": 0.8638478837135647,
+    "test_like_candidate": 0.8644832268222605,
+    "best_possible_novelty_reorder": 0.9408839779005524,
+    "first_changes": 2
+  },
+  "promoted": true,
+  "filename": "submission_species_arbitration.csv",
+  "first_changes": 6
+}

@@ -1,0 +1,47 @@
+{
+  "recommended": "submission_feature_pipeline.csv",
+  "species": {
+    "leopard": {
+      "selected": false,
+      "scores": {
+        "44291": {
+          "queries": 1741,
+          "baseline": 0.8111047290829024,
+          "cross_view": 0.8117844150871146,
+          "different_view_queries": 135,
+          "different_view_baseline": 0.35012345679012347,
+          "different_view_new": 0.34271604938271605
+        },
+        "51901": {
+          "queries": 1741,
+          "baseline": 0.8545759142255408,
+          "cross_view": 0.8553896228221329,
+          "different_view_queries": 112,
+          "different_view_baseline": 0.33497023809523807,
+          "different_view_new": 0.34315476190476196
+        }
+      }
+    },
+    "hyena": {
+      "selected": false,
+      "scores": {
+        "44291": {
+          "queries": 679,
+          "baseline": 0.888929798723613,
+          "cross_view": 0.8901816396661758,
+          "different_view_queries": 56,
+          "different_view_baseline": 0.6755952380952381,
+          "different_view_new": 0.6696428571428571
+        },
+        "51901": {
+          "queries": 642,
+          "baseline": 0.8372274143302181,
+          "cross_view": 0.8341640706126687,
+          "different_view_queries": 79,
+          "different_view_baseline": 0.5938818565400844,
+          "different_view_new": 0.5816455696202532
+        }
+      }
+    }
+  }
+}

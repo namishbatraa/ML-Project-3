@@ -1,0 +1,45 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "leopard": {
+      "selected": false,
+      "settings": [
+        0.18,
+        0.85
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.9015479515828679,
+            "known": 0.8895464429947189,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "candidate": {
+            "all": 0.9018156424581006,
+            "known": 0.8899036968002485,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "first_changes": 5
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8859946390963047,
+            "known": 0.864397558386412,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "candidate": {
+            "all": 0.8854681217690982,
+            "known": 0.8636677282377919,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "first_changes": 2
+        }
+      }
+    }
+  }
+}

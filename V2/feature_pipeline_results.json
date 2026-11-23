@@ -1,0 +1,41 @@
+{
+  "recommendation": "submission_feature_pipeline.csv",
+  "test_rows": 2791,
+  "species": {
+    "hyena": {
+      "source": "gallery",
+      "scores": {
+        "novelty_mix": 0.0,
+        "grouped_map": 0.9174437044084999,
+        "grouped_queries": 4204,
+        "audit_6300": 0.8681297709923663,
+        "audit_6300_queries": 524,
+        "audit_8881": 0.9208333333333333,
+        "audit_8881_queries": 516
+      },
+      "appearance_holdout": 0.8864506627393227
+    },
+    "leopard": {
+      "source": "grouped appearance training",
+      "scores": {
+        "audit_6300": 0.8894669459962756,
+        "audit_6300_queries": 1432,
+        "audit_8881": 0.908164924506388,
+        "audit_8881_queries": 1435,
+        "appearance_holdout": 0.8083381198544897,
+        "appearance_holdout_queries": 1741,
+        "appearance_known_map": 0.7566298342541437,
+        "appearance_unseen_map": 0.9465541490857947,
+        "grouped_map": 0.8982371511181919,
+        "grouped_queries": 11298
+      },
+      "appearance_holdout": 0.8083381198544897
+    }
+  },
+  "rank_one_changes": 155,
+  "grouped_map": 0.9034457919408249,
+  "audit_6300": 0.883750852079073,
+  "audit_8881": 0.9115154621561593,
+  "appearance_holdout": 0.8302548209366392,
+  "previous_appearance_holdout": 0.8078925619834711
+}

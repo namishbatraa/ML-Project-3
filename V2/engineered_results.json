@@ -1,0 +1,131 @@
+{
+  "recommendation": "submission_engineered.csv",
+  "test_rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": {
+        "novelty_mix": 0.0,
+        "grouped_map": 0.9169917538851887,
+        "grouped_queries": 4204,
+        "audit_6300": 0.8637722646310433,
+        "audit_6300_queries": 524,
+        "audit_8881": 0.9201873385012921,
+        "audit_8881_queries": 516
+      },
+      "appearance_selected": true,
+      "baseline": {
+        "model": "test weighted",
+        "mix": 0.6,
+        "grouped_map": 0.9155764351411355,
+        "grouped_queries": 4204,
+        "test_weighted_grouped_map": 0.917508597099533,
+        "audit_6300": 0.8624999999999999,
+        "audit_6300_queries": 524,
+        "test_weighted_audit_6300": 0.8464269457693785,
+        "audit_8881": 0.9192506459948321,
+        "audit_8881_queries": 516,
+        "test_weighted_audit_8881": 0.9219471425498573
+      },
+      "configurations": [
+        {
+          "novelty_mix": 0.0,
+          "grouped_map": 0.9169917538851887,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8637722646310433,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9201873385012921,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.2,
+          "grouped_map": 0.916813352362829,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8602735368956742,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9201873385012921,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.4,
+          "grouped_map": 0.9168648905803997,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8583015267175572,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.918249354005168,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.6,
+          "grouped_map": 0.9171027592768791,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8557569974554706,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.918249354005168,
+          "audit_8881_queries": 516
+        }
+      ]
+    },
+    "leopard": {
+      "selected": {
+        "model": "verified",
+        "mix": 0.6,
+        "grouped_map": 0.8983890954151177,
+        "grouped_queries": 11298,
+        "audit_6300": 0.8913756983240222,
+        "audit_6300_queries": 1432,
+        "audit_8881": 0.9025435540069687,
+        "audit_8881_queries": 1435
+      },
+      "appearance_selected": false,
+      "baseline": {
+        "model": "verified",
+        "mix": 0.6,
+        "grouped_map": 0.8983890954151177,
+        "grouped_queries": 11298,
+        "audit_6300": 0.8913756983240222,
+        "audit_6300_queries": 1432,
+        "audit_8881": 0.9025435540069687,
+        "audit_8881_queries": 1435
+      },
+      "configurations": [
+        {
+          "novelty_mix": 0.0,
+          "grouped_map": 0.8985292382132529,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8889315642458101,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9067131242740998,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.2,
+          "grouped_map": 0.8980793060718711,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8881517690875234,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9067131242740998,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.4,
+          "grouped_map": 0.8979907948309436,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8876629422718809,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9062485481997677,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.6,
+          "grouped_map": 0.8971602643535729,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8871159217877095,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9054355400696865,
+          "audit_8881_queries": 1435
+        }
+      ]
+    }
+  },
+  "rank_one_changes": 47
+}

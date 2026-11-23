@@ -1,0 +1,38 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "verified_test_rows": 2791,
+  "user_reported_public_map5": 0.84985,
+  "local_map5": {
+    "6300": 0.8991479209270622,
+    "51901": 0.8755630158064063
+  },
+  "strong_query_link_fraction": {
+    "hyena": {
+      "6300": 0.34541984732824427,
+      "51901": 0.67601246105919,
+      "test": 0.5653245686113394
+    },
+    "leopard": {
+      "6300": 0.6263966480446927,
+      "51901": 0.8213670304422745,
+      "test": 0.5603557814485387
+    }
+  },
+  "experiment_reports": [
+    "viewpoint_transfer_results.json",
+    "retrieval_refinement_results.json",
+    "sift_identity_pool_results.json",
+    "candidate_tournament_results.json",
+    "novelty_utility_results.json",
+    "gallery_adaptation_results_hyena.json",
+    "gallery_adaptation_results_leopard.json",
+    "sift_constellation_results.json",
+    "query_prototype_results.json",
+    "open_set_prior_results.json",
+    "tail_recovery_results.json",
+    "map_ranker_results_hyena.json",
+    "map_ranker_results_leopard.json"
+  ],
+  "new_methods_selected": [],
+  "kaggle_uploads": 0
+}

@@ -1,0 +1,132 @@
+{
+  "previous": "submission_background_sift.csv",
+  "validation": {
+    "6300": {
+      "baseline": {
+        "all": 0.9045158286778399,
+        "known": 0.8939732836284561,
+        "unseen": 0.9360259981429897,
+        "queries": 1432
+      },
+      "candidate": {
+        "all": 0.9045158286778399,
+        "known": 0.8939732836284561,
+        "unseen": 0.9360259981429897,
+        "queries": 1432
+      },
+      "test_like_gain": 0.0,
+      "oracle_delta": 0.0006983240223463687,
+      "first_changes": 0
+    },
+    "51901": {
+      "baseline": {
+        "all": 0.8903120811793988,
+        "known": 0.873832271762208,
+        "unseen": 0.9329896907216495,
+        "queries": 1741
+      },
+      "candidate": {
+        "all": 0.8903120811793988,
+        "known": 0.873832271762208,
+        "unseen": 0.9329896907216495,
+        "queries": 1741
+      },
+      "test_like_gain": 0.0,
+      "oracle_delta": 0.0,
+      "first_changes": 0
+    },
+    "44291": {
+      "baseline": {
+        "all": 0.847932222860425,
+        "known": 0.8050513022888713,
+        "unseen": 0.9625527426160337,
+        "queries": 1741
+      },
+      "candidate": {
+        "all": 0.847932222860425,
+        "known": 0.8050513022888713,
+        "unseen": 0.9625527426160337,
+        "queries": 1741
+      },
+      "test_like_gain": 0.0,
+      "oracle_delta": 0.00038292169251388097,
+      "first_changes": 0
+    },
+    "73991": {
+      "baseline": {
+        "all": 0.8336485421591806,
+        "known": 0.8128652886671417,
+        "unseen": 0.9345444059976932,
+        "queries": 1692
+      },
+      "candidate": {
+        "all": 0.8336189913317574,
+        "known": 0.8128296507483963,
+        "unseen": 0.9345444059976932,
+        "queries": 1692
+      },
+      "test_like_gain": -2.2115059760203097e-05,
+      "oracle_delta": 0.0,
+      "first_changes": 0
+    },
+    "8881": {
+      "baseline": {
+        "all": 0.9158188153310103,
+        "known": 0.8969839773798304,
+        "unseen": 0.9692513368983957,
+        "queries": 1435
+      },
+      "candidate": {
+        "all": 0.9157839721254355,
+        "known": 0.8969368520263903,
+        "unseen": 0.9692513368983957,
+        "queries": 1435
+      },
+      "test_like_gain": -4.232232637816161e-05,
+      "oracle_delta": 0.0,
+      "first_changes": 0
+    }
+  },
+  "settings": [
+    "trees",
+    0.008
+  ],
+  "selected": false,
+  "retrieval": {
+    "6300": {
+      "pairs": 4371,
+      "passed_pairs": 1,
+      "correct_pairs": 1,
+      "correct_new_to_previous_top5": 1,
+      "correct_new_to_previous_shortlist": 0
+    },
+    "51901": {
+      "pairs": 8826,
+      "passed_pairs": 4,
+      "correct_pairs": 0,
+      "correct_new_to_previous_top5": 0,
+      "correct_new_to_previous_shortlist": 0
+    },
+    "44291": {
+      "pairs": 10506,
+      "passed_pairs": 6,
+      "correct_pairs": 1,
+      "correct_new_to_previous_top5": 0,
+      "correct_new_to_previous_shortlist": 1
+    },
+    "73991": {
+      "pairs": 7107,
+      "passed_pairs": 7,
+      "correct_pairs": 0,
+      "correct_new_to_previous_top5": 0,
+      "correct_new_to_previous_shortlist": 0
+    },
+    "8881": {
+      "pairs": 4487,
+      "passed_pairs": 3,
+      "correct_pairs": 0,
+      "correct_new_to_previous_top5": 0,
+      "correct_new_to_previous_shortlist": 0
+    }
+  }
+}

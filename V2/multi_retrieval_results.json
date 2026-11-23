@@ -1,0 +1,984 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": true,
+      "setting": [
+        "trees",
+        0.75,
+        "known",
+        1.0
+      ],
+      "splits": {
+        "6300": {
+          "baseline": {
+            "all": 0.8890267175572519,
+            "known": 0.8998420221169037,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.881265903307888,
+              "known": 0.898696682464455,
+              "unseen": 0.8091503267973854,
+              "queries": 524
+            },
+            "mlp": {
+              "all": 0.8793893129770992,
+              "known": 0.8989336492890996,
+              "unseen": 0.7985294117647056,
+              "queries": 524
+            },
+            "stack": {
+              "all": 0.8860687022900763,
+              "known": 0.9022906793048973,
+              "unseen": 0.818954248366013,
+              "queries": 524
+            }
+          },
+          "shortlist": {
+            "known": 422,
+            "old_hits": 397,
+            "union_hits": 407,
+            "mean_candidates": 20.43320610687023,
+            "recovered_by_source": {
+              "global_cosine": 1,
+              "sift_pooling": 1,
+              "verified_pairs": 4,
+              "viewpoint": 5,
+              "metric_prototypes": 5
+            }
+          },
+          "candidate": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "top1_recovered": 4,
+          "top1_lost": 4,
+          "new_to_top5": 5
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8453530633437176,
+            "known": 0.8267021276595744,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.8573468328141225,
+              "known": 0.8418439716312057,
+              "unseen": 0.8997093023255814,
+              "queries": 642
+            },
+            "mlp": {
+              "all": 0.8558670820353064,
+              "known": 0.8493971631205675,
+              "unseen": 0.873546511627907,
+              "queries": 642
+            },
+            "stack": {
+              "all": 0.8567497403946002,
+              "known": 0.8436879432624114,
+              "unseen": 0.8924418604651163,
+              "queries": 642
+            }
+          },
+          "shortlist": {
+            "known": 470,
+            "old_hits": 442,
+            "union_hits": 456,
+            "mean_candidates": 20.64797507788162,
+            "recovered_by_source": {
+              "global_cosine": 0,
+              "sift_pooling": 2,
+              "verified_pairs": 3,
+              "viewpoint": 6,
+              "metric_prototypes": 10
+            }
+          },
+          "candidate": {
+            "all": 0.8472741433021808,
+            "known": 0.8293262411347518,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "top1_recovered": 4,
+          "top1_lost": 3,
+          "new_to_top5": 7
+        },
+        "90131": {
+          "baseline": {
+            "all": 0.691153381642512,
+            "known": 0.6087359098228663,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.7378623188405796,
+              "known": 0.6785829307568438,
+              "unseen": 0.9157004830917874,
+              "queries": 552
+            },
+            "mlp": {
+              "all": 0.7575181159420289,
+              "known": 0.7159420289855072,
+              "unseen": 0.8822463768115942,
+              "queries": 552
+            },
+            "stack": {
+              "all": 0.7554649758454106,
+              "known": 0.7059581320450885,
+              "unseen": 0.9039855072463768,
+              "queries": 552
+            }
+          },
+          "shortlist": {
+            "known": 414,
+            "old_hits": 316,
+            "union_hits": 361,
+            "mean_candidates": 21.070652173913043,
+            "recovered_by_source": {
+              "global_cosine": 1,
+              "sift_pooling": 6,
+              "verified_pairs": 15,
+              "viewpoint": 31,
+              "metric_prototypes": 15
+            }
+          },
+          "candidate": {
+            "all": 0.7130434782608696,
+            "known": 0.6379227053140096,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "top1_recovered": 5,
+          "top1_lost": 2,
+          "new_to_top5": 25
+        }
+      },
+      "trial_settings": {
+        "standard": [
+          "trees",
+          0.75,
+          "known",
+          1.0
+        ],
+        "guarded_or_ridge": [
+          "ridge",
+          0.5,
+          "known",
+          1.0
+        ]
+      },
+      "trials": {
+        "standard": {
+          "6300": {
+            "baseline": {
+              "all": 0.8890267175572519,
+              "known": 0.8998420221169037,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.881265903307888,
+                "known": 0.898696682464455,
+                "unseen": 0.8091503267973854,
+                "queries": 524
+              },
+              "mlp": {
+                "all": 0.8793893129770992,
+                "known": 0.8989336492890996,
+                "unseen": 0.7985294117647056,
+                "queries": 524
+              },
+              "stack": {
+                "all": 0.8860687022900763,
+                "known": 0.9022906793048973,
+                "unseen": 0.818954248366013,
+                "queries": 524
+              }
+            },
+            "shortlist": {
+              "known": 422,
+              "old_hits": 397,
+              "union_hits": 407,
+              "mean_candidates": 20.43320610687023,
+              "recovered_by_source": {
+                "global_cosine": 1,
+                "sift_pooling": 1,
+                "verified_pairs": 4,
+                "viewpoint": 5,
+                "metric_prototypes": 5
+              }
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "top1_recovered": 4,
+            "top1_lost": 4,
+            "new_to_top5": 5
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8453530633437176,
+              "known": 0.8267021276595744,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8573468328141225,
+                "known": 0.8418439716312057,
+                "unseen": 0.8997093023255814,
+                "queries": 642
+              },
+              "mlp": {
+                "all": 0.8558670820353064,
+                "known": 0.8493971631205675,
+                "unseen": 0.873546511627907,
+                "queries": 642
+              },
+              "stack": {
+                "all": 0.8567497403946002,
+                "known": 0.8436879432624114,
+                "unseen": 0.8924418604651163,
+                "queries": 642
+              }
+            },
+            "shortlist": {
+              "known": 470,
+              "old_hits": 442,
+              "union_hits": 456,
+              "mean_candidates": 20.64797507788162,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 2,
+                "verified_pairs": 3,
+                "viewpoint": 6,
+                "metric_prototypes": 10
+              }
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "top1_recovered": 4,
+            "top1_lost": 3,
+            "new_to_top5": 7
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.691153381642512,
+              "known": 0.6087359098228663,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.7378623188405796,
+                "known": 0.6785829307568438,
+                "unseen": 0.9157004830917874,
+                "queries": 552
+              },
+              "mlp": {
+                "all": 0.7575181159420289,
+                "known": 0.7159420289855072,
+                "unseen": 0.8822463768115942,
+                "queries": 552
+              },
+              "stack": {
+                "all": 0.7554649758454106,
+                "known": 0.7059581320450885,
+                "unseen": 0.9039855072463768,
+                "queries": 552
+              }
+            },
+            "shortlist": {
+              "known": 414,
+              "old_hits": 316,
+              "union_hits": 361,
+              "mean_candidates": 21.070652173913043,
+              "recovered_by_source": {
+                "global_cosine": 1,
+                "sift_pooling": 6,
+                "verified_pairs": 15,
+                "viewpoint": 31,
+                "metric_prototypes": 15
+              }
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "top1_recovered": 5,
+            "top1_lost": 2,
+            "new_to_top5": 25
+          }
+        },
+        "guarded_or_ridge": {
+          "6300": {
+            "baseline": {
+              "all": 0.8890267175572519,
+              "known": 0.8998420221169037,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.881265903307888,
+                "known": 0.898696682464455,
+                "unseen": 0.8091503267973854,
+                "queries": 524
+              },
+              "mlp": {
+                "all": 0.8793893129770992,
+                "known": 0.8989336492890996,
+                "unseen": 0.7985294117647056,
+                "queries": 524
+              },
+              "stack": {
+                "all": 0.8860687022900763,
+                "known": 0.9022906793048973,
+                "unseen": 0.818954248366013,
+                "queries": 524
+              }
+            },
+            "shortlist": {
+              "known": 422,
+              "old_hits": 397,
+              "union_hits": 407,
+              "mean_candidates": 20.43320610687023,
+              "recovered_by_source": {
+                "global_cosine": 1,
+                "sift_pooling": 1,
+                "verified_pairs": 4,
+                "viewpoint": 5,
+                "metric_prototypes": 5
+              }
+            },
+            "candidate": {
+              "all": 0.8918575063613231,
+              "known": 0.9033570300157978,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "top1_recovered": 2,
+            "top1_lost": 2,
+            "new_to_top5": 4
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8453530633437176,
+              "known": 0.8267021276595744,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8573468328141225,
+                "known": 0.8418439716312057,
+                "unseen": 0.8997093023255814,
+                "queries": 642
+              },
+              "mlp": {
+                "all": 0.8558670820353064,
+                "known": 0.8493971631205675,
+                "unseen": 0.873546511627907,
+                "queries": 642
+              },
+              "stack": {
+                "all": 0.8567497403946002,
+                "known": 0.8436879432624114,
+                "unseen": 0.8924418604651163,
+                "queries": 642
+              }
+            },
+            "shortlist": {
+              "known": 470,
+              "old_hits": 442,
+              "union_hits": 456,
+              "mean_candidates": 20.64797507788162,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 2,
+                "verified_pairs": 3,
+                "viewpoint": 6,
+                "metric_prototypes": 10
+              }
+            },
+            "candidate": {
+              "all": 0.8498442367601247,
+              "known": 0.8328368794326241,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "top1_recovered": 2,
+            "top1_lost": 0,
+            "new_to_top5": 5
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.691153381642512,
+              "known": 0.6087359098228663,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.7378623188405796,
+                "known": 0.6785829307568438,
+                "unseen": 0.9157004830917874,
+                "queries": 552
+              },
+              "mlp": {
+                "all": 0.7575181159420289,
+                "known": 0.7159420289855072,
+                "unseen": 0.8822463768115942,
+                "queries": 552
+              },
+              "stack": {
+                "all": 0.7554649758454106,
+                "known": 0.7059581320450885,
+                "unseen": 0.9039855072463768,
+                "queries": 552
+              }
+            },
+            "shortlist": {
+              "known": 414,
+              "old_hits": 316,
+              "union_hits": 361,
+              "mean_candidates": 21.070652173913043,
+              "recovered_by_source": {
+                "global_cosine": 1,
+                "sift_pooling": 6,
+                "verified_pairs": 15,
+                "viewpoint": 31,
+                "metric_prototypes": 15
+              }
+            },
+            "candidate": {
+              "all": 0.6974335748792271,
+              "known": 0.6171095008051529,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "top1_recovered": 2,
+            "top1_lost": 1,
+            "new_to_top5": 13
+          }
+        }
+      },
+      "top1_changes": 15,
+      "ranking_changes": 1004
+    },
+    "leopard": {
+      "selected": true,
+      "setting": [
+        "stack",
+        0.5,
+        "known",
+        1.0
+      ],
+      "splits": {
+        "6300": {
+          "baseline": {
+            "all": 0.900558659217877,
+            "known": 0.8882261571916744,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.8921089385474861,
+              "known": 0.881143212177695,
+              "unseen": 0.9248839368616526,
+              "queries": 1432
+            },
+            "mlp": {
+              "all": 0.8972532588454377,
+              "known": 0.8886300093196645,
+              "unseen": 0.9230269266480966,
+              "queries": 1432
+            },
+            "stack": {
+              "all": 0.8984869646182494,
+              "known": 0.8858496427461945,
+              "unseen": 0.9362581244196844,
+              "queries": 1432
+            }
+          },
+          "shortlist": {
+            "known": 1073,
+            "old_hits": 1000,
+            "union_hits": 1013,
+            "mean_candidates": 18.85335195530726,
+            "recovered_by_source": {
+              "global_cosine": 0,
+              "sift_pooling": 4,
+              "verified_pairs": 2,
+              "viewpoint": 4,
+              "metric_prototypes": 6
+            }
+          },
+          "candidate": {
+            "all": 0.9015479515828679,
+            "known": 0.8895464429947189,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "top1_recovered": 0,
+          "top1_lost": 2,
+          "new_to_top5": 5
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8819165230710319,
+            "known": 0.8587446921443738,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.8635745739996171,
+              "known": 0.8353503184713376,
+              "unseen": 0.9366666666666666,
+              "queries": 1741
+            },
+            "mlp": {
+              "all": 0.8733199310740953,
+              "known": 0.8486199575371551,
+              "unseen": 0.9372852233676977,
+              "queries": 1741
+            },
+            "stack": {
+              "all": 0.8733007849894696,
+              "known": 0.8472664543524416,
+              "unseen": 0.9407216494845361,
+              "queries": 1741
+            }
+          },
+          "shortlist": {
+            "known": 1256,
+            "old_hits": 1166,
+            "union_hits": 1192,
+            "mean_candidates": 18.807007466973005,
+            "recovered_by_source": {
+              "global_cosine": 0,
+              "sift_pooling": 7,
+              "verified_pairs": 4,
+              "viewpoint": 6,
+              "metric_prototypes": 11
+            }
+          },
+          "candidate": {
+            "all": 0.8859946390963047,
+            "known": 0.864397558386412,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "top1_recovered": 7,
+          "top1_lost": 1,
+          "new_to_top5": 10
+        },
+        "44291": {
+          "baseline": {
+            "all": 0.841422554087689,
+            "known": 0.7953170218363589,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.816963430978365,
+              "known": 0.7656537753222835,
+              "unseen": 0.9541139240506329,
+              "queries": 1741
+            },
+            "mlp": {
+              "all": 0.8368370668198354,
+              "known": 0.7953959484346225,
+              "unseen": 0.9476090014064698,
+              "queries": 1741
+            },
+            "stack": {
+              "all": 0.8343959410300594,
+              "known": 0.7891475927387529,
+              "unseen": 0.9553445850914205,
+              "queries": 1741
+            }
+          },
+          "shortlist": {
+            "known": 1267,
+            "old_hits": 1168,
+            "union_hits": 1197,
+            "mean_candidates": 18.4882251579552,
+            "recovered_by_source": {
+              "global_cosine": 2,
+              "sift_pooling": 5,
+              "verified_pairs": 4,
+              "viewpoint": 6,
+              "metric_prototypes": 17
+            }
+          },
+          "candidate": {
+            "all": 0.8440072755121577,
+            "known": 0.7988687187582214,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "top1_recovered": 9,
+          "top1_lost": 2,
+          "new_to_top5": 5
+        }
+      },
+      "trial_settings": {
+        "standard": [
+          "stack",
+          0.5,
+          "known",
+          1.0
+        ],
+        "guarded_or_ridge": [
+          "stack",
+          0.5,
+          "known",
+          0.85
+        ]
+      },
+      "trials": {
+        "standard": {
+          "6300": {
+            "baseline": {
+              "all": 0.900558659217877,
+              "known": 0.8882261571916744,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8921089385474861,
+                "known": 0.881143212177695,
+                "unseen": 0.9248839368616526,
+                "queries": 1432
+              },
+              "mlp": {
+                "all": 0.8972532588454377,
+                "known": 0.8886300093196645,
+                "unseen": 0.9230269266480966,
+                "queries": 1432
+              },
+              "stack": {
+                "all": 0.8984869646182494,
+                "known": 0.8858496427461945,
+                "unseen": 0.9362581244196844,
+                "queries": 1432
+              }
+            },
+            "shortlist": {
+              "known": 1073,
+              "old_hits": 1000,
+              "union_hits": 1013,
+              "mean_candidates": 18.85335195530726,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 4,
+                "verified_pairs": 2,
+                "viewpoint": 4,
+                "metric_prototypes": 6
+              }
+            },
+            "candidate": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "top1_recovered": 0,
+            "top1_lost": 2,
+            "new_to_top5": 5
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8819165230710319,
+              "known": 0.8587446921443738,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8635745739996171,
+                "known": 0.8353503184713376,
+                "unseen": 0.9366666666666666,
+                "queries": 1741
+              },
+              "mlp": {
+                "all": 0.8733199310740953,
+                "known": 0.8486199575371551,
+                "unseen": 0.9372852233676977,
+                "queries": 1741
+              },
+              "stack": {
+                "all": 0.8733007849894696,
+                "known": 0.8472664543524416,
+                "unseen": 0.9407216494845361,
+                "queries": 1741
+              }
+            },
+            "shortlist": {
+              "known": 1256,
+              "old_hits": 1166,
+              "union_hits": 1192,
+              "mean_candidates": 18.807007466973005,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 7,
+                "verified_pairs": 4,
+                "viewpoint": 6,
+                "metric_prototypes": 11
+              }
+            },
+            "candidate": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "top1_recovered": 7,
+            "top1_lost": 1,
+            "new_to_top5": 10
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.841422554087689,
+              "known": 0.7953170218363589,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.816963430978365,
+                "known": 0.7656537753222835,
+                "unseen": 0.9541139240506329,
+                "queries": 1741
+              },
+              "mlp": {
+                "all": 0.8368370668198354,
+                "known": 0.7953959484346225,
+                "unseen": 0.9476090014064698,
+                "queries": 1741
+              },
+              "stack": {
+                "all": 0.8343959410300594,
+                "known": 0.7891475927387529,
+                "unseen": 0.9553445850914205,
+                "queries": 1741
+              }
+            },
+            "shortlist": {
+              "known": 1267,
+              "old_hits": 1168,
+              "union_hits": 1197,
+              "mean_candidates": 18.4882251579552,
+              "recovered_by_source": {
+                "global_cosine": 2,
+                "sift_pooling": 5,
+                "verified_pairs": 4,
+                "viewpoint": 6,
+                "metric_prototypes": 17
+              }
+            },
+            "candidate": {
+              "all": 0.8440072755121577,
+              "known": 0.7988687187582214,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "top1_recovered": 9,
+            "top1_lost": 2,
+            "new_to_top5": 5
+          }
+        },
+        "guarded_or_ridge": {
+          "6300": {
+            "baseline": {
+              "all": 0.900558659217877,
+              "known": 0.8882261571916744,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8921089385474861,
+                "known": 0.881143212177695,
+                "unseen": 0.9248839368616526,
+                "queries": 1432
+              },
+              "mlp": {
+                "all": 0.8972532588454377,
+                "known": 0.8886300093196645,
+                "unseen": 0.9230269266480966,
+                "queries": 1432
+              },
+              "stack": {
+                "all": 0.8984869646182494,
+                "known": 0.8858496427461945,
+                "unseen": 0.9362581244196844,
+                "queries": 1432
+              }
+            },
+            "shortlist": {
+              "known": 1073,
+              "old_hits": 1000,
+              "union_hits": 1013,
+              "mean_candidates": 18.85335195530726,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 4,
+                "verified_pairs": 2,
+                "viewpoint": 4,
+                "metric_prototypes": 6
+              }
+            },
+            "candidate": {
+              "all": 0.900675046554935,
+              "known": 0.8883814849332091,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "top1_recovered": 0,
+            "top1_lost": 2,
+            "new_to_top5": 2
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8819165230710319,
+              "known": 0.8587446921443738,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.8635745739996171,
+                "known": 0.8353503184713376,
+                "unseen": 0.9366666666666666,
+                "queries": 1741
+              },
+              "mlp": {
+                "all": 0.8733199310740953,
+                "known": 0.8486199575371551,
+                "unseen": 0.9372852233676977,
+                "queries": 1741
+              },
+              "stack": {
+                "all": 0.8733007849894696,
+                "known": 0.8472664543524416,
+                "unseen": 0.9407216494845361,
+                "queries": 1741
+              }
+            },
+            "shortlist": {
+              "known": 1256,
+              "old_hits": 1166,
+              "union_hits": 1192,
+              "mean_candidates": 18.807007466973005,
+              "recovered_by_source": {
+                "global_cosine": 0,
+                "sift_pooling": 7,
+                "verified_pairs": 4,
+                "viewpoint": 6,
+                "metric_prototypes": 11
+              }
+            },
+            "candidate": {
+              "all": 0.8853245261344055,
+              "known": 0.8634686836518046,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "top1_recovered": 7,
+            "top1_lost": 1,
+            "new_to_top5": 4
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.841422554087689,
+              "known": 0.7953170218363589,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "standalone": {
+              "trees": {
+                "all": 0.816963430978365,
+                "known": 0.7656537753222835,
+                "unseen": 0.9541139240506329,
+                "queries": 1741
+              },
+              "mlp": {
+                "all": 0.8368370668198354,
+                "known": 0.7953959484346225,
+                "unseen": 0.9476090014064698,
+                "queries": 1741
+              },
+              "stack": {
+                "all": 0.8343959410300594,
+                "known": 0.7891475927387529,
+                "unseen": 0.9553445850914205,
+                "queries": 1741
+              }
+            },
+            "shortlist": {
+              "known": 1267,
+              "old_hits": 1168,
+              "union_hits": 1197,
+              "mean_candidates": 18.4882251579552,
+              "recovered_by_source": {
+                "global_cosine": 2,
+                "sift_pooling": 5,
+                "verified_pairs": 4,
+                "viewpoint": 6,
+                "metric_prototypes": 17
+              }
+            },
+            "candidate": {
+              "all": 0.8439785563852193,
+              "known": 0.7988292554590897,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "top1_recovered": 9,
+            "top1_lost": 2,
+            "new_to_top5": 4
+          }
+        }
+      },
+      "top1_changes": 6,
+      "ranking_changes": 877
+    }
+  },
+  "overall": {
+    "6300": {
+      "queries": 1956,
+      "baseline": 0.8974693251533742,
+      "selected": 0.8991479209270622
+    },
+    "51901": {
+      "queries": 2383,
+      "baseline": 0.8720660232200307,
+      "selected": 0.8755630158064063
+    }
+  }
+}

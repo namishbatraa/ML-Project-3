@@ -1,0 +1,18 @@
+{
+  "hyena": {
+    "grouped_map": 0.9002537266095783,
+    "baseline_map": 0.8758166825245798,
+    "queries": 4204,
+    "holdout_map": 0.9100452196382429,
+    "holdout_baseline": 0.8689922480620155,
+    "holdout_queries": 516
+  },
+  "leopard": {
+    "grouped_map": 0.8904378356051219,
+    "baseline_map": 0.8648772644125804,
+    "queries": 11298,
+    "holdout_map": 0.9020789779326365,
+    "holdout_baseline": 0.8809872241579559,
+    "holdout_queries": 1435
+  }
+}

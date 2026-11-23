@@ -1,0 +1,120 @@
+{
+  "recommendation": "submission_hard_examples.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": false,
+      "settings": [
+        1.0,
+        0.0,
+        "joint"
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.8890267175572519,
+            "known": 0.8998420221169037,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "trial": {
+            "all": 0.8890267175572519,
+            "known": 0.8998420221169037,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "links": {
+            "anchors": 315,
+            "strong_links": 7,
+            "strong_link_matches": 1,
+            "top1_recoveries": 0,
+            "top1_regressions": 0
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8453530633437176,
+            "known": 0.8267021276595744,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "trial": {
+            "all": 0.8453530633437176,
+            "known": 0.8267021276595744,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "links": {
+            "anchors": 281,
+            "strong_links": 19,
+            "strong_link_matches": 17,
+            "top1_recoveries": 0,
+            "top1_regressions": 0
+          }
+        }
+      }
+    },
+    "leopard": {
+      "selected": false,
+      "settings": [
+        0.82,
+        0.25,
+        "known"
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.8995111731843575,
+            "known": 0.8868282075178626,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "trial": {
+            "all": 0.900558659217877,
+            "known": 0.8882261571916744,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "links": {
+            "anchors": 770,
+            "strong_links": 32,
+            "strong_link_matches": 8,
+            "top1_recoveries": 3,
+            "top1_regressions": 0
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8814857361669538,
+            "known": 0.8581475583864119,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "trial": {
+            "all": 0.8819165230710319,
+            "known": 0.8587446921443738,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "links": {
+            "anchors": 433,
+            "strong_links": 44,
+            "strong_link_matches": 34,
+            "top1_recoveries": 1,
+            "top1_regressions": 0
+          }
+        }
+      }
+    }
+  },
+  "6300": {
+    "queries": 1956,
+    "baseline": 0.89670245398773,
+    "selected": 0.89670245398773
+  },
+  "51901": {
+    "queries": 2383,
+    "baseline": 0.8717512938872569,
+    "selected": 0.8717512938872569
+  }
+}

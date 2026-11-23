@@ -1,0 +1,30 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": false,
+      "settings": [
+        0.0,
+        1.01
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "candidate": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "first_changes": 0
+        }
+      }
+    }
+  }
+}

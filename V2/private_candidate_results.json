@@ -1,0 +1,33 @@
+{
+  "selected": {
+    "leopard": {
+      "model": "verified",
+      "mix": 0.6,
+      "grouped_map": 0.8983890954151177,
+      "grouped_queries": 11298,
+      "audit_6300": 0.8913756983240222,
+      "audit_6300_queries": 1432,
+      "audit_8881": 0.9025435540069687,
+      "audit_8881_queries": 1435
+    },
+    "hyena": {
+      "model": "test weighted",
+      "mix": 0.6,
+      "grouped_map": 0.9155764351411355,
+      "grouped_queries": 4204,
+      "test_weighted_grouped_map": 0.917508597099533,
+      "audit_6300": 0.8624999999999999,
+      "audit_6300_queries": 524,
+      "test_weighted_audit_6300": 0.8464269457693785,
+      "audit_8881": 0.9192506459948321,
+      "audit_8881_queries": 516,
+      "test_weighted_audit_8881": 0.9219471425498573
+    }
+  },
+  "rows": 2791,
+  "hidden_map": null,
+  "rank_one_changes": 124,
+  "grouped_map": 0.9030501440674322,
+  "audit_6300": 0.883640081799591,
+  "audit_8881": 0.9069622415855119
+}

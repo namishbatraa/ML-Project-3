@@ -1,0 +1,169 @@
+{
+  "reference": "submission_joint_specialists_leopard.csv",
+  "species": {
+    "hyena": {
+      "selected": false,
+      "setting": [
+        2.5,
+        0.0,
+        true
+      ],
+      "validation": {
+        "6300": {
+          "baseline": 0.9002226463104326,
+          "candidate": 0.9002226463104326,
+          "weighted_gain": 0.0,
+          "queries": 524,
+          "known_gain": 0.0,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 26,
+          "truth_available_in_five_new_nominations": 8,
+          "tail_replacements": 34
+        },
+        "51901": {
+          "baseline": 0.862097611630322,
+          "candidate": 0.8624091381100726,
+          "weighted_gain": 0.0003188461094467674,
+          "queries": 642,
+          "known_gain": 0.00042553191489361707,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 24,
+          "truth_available_in_five_new_nominations": 8,
+          "tail_replacements": 53
+        },
+        "90131": {
+          "baseline": 0.7636171497584541,
+          "candidate": 0.7636171497584541,
+          "weighted_gain": 0.0,
+          "queries": 552,
+          "known_gain": 0.0,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 60,
+          "truth_available_in_five_new_nominations": 4,
+          "tail_replacements": 100
+        },
+        "73991": {
+          "baseline": 0.8800184162062616,
+          "candidate": 0.8800184162062616,
+          "weighted_gain": -2.3504407763221172e-05,
+          "queries": 905,
+          "known_gain": 0.0,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 33,
+          "truth_available_in_five_new_nominations": 6,
+          "tail_replacements": 88
+        },
+        "69761": {
+          "baseline": 0.866358024691358,
+          "candidate": 0.8666666666666665,
+          "weighted_gain": 0.0003295971907518481,
+          "queries": 648,
+          "known_gain": 0.00043956043956043956,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 35,
+          "truth_available_in_five_new_nominations": 9,
+          "tail_replacements": 60
+        }
+      },
+      "test_tail_replacements_if_applied": 97,
+      "test_flagged_rows_affected_if_applied": 10,
+      "paired_95_percent_intervals": {
+        "73991": [
+          -0.0006349542998535576,
+          0.0006587627775690975
+        ],
+        "69761": [
+          0.0,
+          0.0009449191485133758
+        ]
+      }
+    },
+    "leopard": {
+      "selected": false,
+      "setting": [
+        2.5,
+        1.0,
+        true
+      ],
+      "validation": {
+        "6300": {
+          "baseline": 0.9052839851024208,
+          "candidate": 0.9054236499068901,
+          "weighted_gain": 0.00012037329622353819,
+          "queries": 1432,
+          "known_gain": 0.0001863932898415657,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 80,
+          "truth_available_in_five_new_nominations": 17,
+          "tail_replacements": 94
+        },
+        "51901": {
+          "baseline": 0.8915565766800688,
+          "candidate": 0.8914417001723147,
+          "weighted_gain": -5.264468739338597e-05,
+          "queries": 1741,
+          "known_gain": -0.00015923566878980894,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 82,
+          "truth_available_in_five_new_nominations": 17,
+          "tail_replacements": 176
+        },
+        "44291": {
+          "baseline": 0.8493298870381008,
+          "candidate": 0.8495596400536092,
+          "weighted_gain": 0.00013029770110424248,
+          "queries": 1741,
+          "known_gain": 0.0003157063930544594,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 101,
+          "truth_available_in_five_new_nominations": 30,
+          "tail_replacements": 212
+        },
+        "73991": {
+          "baseline": 0.836436170212766,
+          "candidate": 0.8366725768321513,
+          "weighted_gain": 0.0003655586494270505,
+          "queries": 1692,
+          "known_gain": 0.0002851033499643621,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 135,
+          "truth_available_in_five_new_nominations": 35,
+          "tail_replacements": 125
+        },
+        "8881": {
+          "baseline": 0.9170963995354239,
+          "candidate": 0.9169570267131242,
+          "weighted_gain": -0.0001271259046962426,
+          "queries": 1435,
+          "known_gain": -0.00018850141376060322,
+          "unseen_gain": 0.0,
+          "first_changes": 0,
+          "truth_missing_from_baseline_top5": 65,
+          "truth_available_in_five_new_nominations": 9,
+          "tail_replacements": 100
+        }
+      },
+      "test_tail_replacements_if_applied": 168,
+      "test_flagged_rows_affected_if_applied": 29,
+      "paired_95_percent_intervals": {
+        "73991": [
+          -0.0004477779265109431,
+          0.0009951284377446648
+        ],
+        "8881": [
+          -0.0005064151511566631,
+          0.0
+        ]
+      }
+    }
+  }
+}

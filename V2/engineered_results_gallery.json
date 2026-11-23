@@ -1,0 +1,130 @@
+{
+  "recommendation": "submission_engineered_gallery.csv",
+  "test_rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": {
+        "novelty_mix": 0.0,
+        "grouped_map": 0.9174437044084999,
+        "grouped_queries": 4204,
+        "audit_6300": 0.8681297709923663,
+        "audit_6300_queries": 524,
+        "audit_8881": 0.9208333333333333,
+        "audit_8881_queries": 516
+      },
+      "appearance_selected": true,
+      "baseline": {
+        "model": "test weighted",
+        "mix": 0.6,
+        "grouped_map": 0.9155764351411355,
+        "grouped_queries": 4204,
+        "test_weighted_grouped_map": 0.917508597099533,
+        "audit_6300": 0.8624999999999999,
+        "audit_6300_queries": 524,
+        "test_weighted_audit_6300": 0.8464269457693785,
+        "audit_8881": 0.9192506459948321,
+        "audit_8881_queries": 516,
+        "test_weighted_audit_8881": 0.9219471425498573
+      },
+      "configurations": [
+        {
+          "novelty_mix": 0.0,
+          "grouped_map": 0.9174437044084999,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8681297709923663,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9208333333333333,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.2,
+          "grouped_map": 0.9175428163653663,
+          "grouped_queries": 4204,
+          "audit_6300": 0.866062340966921,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9198643410852714,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.4,
+          "grouped_map": 0.9176538217570568,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8614503816793893,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9179263565891473,
+          "audit_8881_queries": 516
+        },
+        {
+          "novelty_mix": 0.6,
+          "grouped_map": 0.9176538217570568,
+          "grouped_queries": 4204,
+          "audit_6300": 0.8573791348600509,
+          "audit_6300_queries": 524,
+          "audit_8881": 0.9179263565891473,
+          "audit_8881_queries": 516
+        }
+      ]
+    },
+    "leopard": {
+      "selected": {
+        "novelty_mix": 0.2,
+        "grouped_map": 0.8996725084085679,
+        "grouped_queries": 11298,
+        "audit_6300": 0.8910730912476724,
+        "audit_6300_queries": 1432,
+        "audit_8881": 0.908815331010453,
+        "audit_8881_queries": 1435
+      },
+      "appearance_selected": true,
+      "baseline": {
+        "model": "verified",
+        "mix": 0.6,
+        "grouped_map": 0.8983890954151177,
+        "grouped_queries": 11298,
+        "audit_6300": 0.8913756983240222,
+        "audit_6300_queries": 1432,
+        "audit_8881": 0.9025435540069687,
+        "audit_8881_queries": 1435
+      },
+      "configurations": [
+        {
+          "novelty_mix": 0.0,
+          "grouped_map": 0.899494010739364,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8915270018621972,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9081184668989548,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.2,
+          "grouped_map": 0.8996725084085679,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8910730912476724,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.908815331010453,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.4,
+          "grouped_map": 0.899586947542338,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8889199255121043,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9091637630662022,
+          "audit_8881_queries": 1435
+        },
+        {
+          "novelty_mix": 0.6,
+          "grouped_map": 0.8989083613618928,
+          "grouped_queries": 11298,
+          "audit_6300": 0.8893505586592179,
+          "audit_6300_queries": 1432,
+          "audit_8881": 0.9096283391405342,
+          "audit_8881_queries": 1435
+        }
+      ]
+    }
+  },
+  "rank_one_changes": 117
+}

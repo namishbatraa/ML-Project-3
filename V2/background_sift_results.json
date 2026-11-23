@@ -1,0 +1,736 @@
+{
+  "reference": "submission_cross_view_specialist.csv",
+  "species": {
+    "hyena": {
+      "selected": "recurrence_preserve_novelty",
+      "settings": {
+        "recurrence_joint": [
+          "trees",
+          0.055
+        ],
+        "recurrence_preserve_novelty": [
+          "trees",
+          0.055
+        ],
+        "standard_geometry_joint": [
+          "trees",
+          0.055
+        ],
+        "standard_geometry_preserve_novelty": [
+          "trees",
+          0.055
+        ]
+      },
+      "validation": {
+        "recurrence_joint": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0009541984732824427,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.014797507788161994,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7228562801932367,
+              "known": 0.6510064412238324,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7261171497584541,
+              "known": 0.655354267310789,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": 0.00213586602092483,
+            "oracle_delta": 0.010265700483091788,
+            "first_changes": 11
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8757826887661142,
+              "known": 0.8459821428571429,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.874401473296501,
+              "known": 0.8491071428571428,
+              "unseen": 0.9154589371980676,
+              "queries": 905
+            },
+            "test_like_gain": -0.0020000699045687235,
+            "oracle_delta": 0.008011049723756906,
+            "first_changes": 11,
+            "paired_95_percent_interval": [
+              -0.006821155467027821,
+              0.0035873948748754623
+            ]
+          }
+        },
+        "recurrence_preserve_novelty": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0009541984732824427,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.014797507788161994,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7228562801932367,
+              "known": 0.6510064412238324,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": -0.00044010642554646157,
+            "oracle_delta": 0.010265700483091788,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8757826887661142,
+              "known": 0.8459821428571429,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "test_like_gain": 0.00036251956855393977,
+            "oracle_delta": 0.008011049723756906,
+            "first_changes": 0,
+            "paired_95_percent_interval": [
+              0.0,
+              0.000887600255195042
+            ]
+          }
+        },
+        "standard_geometry_joint": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0009541984732824427,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.014797507788161994,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7228562801932367,
+              "known": 0.6510064412238324,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7261171497584541,
+              "known": 0.655354267310789,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": 0.00213586602092483,
+            "oracle_delta": 0.010265700483091788,
+            "first_changes": 11
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8757826887661142,
+              "known": 0.8459821428571429,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.874401473296501,
+              "known": 0.8491071428571428,
+              "unseen": 0.9154589371980676,
+              "queries": 905
+            },
+            "test_like_gain": -0.0020000699045687235,
+            "oracle_delta": 0.008011049723756906,
+            "first_changes": 11,
+            "paired_95_percent_interval": [
+              -0.006821155467027821,
+              0.0035873948748754623
+            ]
+          }
+        },
+        "standard_geometry_preserve_novelty": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0009541984732824427,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.014797507788161994,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7228562801932367,
+              "known": 0.6510064412238324,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": -0.00044010642554646157,
+            "oracle_delta": 0.010265700483091788,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8757826887661142,
+              "known": 0.8459821428571429,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "test_like_gain": 0.00036251956855393977,
+            "oracle_delta": 0.008011049723756906,
+            "first_changes": 0,
+            "paired_95_percent_interval": [
+              0.0,
+              0.000887600255195042
+            ]
+          }
+        }
+      },
+      "patch_audit": {
+        "6300": {
+          "verified_query_pairs": 51,
+          "same_identity_pairs": 45,
+          "query_pairs_with_recurring_points": 1,
+          "correct_edges_losing_geometry": 0,
+          "false_edges_losing_geometry": 0,
+          "queries_with_direct_checks": 4
+        },
+        "51901": {
+          "verified_query_pairs": 245,
+          "same_identity_pairs": 232,
+          "query_pairs_with_recurring_points": 2,
+          "correct_edges_losing_geometry": 0,
+          "false_edges_losing_geometry": 1,
+          "queries_with_direct_checks": 3
+        },
+        "90131": {
+          "verified_query_pairs": 96,
+          "same_identity_pairs": 87,
+          "query_pairs_with_recurring_points": 0,
+          "correct_edges_losing_geometry": 0,
+          "false_edges_losing_geometry": 0,
+          "queries_with_direct_checks": 0
+        },
+        "73991": {
+          "verified_query_pairs": 187,
+          "same_identity_pairs": 168,
+          "query_pairs_with_recurring_points": 1,
+          "correct_edges_losing_geometry": 0,
+          "false_edges_losing_geometry": 0,
+          "queries_with_direct_checks": 3
+        }
+      },
+      "test_first_changes": 2
+    },
+    "leopard": {
+      "selected": "recurrence_preserve_novelty",
+      "settings": {
+        "recurrence_joint": [
+          "ridge",
+          0.11
+        ],
+        "recurrence_preserve_novelty": [
+          "ensemble",
+          0.025
+        ],
+        "standard_geometry_joint": [
+          "ridge",
+          0.11
+        ],
+        "standard_geometry_preserve_novelty": [
+          "trees",
+          0.025
+        ]
+      },
+      "validation": {
+        "recurrence_joint": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0019785847299813785,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8894505073712425,
+              "known": 0.8742303609341826,
+              "unseen": 0.9288659793814433,
+              "queries": 1741
+            },
+            "test_like_gain": -4.869756735395269e-05,
+            "oracle_delta": 0.011401493394600806,
+            "first_changes": 5
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8473674133639671,
+              "known": 0.8042751907392791,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8474057055332186,
+              "known": 0.8043278084714549,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 1.648661675504481e-05,
+            "oracle_delta": 0.016609228412789587,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.833274231678487,
+              "known": 0.8124138750296982,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8334515366430262,
+              "known": 0.8126277025421716,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": 0.00014234164266319673,
+            "oracle_delta": 0.010421591804570527,
+            "first_changes": 0,
+            "paired_95_percent_interval": [
+              -0.00032329506726707936,
+              0.0006496322296730931
+            ]
+          }
+        },
+        "recurrence_preserve_novelty": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0019785847299813785,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "test_like_gain": 1.3368556475949615e-05,
+            "oracle_delta": 0.011401493394600806,
+            "first_changes": 0
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8473674133639671,
+              "known": 0.8042751907392791,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.847932222860425,
+              "known": 0.8050513022888713,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0004154244342453951,
+            "oracle_delta": 0.016609228412789587,
+            "first_changes": 1
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.833274231678487,
+              "known": 0.8124138750296982,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8336485421591806,
+              "known": 0.8128652886671417,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": 0.00038218736101170033,
+            "oracle_delta": 0.010421591804570527,
+            "first_changes": 0,
+            "paired_95_percent_interval": [
+              -0.00023159763216581394,
+              0.0009922746629583174
+            ]
+          }
+        },
+        "standard_geometry_joint": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.0015130353817504657,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8894505073712425,
+              "known": 0.8742303609341826,
+              "unseen": 0.9288659793814433,
+              "queries": 1741
+            },
+            "test_like_gain": -4.869756735395269e-05,
+            "oracle_delta": 0.011401493394600806,
+            "first_changes": 5
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8473674133639671,
+              "known": 0.8042751907392791,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8475110089986599,
+              "known": 0.8044725072349381,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 9.814128285003087e-05,
+            "oracle_delta": 0.01517327206586253,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.833274231678487,
+              "known": 0.8124138750296982,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8334515366430262,
+              "known": 0.8126277025421716,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": 0.00014234164266319673,
+            "oracle_delta": 0.010421591804570527,
+            "first_changes": 0,
+            "paired_95_percent_interval": [
+              -0.00032329506726707936,
+              0.0006496322296730931
+            ]
+          }
+        },
+        "standard_geometry_preserve_novelty": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0006442998986029475,
+            "oracle_delta": 0.0015130353817504657,
+            "first_changes": 2
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8901206203331419,
+              "known": 0.8735668789808918,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "test_like_gain": -0.0001809252891723903,
+            "oracle_delta": 0.011401493394600806,
+            "first_changes": 3
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8473674133639671,
+              "known": 0.8042751907392791,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.847750335056481,
+              "known": 0.8048013680610366,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0003048668769013853,
+            "oracle_delta": 0.01517327206586253,
+            "first_changes": 1
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.833274231678487,
+              "known": 0.8124138750296982,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8330969267139481,
+              "known": 0.812200047517225,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": -0.00018703068074158658,
+            "oracle_delta": 0.010421591804570527,
+            "first_changes": 4,
+            "paired_95_percent_interval": [
+              -0.0007925630063503856,
+              0.0004620831852641558
+            ]
+          }
+        }
+      },
+      "patch_audit": {
+        "6300": {
+          "verified_query_pairs": 713,
+          "same_identity_pairs": 678,
+          "query_pairs_with_recurring_points": 37,
+          "correct_edges_losing_geometry": 1,
+          "false_edges_losing_geometry": 13,
+          "queries_with_direct_checks": 35
+        },
+        "51901": {
+          "verified_query_pairs": 2320,
+          "same_identity_pairs": 2236,
+          "query_pairs_with_recurring_points": 96,
+          "correct_edges_losing_geometry": 0,
+          "false_edges_losing_geometry": 18,
+          "queries_with_direct_checks": 31
+        },
+        "44291": {
+          "verified_query_pairs": 2176,
+          "same_identity_pairs": 2146,
+          "query_pairs_with_recurring_points": 30,
+          "correct_edges_losing_geometry": 5,
+          "false_edges_losing_geometry": 8,
+          "queries_with_direct_checks": 30
+        },
+        "73991": {
+          "verified_query_pairs": 1271,
+          "same_identity_pairs": 1155,
+          "query_pairs_with_recurring_points": 137,
+          "correct_edges_losing_geometry": 3,
+          "false_edges_losing_geometry": 34,
+          "queries_with_direct_checks": 53
+        }
+      },
+      "secondary_holdout": {
+        "split": 8881,
+        "baseline": {
+          "all": 0.9157839721254355,
+          "known": 0.8969368520263903,
+          "unseen": 0.9692513368983957,
+          "queries": 1435
+        },
+        "candidate": {
+          "all": 0.9158188153310103,
+          "known": 0.8969839773798304,
+          "unseen": 0.9692513368983957,
+          "queries": 1435
+        },
+        "test_like_gain": 2.773885561086582e-05,
+        "oracle_delta": 0.004680603948896632,
+        "first_changes": 0,
+        "paired_95_percent_interval": [
+          0.0,
+          0.00011962919617991045
+        ]
+      },
+      "test_first_changes": 0
+    }
+  },
+  "candidate": "submission_background_sift.csv"
+}

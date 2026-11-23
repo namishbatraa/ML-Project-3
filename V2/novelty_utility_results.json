@@ -1,0 +1,228 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "standard": [
+          "logistic",
+          0.4,
+          "all"
+        ],
+        "one_direction": [
+          "logistic",
+          0.6,
+          "earlier"
+        ]
+      },
+      "validation": {
+        "standard": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8932251908396945,
+              "known": 0.9054502369668247,
+              "unseen": 0.8426470588235293,
+              "queries": 524
+            },
+            "top1_changes": 8
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8527258566978194,
+              "known": 0.8346453900709221,
+              "unseen": 0.9021317829457364,
+              "queries": 642
+            },
+            "top1_changes": 15
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7038345410628019,
+              "known": 0.6252415458937197,
+              "unseen": 0.9396135265700483,
+              "queries": 552
+            },
+            "top1_changes": 26
+          }
+        },
+        "one_direction": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8957697201017811,
+              "known": 0.903870458135861,
+              "unseen": 0.8622549019607844,
+              "queries": 524
+            },
+            "top1_changes": 5
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8487019730010384,
+              "known": 0.8259574468085107,
+              "unseen": 0.9108527131782945,
+              "queries": 642
+            },
+            "top1_changes": 12
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.6953804347826087,
+              "known": 0.6131642512077294,
+              "unseen": 0.9420289855072463,
+              "queries": 552
+            },
+            "top1_changes": 27
+          }
+        }
+      }
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "standard": [
+          "logistic",
+          0.2,
+          "all"
+        ],
+        "one_direction": [
+          "logistic",
+          0.2,
+          "earlier"
+        ]
+      },
+      "validation": {
+        "standard": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.901897113594041,
+              "known": 0.8892357875116497,
+              "unseen": 0.9397400185701021,
+              "queries": 1432
+            },
+            "top1_changes": 19
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.879915757227647,
+              "known": 0.8653264331210191,
+              "unseen": 0.9176975945017182,
+              "queries": 1741
+            },
+            "top1_changes": 30
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8440072755121577,
+              "known": 0.7988687187582214,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8443423319931074,
+              "known": 0.799592212575638,
+              "unseen": 0.9639592123769338,
+              "queries": 1741
+            },
+            "top1_changes": 21
+          }
+        },
+        "one_direction": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9025954376163873,
+              "known": 0.8883038210624419,
+              "unseen": 0.9453110492107707,
+              "queries": 1432
+            },
+            "top1_changes": 13
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8862818303656901,
+              "known": 0.864397558386412,
+              "unseen": 0.9429553264604811,
+              "queries": 1741
+            },
+            "top1_changes": 4
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.8440072755121577,
+              "known": 0.7988687187582214,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8429063756461803,
+              "known": 0.7968297816364114,
+              "unseen": 0.966068917018284,
+              "queries": 1741
+            },
+            "top1_changes": 11
+          }
+        }
+      }
+    }
+  }
+}

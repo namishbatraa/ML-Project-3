@@ -1,0 +1,12 @@
+{
+  "audit_6300": 0.8894669459962756,
+  "audit_6300_queries": 1432,
+  "audit_8881": 0.908164924506388,
+  "audit_8881_queries": 1435,
+  "appearance_holdout": 0.8083381198544897,
+  "appearance_holdout_queries": 1741,
+  "appearance_known_map": 0.7566298342541437,
+  "appearance_unseen_map": 0.9465541490857947,
+  "grouped_map": 0.8982371511181919,
+  "grouped_queries": 11298
+}

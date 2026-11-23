@@ -1,0 +1,68 @@
+{
+  "reference": "submission_soft_gallery_em.csv",
+  "species": {
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "calibrated": [
+          0.5,
+          4.0,
+          0,
+          5.0,
+          "calibrated",
+          0.18
+        ]
+      },
+      "validation": {
+        "calibrated": {
+          "6300": {
+            "baseline": 0.9052839851024208,
+            "candidate": 0.9052141527001862,
+            "weighted_gain": 0.0009282427193463933,
+            "queries": 1432,
+            "known_gain": -0.0008698353525939732,
+            "unseen_gain": 0.002321262766945218,
+            "first_changes": 9
+          },
+          "51901": {
+            "baseline": 0.8915565766800688,
+            "candidate": 0.892111813134214,
+            "weighted_gain": 0.001404913082928029,
+            "queries": 1741,
+            "known_gain": 0.0011677282377919322,
+            "unseen_gain": -0.0010309278350515464,
+            "first_changes": 12
+          },
+          "44291": {
+            "baseline": 0.8493298870381008,
+            "candidate": 0.8568638713383113,
+            "weighted_gain": 0.0059984014143511155,
+            "queries": 1741,
+            "known_gain": 0.009365956327282295,
+            "unseen_gain": 0.0026371308016877636,
+            "first_changes": 26
+          },
+          "73991": {
+            "baseline": 0.836436170212766,
+            "candidate": 0.8373128447596532,
+            "weighted_gain": 0.0011035193684918534,
+            "queries": 1692,
+            "known_gain": 0.0024827750059396533,
+            "unseen_gain": -0.006920415224913495,
+            "first_changes": 14
+          },
+          "8881": {
+            "baseline": 0.9170963995354239,
+            "candidate": 0.9163763066202091,
+            "weighted_gain": -0.001059128353014101,
+            "queries": 1435,
+            "known_gain": -0.000502670436694942,
+            "unseen_gain": -0.001336898395721925,
+            "first_changes": 2
+          }
+        }
+      }
+    }
+  },
+  "test_rows": 2791
+}

@@ -1,0 +1,144 @@
+{
+  "recommendation": "submission_multi_retrieval_leopard.csv",
+  "rows": 2791,
+  "species": {
+    "leopard": {
+      "selected": true,
+      "setting": [
+        "stack",
+        0.5,
+        "known"
+      ],
+      "splits": {
+        "6300": {
+          "baseline": {
+            "all": 0.900558659217877,
+            "known": 0.8882261571916744,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "candidate": {
+            "all": 0.9015479515828679,
+            "known": 0.8895464429947189,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.8921089385474861,
+              "known": 0.881143212177695,
+              "unseen": 0.9248839368616526,
+              "queries": 1432
+            },
+            "mlp": {
+              "all": 0.8972532588454377,
+              "known": 0.8886300093196645,
+              "unseen": 0.9230269266480966,
+              "queries": 1432
+            },
+            "stack": {
+              "all": 0.8984869646182494,
+              "known": 0.8858496427461945,
+              "unseen": 0.9362581244196844,
+              "queries": 1432
+            }
+          },
+          "shortlist": {
+            "known": 1073,
+            "old_hits": 1000,
+            "union_hits": 1013,
+            "mean_candidates": 18.85335195530726
+          },
+          "top1_recovered": 0,
+          "top1_lost": 2
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8819165230710319,
+            "known": 0.8587446921443738,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "candidate": {
+            "all": 0.8859946390963047,
+            "known": 0.864397558386412,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.8635745739996171,
+              "known": 0.8353503184713376,
+              "unseen": 0.9366666666666666,
+              "queries": 1741
+            },
+            "mlp": {
+              "all": 0.8733199310740953,
+              "known": 0.8486199575371551,
+              "unseen": 0.9372852233676977,
+              "queries": 1741
+            },
+            "stack": {
+              "all": 0.8733007849894696,
+              "known": 0.8472664543524416,
+              "unseen": 0.9407216494845361,
+              "queries": 1741
+            }
+          },
+          "shortlist": {
+            "known": 1256,
+            "old_hits": 1166,
+            "union_hits": 1192,
+            "mean_candidates": 18.807007466973005
+          },
+          "top1_recovered": 7,
+          "top1_lost": 1
+        },
+        "44291": {
+          "baseline": {
+            "all": 0.8412598123683708,
+            "known": 0.795093396474612,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "candidate": {
+            "all": 0.843863679877465,
+            "known": 0.7986714022625624,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "standalone": {
+            "trees": {
+              "all": 0.816963430978365,
+              "known": 0.7656537753222835,
+              "unseen": 0.9541139240506329,
+              "queries": 1741
+            },
+            "mlp": {
+              "all": 0.8368370668198354,
+              "known": 0.7953959484346225,
+              "unseen": 0.9476090014064698,
+              "queries": 1741
+            },
+            "stack": {
+              "all": 0.8343959410300594,
+              "known": 0.7891475927387529,
+              "unseen": 0.9553445850914205,
+              "queries": 1741
+            }
+          },
+          "shortlist": {
+            "known": 1267,
+            "old_hits": 1168,
+            "union_hits": 1197,
+            "mean_candidates": 18.4882251579552
+          },
+          "top1_recovered": 9,
+          "top1_lost": 2
+        }
+      },
+      "top1_changes": 6,
+      "ranking_changes": 877
+    }
+  }
+}

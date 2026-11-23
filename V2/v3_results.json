@@ -1,0 +1,12 @@
+{
+  "hyena": {
+    "grouped_map": 0.9079091341579448,
+    "queries": 4204,
+    "additional_simulation_map": 0.9223837209302327
+  },
+  "leopard": {
+    "grouped_map": 0.895804567180032,
+    "queries": 11298,
+    "additional_simulation_map": 0.9095470383275261
+  }
+}

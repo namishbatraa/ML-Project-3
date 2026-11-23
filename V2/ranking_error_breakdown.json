@@ -1,0 +1,58 @@
+{
+  "6300": {
+    "hyena": {
+      "n": 524,
+      "map": 0.8890267175572519,
+      "all_identification_loss": 0.07506361323155217,
+      "novelty_rank_loss": 0.035909669211195934,
+      "known_with_no_ground_truth_view": 55,
+      "known_no_view_top1": 0.5454545454545454,
+      "known_same_view_top1": 0.9427792915531336,
+      "known_missing_top5": 30,
+      "true_id_never_shortlisted": 25,
+      "known_queries": 422,
+      "novel_queries": 102
+    },
+    "leopard": {
+      "n": 1432,
+      "map": 0.900558659217877,
+      "all_identification_loss": 0.07550046554934824,
+      "novelty_rank_loss": 0.02394087523277467,
+      "known_with_no_ground_truth_view": 76,
+      "known_no_view_top1": 0.32894736842105265,
+      "known_same_view_top1": 0.9267803410230692,
+      "known_missing_top5": 87,
+      "true_id_never_shortlisted": 73,
+      "known_queries": 1073,
+      "novel_queries": 359
+    }
+  },
+  "51901": {
+    "hyena": {
+      "n": 642,
+      "map": 0.8453530633437176,
+      "all_identification_loss": 0.0786863966770509,
+      "novelty_rank_loss": 0.07596053997923156,
+      "known_with_no_ground_truth_view": 79,
+      "known_no_view_top1": 0.5822784810126582,
+      "known_same_view_top1": 0.9207161125319693,
+      "known_missing_top5": 33,
+      "true_id_never_shortlisted": 28,
+      "known_queries": 470,
+      "novel_queries": 172
+    },
+    "leopard": {
+      "n": 1741,
+      "map": 0.8819165230710319,
+      "all_identification_loss": 0.07438253877082136,
+      "novelty_rank_loss": 0.043700938158146664,
+      "known_with_no_ground_truth_view": 112,
+      "known_no_view_top1": 0.35714285714285715,
+      "known_same_view_top1": 0.9274475524475524,
+      "known_missing_top5": 97,
+      "true_id_never_shortlisted": 90,
+      "known_queries": 1256,
+      "novel_queries": 485
+    }
+  }
+}

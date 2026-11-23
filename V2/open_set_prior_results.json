@@ -1,0 +1,168 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": false,
+      "setting": [
+        "pair_sift",
+        0.7,
+        0.4
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.892589058524173,
+            "known": 0.9042654028436019,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          },
+          "candidate": {
+            "all": 0.8935432569974554,
+            "known": 0.9030805687203792,
+            "unseen": 0.8540849673202614,
+            "queries": 524
+          },
+          "actual_novelty": 0.1946564885496183,
+          "previous_mean": 0.1544470489025116,
+          "estimated_novelty": {
+            "pair_sift": 0.1725796712083598,
+            "cosine_margin": 0.14507059182443777,
+            "joint": 0.15839616295928602
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8472741433021808,
+            "known": 0.8293262411347518,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          },
+          "candidate": {
+            "all": 0.8480529595015576,
+            "known": 0.8169148936170214,
+            "unseen": 0.9331395348837209,
+            "queries": 642
+          },
+          "actual_novelty": 0.26791277258566976,
+          "previous_mean": 0.3033571243286133,
+          "estimated_novelty": {
+            "pair_sift": 0.4047776214540447,
+            "cosine_margin": 0.3799653755701259,
+            "joint": 0.39209439258615036
+          }
+        },
+        "90131": {
+          "baseline": {
+            "all": 0.7130434782608696,
+            "known": 0.6379227053140096,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "candidate": {
+            "all": 0.693719806763285,
+            "known": 0.6121578099838969,
+            "unseen": 0.9384057971014492,
+            "queries": 552
+          },
+          "actual_novelty": 0.25,
+          "previous_mean": 0.4559736283630357,
+          "estimated_novelty": {
+            "pair_sift": 0.6799937790551875,
+            "cosine_margin": 0.6799937790551875,
+            "joint": 0.6799937790551875
+          }
+        }
+      },
+      "unlabeled_test": {
+        "estimated_novelty": {
+          "pair_sift": 0.28553942775415225,
+          "cosine_margin": 0.24067846427063902,
+          "joint": 0.261975801632787
+        },
+        "previous_mean": 0.2912547290325165
+      }
+    },
+    "leopard": {
+      "selected": false,
+      "setting": [
+        "joint",
+        0.0,
+        0.4
+      ],
+      "validation": {
+        "6300": {
+          "baseline": {
+            "all": 0.9015479515828679,
+            "known": 0.8895464429947189,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "candidate": {
+            "all": 0.9015479515828679,
+            "known": 0.8895464429947189,
+            "unseen": 0.9374187558031568,
+            "queries": 1432
+          },
+          "actual_novelty": 0.2506983240223464,
+          "previous_mean": 0.25657966776815394,
+          "estimated_novelty": {
+            "pair_sift": 0.20897858929309826,
+            "cosine_margin": 0.19376879072901199,
+            "joint": 0.2018603004452426
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8859946390963047,
+            "known": 0.864397558386412,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "candidate": {
+            "all": 0.8859946390963047,
+            "known": 0.864397558386412,
+            "unseen": 0.9419243986254295,
+            "queries": 1741
+          },
+          "actual_novelty": 0.2785755313038484,
+          "previous_mean": 0.35515268090622465,
+          "estimated_novelty": {
+            "pair_sift": 0.42430932724215425,
+            "cosine_margin": 0.39485787643496423,
+            "joint": 0.40907245177330853
+          }
+        },
+        "44291": {
+          "baseline": {
+            "all": 0.8440072755121577,
+            "known": 0.7988687187582214,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "candidate": {
+            "all": 0.8440072755121577,
+            "known": 0.7988687187582214,
+            "unseen": 0.9646624472573839,
+            "queries": 1741
+          },
+          "actual_novelty": 0.27225732337736935,
+          "previous_mean": 0.41282389157496946,
+          "estimated_novelty": {
+            "pair_sift": 0.536353741037694,
+            "cosine_margin": 0.4970680106985446,
+            "joint": 0.5184908719217258
+          }
+        }
+      },
+      "unlabeled_test": {
+        "estimated_novelty": {
+          "pair_sift": 0.3595277848203482,
+          "cosine_margin": 0.29099746940050736,
+          "joint": 0.3274019843316202
+        },
+        "previous_mean": 0.3127590414801102
+      }
+    }
+  }
+}

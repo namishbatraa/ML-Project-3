@@ -1,0 +1,44 @@
+{
+  "split": 8881,
+  "species": "leopard",
+  "independent_of_current_setting_selection": true,
+  "strong_link_fraction": 0.6174216027874564,
+  "validation": {
+    "keep_novelty": {
+      "baseline": {
+        "all": 0.9131010452961672,
+        "known": 0.891894439208294,
+        "unseen": 0.9732620320855615,
+        "queries": 1435
+      },
+      "candidate": {
+        "all": 0.9143786295005807,
+        "known": 0.8936223688344329,
+        "unseen": 0.9732620320855615,
+        "queries": 1435
+      },
+      "test_like_baseline": 0.8794745892247448,
+      "test_like_candidate": 0.8811962904154409,
+      "top1_changes": 2,
+      "new_top5_hits": 5
+    },
+    "require_evidence_for_novelty_move": {
+      "baseline": {
+        "all": 0.9131010452961672,
+        "known": 0.891894439208294,
+        "unseen": 0.9732620320855615,
+        "queries": 1435
+      },
+      "candidate": {
+        "all": 0.9133333333333332,
+        "known": 0.8936223688344329,
+        "unseen": 0.9692513368983957,
+        "queries": 1435
+      },
+      "test_like_baseline": 0.8794745892247448,
+      "test_like_candidate": 0.880084632767134,
+      "top1_changes": 5,
+      "new_top5_hits": 5
+    }
+  }
+}

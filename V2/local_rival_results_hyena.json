@@ -1,0 +1,59 @@
+{
+  "reference": "submission_joint_specialists_leopard.csv",
+  "species": {
+    "hyena": {
+      "selected": false,
+      "setting": [
+        "ridge",
+        0.072
+      ],
+      "validation": {
+        "6300": {
+          "baseline": 0.9002226463104326,
+          "candidate": 0.9002226463104326,
+          "weighted_gain": 0.0,
+          "queries": 524,
+          "known_gain": 0.0,
+          "unseen_gain": 0.0,
+          "first_changes": 0
+        },
+        "51901": {
+          "baseline": 0.862097611630322,
+          "candidate": 0.863343717549325,
+          "weighted_gain": 0.0010539023956461526,
+          "queries": 642,
+          "known_gain": 0.0017021276595744683,
+          "unseen_gain": 0.0,
+          "first_changes": 0
+        },
+        "90131": {
+          "baseline": 0.7636171497584541,
+          "candidate": 0.7636171497584541,
+          "weighted_gain": 0.0,
+          "queries": 552,
+          "known_gain": 0.0,
+          "unseen_gain": 0.0,
+          "first_changes": 0
+        },
+        "73991": {
+          "baseline": 0.8800184162062616,
+          "candidate": 0.8795580110497238,
+          "weighted_gain": -0.0008456688675539688,
+          "queries": 905,
+          "known_gain": -0.0007440476190476191,
+          "unseen_gain": 0.0,
+          "first_changes": 0
+        },
+        "69761": {
+          "baseline": 0.866358024691358,
+          "candidate": 0.8667438271604938,
+          "weighted_gain": 0.00019715808181063903,
+          "queries": 648,
+          "known_gain": 0.0005494505494505495,
+          "unseen_gain": 0.0,
+          "first_changes": 0
+        }
+      }
+    }
+  }
+}

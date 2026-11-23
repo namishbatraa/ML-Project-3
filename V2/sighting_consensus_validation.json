@@ -1,0 +1,80 @@
+{
+  "recommendation": "submission_listwise.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "first_base": {
+        "map5": 0.8694020356234097,
+        "known": 0.9021327014218009,
+        "unseen": 0.733986928104575,
+        "queries": 524
+      },
+      "first_trial": {
+        "config": [
+          0.94,
+          0.7,
+          "mean"
+        ],
+        "map5": 0.8706743002544528,
+        "known": 0.9021327014218009,
+        "unseen": 0.7405228758169935,
+        "queries": 524
+      },
+      "second_base": {
+        "map5": 0.8402128764278296,
+        "known": 0.8358156028368794,
+        "unseen": 0.8522286821705425,
+        "queries": 642
+      },
+      "second_trial": {
+        "map5": 0.8402647975077883,
+        "known": 0.8369503546099291,
+        "unseen": 0.8493217054263564,
+        "queries": 642
+      },
+      "selected": false
+    },
+    "leopard": {
+      "first_base": {
+        "map5": 0.8974162011173183,
+        "known": 0.8868282075178626,
+        "unseen": 0.929062209842154,
+        "queries": 1432
+      },
+      "first_trial": {
+        "config": [
+          0.94,
+          0.35,
+          "mean"
+        ],
+        "map5": 0.8983705772811919,
+        "known": 0.8882572227399814,
+        "unseen": 0.9285979572887652,
+        "queries": 1432
+      },
+      "second_base": {
+        "map5": 0.8667623970897951,
+        "known": 0.8460323779193207,
+        "unseen": 0.9204467353951891,
+        "queries": 1741
+      },
+      "second_trial": {
+        "map5": 0.8690312081179399,
+        "known": 0.8485138004246284,
+        "unseen": 0.9221649484536083,
+        "queries": 1741
+      },
+      "selected": true
+    }
+  },
+  "first": {
+    "baseline": 0.8899113837764143,
+    "validation_candidate": 0.8906100886162236,
+    "queries": 1956
+  },
+  "second": {
+    "baseline": 0.8596097356273604,
+    "validation_candidate": 0.8612673101133026,
+    "queries": 2383
+  }
+}

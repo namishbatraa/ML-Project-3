@@ -1,0 +1,26 @@
+{
+  "hyena": {
+    "variant": "gallery",
+    "development_gate_passed": true,
+    "queries": 679,
+    "unknown_queries": 281,
+    "previous_map": 0.8846833578792342,
+    "engineered_map": 0.8864506627393227,
+    "previous_known_map": 0.8762562814070352,
+    "engineered_known_map": 0.8749581239530989,
+    "previous_unseen_map": 0.8966192170818504,
+    "engineered_unseen_map": 0.9027283511269277
+  },
+  "leopard": {
+    "variant": "gallery",
+    "development_gate_passed": true,
+    "queries": 1741,
+    "unknown_queries": 474,
+    "previous_map": 0.7779437105112005,
+    "engineered_map": 0.7731093241432128,
+    "previous_known_map": 0.7076953433307024,
+    "engineered_known_map": 0.7036569323862142,
+    "previous_unseen_map": 0.9657172995780591,
+    "engineered_unseen_map": 0.9587552742616033
+  }
+}

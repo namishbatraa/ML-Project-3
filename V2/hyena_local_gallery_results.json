@@ -1,0 +1,46 @@
+{
+  "recommended": "submission_confirmed_anchors.csv",
+  "selected": false,
+  "settings": [
+    0.0,
+    0.0,
+    0.0,
+    "joint"
+  ],
+  "test_rows": 2791,
+  "first_predictions_changed": 0,
+  "validation": {
+    "6300": {
+      "baseline": {
+        "all": 0.8890267175572519,
+        "known": 0.8998420221169037,
+        "unseen": 0.8442810457516339,
+        "queries": 524
+      },
+      "trial": {
+        "all": 0.8890267175572519,
+        "known": 0.8998420221169037,
+        "unseen": 0.8442810457516339,
+        "queries": 524
+      },
+      "recovered": 0,
+      "regressions": 0
+    },
+    "51901": {
+      "baseline": {
+        "all": 0.8453530633437176,
+        "known": 0.8267021276595744,
+        "unseen": 0.8963178294573643,
+        "queries": 642
+      },
+      "trial": {
+        "all": 0.8453530633437176,
+        "known": 0.8267021276595744,
+        "unseen": 0.8963178294573643,
+        "queries": 642
+      },
+      "recovered": 0,
+      "regressions": 0
+    }
+  }
+}

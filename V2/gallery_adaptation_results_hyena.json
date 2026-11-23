@@ -1,0 +1,129 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "unweighted_choice": [
+          "raw",
+          0.0,
+          "all"
+        ],
+        "test_like_choice": [
+          "raw",
+          0.0,
+          "all"
+        ]
+      },
+      "validation": {
+        "unweighted_choice": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "weighted_baseline": 0.8999225626553679,
+            "weighted_candidate": 0.8999225626553679,
+            "top1_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "weighted_baseline": 0.8416681513731207,
+            "weighted_candidate": 0.8416681513731207,
+            "top1_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "weighted_baseline": 0.7260405311282783,
+            "weighted_candidate": 0.7260405311282783,
+            "top1_changes": 0
+          }
+        },
+        "test_like_choice": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "weighted_baseline": 0.8999225626553679,
+            "weighted_candidate": 0.8999225626553679,
+            "top1_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "weighted_baseline": 0.8416681513731207,
+            "weighted_candidate": 0.8416681513731207,
+            "top1_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "weighted_baseline": 0.7260405311282783,
+            "weighted_candidate": 0.7260405311282783,
+            "top1_changes": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "species": "leopard",
+  "settings": [
+    0.75,
+    0.0,
+    0.16
+  ],
+  "validation": {
+    "6300": {
+      "baseline": {
+        "all": 0.9015479515828679,
+        "known": 0.8895464429947189,
+        "unseen": 0.9374187558031568,
+        "queries": 1432
+      },
+      "global_geometry": {
+        "all": 0.9028864059590317,
+        "known": 0.8913327120223673,
+        "unseen": 0.9374187558031568,
+        "queries": 1432
+      },
+      "expanded_geometry": {
+        "all": 0.902770018621974,
+        "known": 0.8911773842808326,
+        "unseen": 0.9374187558031568,
+        "queries": 1432
+      },
+      "new_correct_verified_queries": 0
+    },
+    "51901": {
+      "baseline": {
+        "all": 0.8859946390963047,
+        "known": 0.864397558386412,
+        "unseen": 0.9419243986254295,
+        "queries": 1741
+      },
+      "global_geometry": {
+        "all": 0.8873348650201034,
+        "known": 0.8662553078556261,
+        "unseen": 0.9419243986254295,
+        "queries": 1741
+      },
+      "expanded_geometry": {
+        "all": 0.8872869998085391,
+        "known": 0.8661889596602971,
+        "unseen": 0.9419243986254295,
+        "queries": 1741
+      },
+      "new_correct_verified_queries": 0
+    },
+    "44291": {
+      "baseline": {
+        "all": 0.843863679877465,
+        "known": 0.7986714022625624,
+        "unseen": 0.9646624472573839,
+        "queries": 1741
+      },
+      "global_geometry": {
+        "all": 0.843863679877465,
+        "known": 0.7986714022625624,
+        "unseen": 0.9646624472573839,
+        "queries": 1741
+      },
+      "expanded_geometry": {
+        "all": 0.843863679877465,
+        "known": 0.7986714022625624,
+        "unseen": 0.9646624472573839,
+        "queries": 1741
+      },
+      "new_correct_verified_queries": 0
+    }
+  }
+}

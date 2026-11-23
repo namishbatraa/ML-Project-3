@@ -1,0 +1,36 @@
+{
+  "hyena": {
+    "labeled_holdout_links": 187,
+    "models": {
+      "basic": {
+        "auc": 0.8798558897243108,
+        "avg_precision": 0.9789868762753138,
+        "true_at_94": 149,
+        "false_at_94": 1
+      },
+      "patch_and_spatial": {
+        "auc": 0.8967731829573935,
+        "avg_precision": 0.9877650318588189,
+        "true_at_94": 149,
+        "false_at_94": 1
+      }
+    }
+  },
+  "leopard": {
+    "labeled_holdout_links": 1271,
+    "models": {
+      "basic": {
+        "auc": 0.9581579340200029,
+        "avg_precision": 0.9943145495821304,
+        "true_at_94": 1050,
+        "false_at_94": 11
+      },
+      "patch_and_spatial": {
+        "auc": 0.9728280340349306,
+        "avg_precision": 0.9962957734294408,
+        "true_at_94": 1119,
+        "false_at_94": 11
+      }
+    }
+  }
+}

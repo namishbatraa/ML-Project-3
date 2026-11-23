@@ -1,0 +1,30 @@
+{
+  "hyena": {
+    "6300": {
+      "identity metric": 0.8886650868878356,
+      "mild global alignment": 0.8914691943127961,
+      "mild pose alignment": 0.8887045813586097,
+      "strong pose alignment": 0.8910347551342812
+    },
+    "51901": {
+      "identity metric": 0.8150709219858157,
+      "mild global alignment": 0.8138652482269503,
+      "mild pose alignment": 0.8102127659574467,
+      "strong pose alignment": 0.8062765957446809
+    }
+  },
+  "leopard": {
+    "6300": {
+      "identity metric": 0.8659210935073004,
+      "mild global alignment": 0.8661696178937558,
+      "mild pose alignment": 0.8661540851196023,
+      "strong pose alignment": 0.864538676607642
+    },
+    "51901": {
+      "identity metric": 0.8034501061571125,
+      "mild global alignment": 0.8029325902335456,
+      "mild pose alignment": 0.8014331210191084,
+      "strong pose alignment": 0.7967887473460722
+    }
+  }
+}

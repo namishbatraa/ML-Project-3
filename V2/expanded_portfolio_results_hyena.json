@@ -1,0 +1,146 @@
+{
+  "reference": "submission_portfolio_ranker.csv",
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "joint": [
+          "ensemble",
+          0.63,
+          0.05,
+          "joint"
+        ],
+        "keep_novelty": [
+          "linear",
+          0.63,
+          0.025,
+          "keep_novelty"
+        ]
+      },
+      "validation": {
+        "joint": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9011768447837151,
+            "weighted_gain": 0.0011696677781867775,
+            "queries": 524,
+            "known_gain": 0.001184834123222749,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.8628764278296989,
+            "weighted_gain": 0.000629970756774051,
+            "queries": 642,
+            "known_gain": 0.0010638297872340426,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7672403381642512,
+            "weighted_gain": 0.0010987046774153116,
+            "queries": 552,
+            "known_gain": 0.007246376811594203,
+            "unseen_gain": -0.007246376811594203,
+            "first_changes": 9
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8800184162062616,
+            "weighted_gain": 0.0002249317074103074,
+            "queries": 905,
+            "known_gain": 0.0017857142857142857,
+            "unseen_gain": -0.002898550724637681,
+            "first_changes": 7
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.8632716049382716,
+            "weighted_gain": -0.002961556928966079,
+            "queries": 648,
+            "known_gain": -0.002197802197802198,
+            "unseen_gain": -0.0051813471502590676,
+            "first_changes": 4
+          }
+        },
+        "keep_novelty": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9011768447837151,
+            "weighted_gain": 0.0009544979004765118,
+            "queries": 524,
+            "known_gain": 0.001184834123222749,
+            "unseen_gain": 0.0,
+            "first_changes": 5
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.8628764278296989,
+            "weighted_gain": 0.000629970756774051,
+            "queries": 642,
+            "known_gain": 0.0010638297872340426,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7657910628019324,
+            "weighted_gain": 0.001191359057738605,
+            "queries": 552,
+            "known_gain": 0.002898550724637681,
+            "unseen_gain": 0.0,
+            "first_changes": 6
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8787292817679558,
+            "weighted_gain": -0.001138510155086851,
+            "queries": 905,
+            "known_gain": -0.0020833333333333333,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.8676440329218107,
+            "weighted_gain": 0.002234261252509697,
+            "queries": 648,
+            "known_gain": 0.0018315018315018313,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          }
+        }
+      },
+      "coverage": {
+        "6300": {
+          "rows": 524,
+          "additional_candidates": 4981,
+          "true_known_identities_added": 0
+        },
+        "51901": {
+          "rows": 642,
+          "additional_candidates": 5975,
+          "true_known_identities_added": 2
+        },
+        "90131": {
+          "rows": 552,
+          "additional_candidates": 5291,
+          "true_known_identities_added": 2
+        },
+        "73991": {
+          "rows": 905,
+          "additional_candidates": 8225,
+          "true_known_identities_added": 7
+        },
+        "69761": {
+          "rows": 648,
+          "additional_candidates": 6222,
+          "true_known_identities_added": 1
+        }
+      }
+    }
+  },
+  "test_rows": 2791
+}

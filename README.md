@@ -27,9 +27,20 @@ The model uses the supplied global descriptors, SIFT matching evidence, species,
 
 For each test image, the model ranks up to five species-valid identities or `new_individual`. The submitted V1 MLP + RF received a **public Kaggle score of 0.80558**.
 
-## V2
+## V2: Portfolio of feature-only specialists
 
-Reserved for the next model version.
+V2 combines many classical models trained on the supplied global descriptors, SIFT keypoints, species and viewpoints.
+Candidate identities come from several retrieval channels (whitened cosine, graph label diffusion, kernel ridge,
+learned linear metrics). SIFT ratio-test matching with geometric verification, viewpoint-aware gallery statistics and
+links between query sightings provide further evidence. Gradient boosting and scratch-trained MLP rankers score
+identity candidates and `new_individual`, and a portfolio stage combines their forecasts per species.
+For leopards, a joint-specialist reranker revises the order of the final candidates.
+
+Models are selected on test-like simulated splits of the training data with identity-grouped validation.
+
+The final V2 rankings are produced by `V2/latest_portfolio_forecasts.py` (stages in `V2/main.py`, details in
+`V2/README.md`, `V2/README_BEST.md`). Large intermediate caches are not stored in the repository; see `V2/CACHES.md`.
+The submitted V2 model (`submission_joint_specialists_leopard.csv`) received a **public Kaggle score of 0.85819**.
 
 ## V3: V2 portfolio model + verified-evidence decision layer
 

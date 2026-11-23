@@ -1,0 +1,58 @@
+{
+  "split": 73991,
+  "species": {
+    "hyena": {
+      "all_known": {
+        "rows": 560,
+        "previous_shortlist": 539,
+        "previous_final_top5": 527,
+        "new_method_top20": 538,
+        "true_ids_recovered_outside_old_shortlist": 6,
+        "incumbent_known_map5": 0.8464285714285714
+      },
+      "no_same_view": {
+        "rows": 86,
+        "previous_shortlist": 73,
+        "previous_final_top5": 72,
+        "new_method_top20": 74,
+        "true_ids_recovered_outside_old_shortlist": 3,
+        "incumbent_known_map5": 0.5116279069767442
+      },
+      "matching_view": {
+        "rows": 474,
+        "previous_shortlist": 466,
+        "previous_final_top5": 455,
+        "new_method_top20": 464,
+        "true_ids_recovered_outside_old_shortlist": 3,
+        "incumbent_known_map5": 0.9071729957805907
+      }
+    },
+    "leopard": {
+      "all_known": {
+        "rows": 1403,
+        "previous_shortlist": 1314,
+        "previous_final_top5": 1255,
+        "new_method_top20": 1312,
+        "true_ids_recovered_outside_old_shortlist": 18,
+        "incumbent_known_map5": 0.8128652886671417
+      },
+      "no_same_view": {
+        "rows": 292,
+        "previous_shortlist": 231,
+        "previous_final_top5": 218,
+        "new_method_top20": 231,
+        "true_ids_recovered_outside_old_shortlist": 9,
+        "incumbent_known_map5": 0.6144406392694064
+      },
+      "matching_view": {
+        "rows": 1111,
+        "previous_shortlist": 1083,
+        "previous_final_top5": 1037,
+        "new_method_top20": 1081,
+        "true_ids_recovered_outside_old_shortlist": 9,
+        "incumbent_known_map5": 0.865016501650165
+      }
+    }
+  },
+  "candidate_source": "view-conditioned gallery photo distances"
+}

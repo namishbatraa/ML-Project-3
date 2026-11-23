@@ -1,0 +1,258 @@
+{
+  "recommendation": "submission_corroborated_ensemble.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "general": [
+          "ridge",
+          0.028,
+          "ambiguous"
+        ],
+        "physical_evidence": [
+          "ridge",
+          0.05,
+          "verified"
+        ],
+        "confirmed_known_swap": [
+          "ridge",
+          0.008,
+          "known_neighbor"
+        ],
+        "confirmed_unseen_swap": [
+          "ridge",
+          0.008,
+          "unseen_neighbor"
+        ]
+      },
+      "validation": {
+        "general": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8877226463104325,
+              "known": 0.9080173775671406,
+              "unseen": 0.8037581699346406,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8976844367699,
+            "best_possible_novelty_reorder": 0.9306297709923664,
+            "first_changes": 12
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8492731048805815,
+              "known": 0.8408510638297874,
+              "unseen": 0.8722868217054264,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8432949537331415,
+            "best_possible_novelty_reorder": 0.9244548286604362,
+            "first_changes": 16
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7205917874396135,
+              "known": 0.6542270531400967,
+              "unseen": 0.9196859903381642,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.730005228636731,
+            "best_possible_novelty_reorder": 0.8213466183574879,
+            "first_changes": 21
+          }
+        },
+        "physical_evidence": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8917938931297709,
+              "known": 0.9044628751974724,
+              "unseen": 0.8393790849673202,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8990393800182541,
+            "best_possible_novelty_reorder": 0.9306297709923664,
+            "first_changes": 1
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8457165109034268,
+              "known": 0.8367730496453901,
+              "unseen": 0.8701550387596899,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8407993763553826,
+            "best_possible_novelty_reorder": 0.9244548286604362,
+            "first_changes": 12
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7184782608695651,
+              "known": 0.651207729468599,
+              "unseen": 0.9202898550724637,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7287707906034918,
+            "best_possible_novelty_reorder": 0.8213466183574879,
+            "first_changes": 17
+          }
+        },
+        "confirmed_known_swap": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8999225626553679,
+            "best_possible_novelty_reorder": 0.9306297709923664,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8496105919003116,
+              "known": 0.832517730496454,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8440844397718059,
+            "best_possible_novelty_reorder": 0.9244548286604362,
+            "first_changes": 3
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7148550724637681,
+              "known": 0.6403381642512076,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7270273536622972,
+            "best_possible_novelty_reorder": 0.8213466183574879,
+            "first_changes": 3
+          }
+        },
+        "confirmed_unseen_swap": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8999225626553679,
+            "best_possible_novelty_reorder": 0.9306297709923664,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8416681513731207,
+            "best_possible_novelty_reorder": 0.9244548286604362,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7260405311282783,
+            "best_possible_novelty_reorder": 0.8213466183574879,
+            "first_changes": 0
+          }
+        }
+      },
+      "untuned_split": null
+    }
+  }
+}

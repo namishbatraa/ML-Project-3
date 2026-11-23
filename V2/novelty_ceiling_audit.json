@@ -1,0 +1,28 @@
+{
+  "submission": "submission_background_sift.csv",
+  "split": 73991,
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "queries": 905,
+      "current": 0.8760589318600369,
+      "perfect_novelty_placement": 0.9411233885819521,
+      "correct_known_first_below_novel": 57
+    },
+    "leopard": {
+      "queries": 1692,
+      "current": 0.8336485421591806,
+      "perfect_novelty_placement": 0.8755713159968479,
+      "correct_known_first_below_novel": 80
+    }
+  },
+  "experiments": [
+    "catalog_novelty_results.json",
+    "catalog_novelty_actions_results.json",
+    "rank_probability_calibration_results.json"
+  ],
+  "combined": {
+    "current": 0.8484276729559749,
+    "perfect_novelty_placement": 0.8984148376331665
+  }
+}

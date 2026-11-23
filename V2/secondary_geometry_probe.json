@@ -1,0 +1,36 @@
+{
+  "6300": {
+    "original": {
+      "verified": 287,
+      "correct": 286,
+      "precision": 0.9965156794425087
+    },
+    "moving_support": {
+      "verified": 287,
+      "correct": 286,
+      "precision": 0.9965156794425087
+    },
+    "discount_static": {
+      "verified": 287,
+      "correct": 286,
+      "precision": 0.9965156794425087
+    }
+  },
+  "51901": {
+    "original": {
+      "verified": 162,
+      "correct": 160,
+      "precision": 0.9876543209876543
+    },
+    "moving_support": {
+      "verified": 158,
+      "correct": 156,
+      "precision": 0.9873417721518988
+    },
+    "discount_static": {
+      "verified": 161,
+      "correct": 159,
+      "precision": 0.9875776397515528
+    }
+  }
+}

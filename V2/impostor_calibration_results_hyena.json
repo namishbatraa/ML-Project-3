@@ -1,0 +1,167 @@
+{
+  "recommendation": "submission_corroborated_ensemble.csv",
+  "species": {
+    "hyena": {
+      "settings": {
+        "known": [
+          "known",
+          "conservative",
+          0.4,
+          true
+        ],
+        "novelty": [
+          "novelty",
+          "linear",
+          0.32,
+          false
+        ]
+      },
+      "selected": null,
+      "validation": {
+        "known": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8924300254452926,
+              "known": 0.9040679304897314,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "auc": {
+              "baseline": 0.9652216336771675,
+              "linear": 0.9585308056872037,
+              "trees": 0.9546742867763218,
+              "mixed": 0.9611327943499675
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8992608245741105,
+            "first_changes": 4
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8448598130841121,
+              "known": 0.8260283687943263,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "auc": {
+              "baseline": 0.8888545274616526,
+              "linear": 0.8823849579416131,
+              "trees": 0.8481197427016328,
+              "mixed": 0.8698664027709054
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.838419571236371,
+            "first_changes": 1
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7045591787439613,
+              "known": 0.6266103059581319,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "auc": {
+              "baseline": 0.8257718966603655,
+              "linear": 0.7682909752853043,
+              "trees": 0.7912028285374221,
+              "mixed": 0.7892949660435482
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7165726537906155,
+            "first_changes": 5
+          }
+        },
+        "novelty": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8919529262086514,
+              "known": 0.9054502369668247,
+              "unseen": 0.8361111111111111,
+              "queries": 524
+            },
+            "auc": {
+              "baseline": 0.9652216336771675,
+              "linear": 0.9585308056872037,
+              "trees": 0.9546742867763218,
+              "mixed": 0.9611327943499675
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.9010508964876931,
+            "first_changes": 8
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.850908618899273,
+              "known": 0.8314539007092199,
+              "unseen": 0.9040697674418605,
+              "queries": 642
+            },
+            "auc": {
+              "baseline": 0.8888545274616526,
+              "linear": 0.8823849579416131,
+              "trees": 0.8481197427016328,
+              "mixed": 0.8698664027709054
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8462059730216228,
+            "first_changes": 15
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7165157004830918,
+              "known": 0.6459742351046698,
+              "unseen": 0.9281400966183574,
+              "queries": 552
+            },
+            "auc": {
+              "baseline": 0.8257718966603655,
+              "linear": 0.7682909752853043,
+              "trees": 0.7912028285374221,
+              "mixed": 0.7892949660435482
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7289210568983789,
+            "first_changes": 20
+          }
+        }
+      }
+    }
+  },
+  "rows": 2791
+}

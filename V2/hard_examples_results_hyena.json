@@ -1,0 +1,54 @@
+{
+  "recommendation": "submission_hard_examples_hyena.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": true,
+      "mix": [
+        0.5,
+        "joint"
+      ],
+      "scores": {
+        "6300": {
+          "baseline": {
+            "all": 0.8838104325699746,
+            "known": 0.8989731437598736,
+            "unseen": 0.821078431372549,
+            "queries": 524
+          },
+          "trial": {
+            "all": 0.8890267175572519,
+            "known": 0.8998420221169037,
+            "unseen": 0.8442810457516339,
+            "queries": 524
+          }
+        },
+        "51901": {
+          "baseline": {
+            "all": 0.8433281412253374,
+            "known": 0.826418439716312,
+            "unseen": 0.8895348837209303,
+            "queries": 642
+          },
+          "trial": {
+            "all": 0.8453530633437176,
+            "known": 0.8267021276595744,
+            "unseen": 0.8963178294573643,
+            "queries": 642
+          }
+        }
+      },
+      "changed_test_first": 26
+    }
+  },
+  "6300": {
+    "queries": 524,
+    "baseline": 0.8838104325699746,
+    "selected": 0.8890267175572519
+  },
+  "51901": {
+    "queries": 642,
+    "baseline": 0.8433281412253374,
+    "selected": 0.8453530633437176
+  }
+}

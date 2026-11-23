@@ -1,0 +1,472 @@
+{
+  "recommendation": "submission_multi_retrieval.csv",
+  "rows": 2791,
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "learned_mixture": [
+          "mixture",
+          0.5,
+          0.85
+        ],
+        "select_expert": [
+          "trees",
+          0.015,
+          0.88
+        ],
+        "fixed_mixture": [
+          "equal",
+          1.0,
+          0.85
+        ]
+      },
+      "validation": {
+        "learned_mixture": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8928117048346056,
+              "known": 0.9045418641390205,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8998908251581618,
+            "first_changes": 2,
+            "rankings_changed": 66
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8476895119418484,
+              "known": 0.8298936170212766,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.8423098394574805,
+            "first_changes": 1,
+            "rankings_changed": 113
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7128321256038648,
+              "known": 0.6376409017713365,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7256592118777182,
+            "first_changes": 3,
+            "rankings_changed": 106
+          }
+        },
+        "select_expert": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8928753180661577,
+              "known": 0.9046208530805687,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8999636190475989,
+            "first_changes": 0,
+            "rankings_changed": 33
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8453271028037384,
+              "known": 0.8266666666666665,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.839626870363136,
+            "first_changes": 2,
+            "rankings_changed": 24
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.713647342995169,
+              "known": 0.6387278582930757,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7262793547664191,
+            "first_changes": 0,
+            "rankings_changed": 47
+          }
+        },
+        "fixed_mixture": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.8892493638676845,
+              "known": 0.9001184834123221,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_baseline": 0.8999225626553679,
+            "test_like_candidate": 0.8973566913052458,
+            "first_changes": 9,
+            "rankings_changed": 131
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8472741433021808,
+              "known": 0.8293262411347518,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.844288681204569,
+              "known": 0.8252482269503546,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_baseline": 0.8416681513731207,
+            "test_like_candidate": 0.837988572679483,
+            "first_changes": 6,
+            "rankings_changed": 194
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.7130434782608696,
+              "known": 0.6379227053140096,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.7063707729468599,
+              "known": 0.62902576489533,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_baseline": 0.7260405311282783,
+            "test_like_candidate": 0.7187178788184301,
+            "first_changes": 14,
+            "rankings_changed": 278
+          }
+        }
+      },
+      "capacity": {
+        "6300": {
+          "oracle": 0.897678117048346,
+          "actions": {
+            "reference": 0.892589058524173,
+            "gallery": 0.886673027989822,
+            "pairwise": 0.8874363867684478,
+            "viewpoint": 0.8917938931297709,
+            "equal": 0.8891221374045801
+          }
+        },
+        "51901": {
+          "oracle": 0.8571391484942886,
+          "actions": {
+            "reference": 0.8472741433021808,
+            "gallery": 0.8410436137071652,
+            "pairwise": 0.8460280373831776,
+            "viewpoint": 0.8448857736240913,
+            "equal": 0.8450674974039459
+          }
+        },
+        "90131": {
+          "oracle": 0.7259661835748793,
+          "actions": {
+            "reference": 0.7130434782608696,
+            "gallery": 0.7046497584541063,
+            "pairwise": 0.7118659420289856,
+            "viewpoint": 0.7034118357487922,
+            "equal": 0.7052536231884058
+          }
+        }
+      },
+      "experts": [
+        "reference",
+        "gallery",
+        "pairwise",
+        "viewpoint"
+      ],
+      "fallback": [
+        "reference",
+        0.0,
+        1.01
+      ]
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "learned_mixture": [
+          "mixture",
+          0.5,
+          0.85
+        ],
+        "select_expert": [
+          "trees",
+          0.035,
+          0.88
+        ],
+        "fixed_mixture": [
+          "equal",
+          0.5,
+          0.85
+        ]
+      },
+      "validation": {
+        "learned_mixture": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9027001862197391,
+              "known": 0.8910841876359119,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "test_like_baseline": 0.8598675509948284,
+            "test_like_candidate": 0.8609692347935017,
+            "first_changes": 3,
+            "rankings_changed": 219
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8853053800497798,
+              "known": 0.8634421443736728,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8444847478285281,
+            "test_like_candidate": 0.8432743813347364,
+            "first_changes": 3,
+            "rankings_changed": 375
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8434616121003256,
+              "known": 0.7981189160747172,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8121348350124673,
+            "test_like_candidate": 0.8112722126610226,
+            "first_changes": 2,
+            "rankings_changed": 359
+          }
+        },
+        "select_expert": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9018971135940411,
+              "known": 0.8900124262193227,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "test_like_baseline": 0.8598675509948284,
+            "test_like_candidate": 0.8602375928740464,
+            "first_changes": 2,
+            "rankings_changed": 6
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8858510434616121,
+              "known": 0.8641985138004247,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8444847478285281,
+            "test_like_candidate": 0.8446050274020482,
+            "first_changes": 4,
+            "rankings_changed": 8
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8121348350124673,
+            "test_like_candidate": 0.8121998146511311,
+            "first_changes": 4,
+            "rankings_changed": 9
+          }
+        },
+        "fixed_mixture": {
+          "6300": {
+            "baseline": {
+              "all": 0.9015479515828679,
+              "known": 0.8895464429947189,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9015595903165735,
+              "known": 0.8895619757688723,
+              "unseen": 0.9374187558031568,
+              "queries": 1432
+            },
+            "test_like_baseline": 0.8598675509948284,
+            "test_like_candidate": 0.8597855247043344,
+            "first_changes": 5,
+            "rankings_changed": 335
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8859946390963047,
+              "known": 0.864397558386412,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8839938732529198,
+              "known": 0.861624203821656,
+              "unseen": 0.9419243986254295,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8444847478285281,
+            "test_like_candidate": 0.8419496752859016,
+            "first_changes": 9,
+            "rankings_changed": 490
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.843863679877465,
+              "known": 0.7986714022625624,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8425617461229179,
+              "known": 0.7968823993685873,
+              "unseen": 0.9646624472573839,
+              "queries": 1741
+            },
+            "test_like_baseline": 0.8121348350124673,
+            "test_like_candidate": 0.811086844305695,
+            "first_changes": 5,
+            "rankings_changed": 544
+          }
+        }
+      },
+      "capacity": {
+        "6300": {
+          "oracle": 0.9062849162011174,
+          "actions": {
+            "reference": 0.9015479515828679,
+            "gallery": 0.89774208566108,
+            "pairwise": 0.8999767225325884,
+            "viewpoint": 0.9024790502793295,
+            "equal": 0.899487895716946
+          }
+        },
+        "51901": {
+          "oracle": 0.8886463718169634,
+          "actions": {
+            "reference": 0.8859946390963047,
+            "gallery": 0.8725349416044419,
+            "pairwise": 0.881409151828451,
+            "viewpoint": 0.8830940072755121,
+            "equal": 0.8812368370668198
+          }
+        },
+        "44291": {
+          "oracle": 0.8519337545471951,
+          "actions": {
+            "reference": 0.843863679877465,
+            "gallery": 0.8320601187057247,
+            "pairwise": 0.8421596783457783,
+            "viewpoint": 0.8393739230327397,
+            "equal": 0.8402163507562703
+          }
+        }
+      },
+      "experts": [
+        "reference",
+        "gallery",
+        "pairwise",
+        "viewpoint"
+      ],
+      "fallback": [
+        "reference",
+        0.0,
+        1.01
+      ]
+    }
+  }
+}

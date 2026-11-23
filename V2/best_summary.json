@@ -1,0 +1,10 @@
+{
+  "recommended_file": "submission_best.csv",
+  "v2_grouped_map": 0.8930998150776246,
+  "selected_grouped_map": 0.9019395346836967,
+  "v2_graph_isolated_map": 0.8759884117246081,
+  "selected_graph_isolated_map": 0.8770194274028629,
+  "test_rows": 2791,
+  "hidden_test_score": null,
+  "sha256": "d8f8db809d3efad98194969d72670d6a242d522449da00e69243f112721a4948"
+}

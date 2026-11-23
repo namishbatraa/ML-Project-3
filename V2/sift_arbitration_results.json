@@ -1,0 +1,183 @@
+{
+  "recommendation": "submission_sift_arbitration.csv",
+  "reference": "submission_corroborated_ensemble.csv",
+  "selected": "all",
+  "settings": {
+    "all": [
+      "trees",
+      0.023,
+      true
+    ],
+    "keep_first_identity": [
+      "trees",
+      0.007,
+      false
+    ]
+  },
+  "validation": {
+    "all": {
+      "6300": {
+        "baseline": {
+          "all": 0.9028864059590317,
+          "known": 0.8913327120223673,
+          "unseen": 0.9374187558031568,
+          "queries": 1432
+        },
+        "candidate": {
+          "all": 0.9038175046554935,
+          "known": 0.8925753339546443,
+          "unseen": 0.9374187558031568,
+          "queries": 1432
+        },
+        "oracle_delta": 0.00343342644320298,
+        "moved_first": 6,
+        "top5_rescues": 1,
+        "test_like_baseline": 0.8614631135563918,
+        "test_like_candidate": 0.8634297100143027
+      },
+      "51901": {
+        "baseline": {
+          "all": 0.8873348650201034,
+          "known": 0.8662553078556261,
+          "unseen": 0.9419243986254295,
+          "queries": 1741
+        },
+        "candidate": {
+          "all": 0.8883496075052653,
+          "known": 0.867661889596603,
+          "unseen": 0.9419243986254295,
+          "queries": 1741
+        },
+        "oracle_delta": 0.005408768906758569,
+        "moved_first": 4,
+        "top5_rescues": 5,
+        "test_like_baseline": 0.8463272027352563,
+        "test_like_candidate": 0.8489696582178303
+      },
+      "44291": {
+        "baseline": {
+          "all": 0.8439594103005936,
+          "known": 0.7988029465930018,
+          "unseen": 0.9646624472573839,
+          "queries": 1741
+        },
+        "candidate": {
+          "all": 0.8451560405896994,
+          "known": 0.8004472507234939,
+          "unseen": 0.9646624472573839,
+          "queries": 1741
+        },
+        "oracle_delta": 0.005581083668389815,
+        "moved_first": 1,
+        "top5_rescues": 5,
+        "test_like_baseline": 0.8122215183783934,
+        "test_like_candidate": 0.8136422074619349
+      },
+      "8881": {
+        "baseline": {
+          "all": 0.9143786295005807,
+          "known": 0.8936223688344329,
+          "unseen": 0.9732620320855615,
+          "queries": 1435
+        },
+        "candidate": {
+          "all": 0.9169337979094074,
+          "known": 0.8970782280867106,
+          "unseen": 0.9732620320855615,
+          "queries": 1435
+        },
+        "oracle_delta": 0.007084785133565622,
+        "moved_first": 4,
+        "top5_rescues": 3,
+        "test_like_baseline": 0.8811962904154409,
+        "test_like_candidate": 0.8852749415909645
+      }
+    },
+    "keep_first_identity": {
+      "6300": {
+        "baseline": {
+          "all": 0.9028864059590317,
+          "known": 0.8913327120223673,
+          "unseen": 0.9374187558031568,
+          "queries": 1432
+        },
+        "candidate": {
+          "all": 0.9032937616387336,
+          "known": 0.8918763591177384,
+          "unseen": 0.9374187558031568,
+          "queries": 1432
+        },
+        "oracle_delta": 0.00343342644320298,
+        "moved_first": 0,
+        "top5_rescues": 1,
+        "test_like_baseline": 0.8614631135563918,
+        "test_like_candidate": 0.8623795714566405
+      },
+      "51901": {
+        "baseline": {
+          "all": 0.8873348650201034,
+          "known": 0.8662553078556261,
+          "unseen": 0.9419243986254295,
+          "queries": 1741
+        },
+        "candidate": {
+          "all": 0.8878422362626842,
+          "known": 0.8669585987261147,
+          "unseen": 0.9419243986254295,
+          "queries": 1741
+        },
+        "oracle_delta": 0.005408768906758569,
+        "moved_first": 0,
+        "top5_rescues": 6,
+        "test_like_baseline": 0.8463272027352563,
+        "test_like_candidate": 0.8476605748304881
+      },
+      "44291": {
+        "baseline": {
+          "all": 0.8439594103005936,
+          "known": 0.7988029465930018,
+          "unseen": 0.9646624472573839,
+          "queries": 1741
+        },
+        "candidate": {
+          "all": 0.8443231859084818,
+          "known": 0.7993028150486713,
+          "unseen": 0.9646624472573839,
+          "queries": 1741
+        },
+        "oracle_delta": 0.005581083668389815,
+        "moved_first": 0,
+        "top5_rescues": 5,
+        "test_like_baseline": 0.8122215183783934,
+        "test_like_candidate": 0.8131701024689546
+      },
+      "8881": {
+        "baseline": {
+          "all": 0.9143786295005807,
+          "known": 0.8936223688344329,
+          "unseen": 0.9732620320855615,
+          "queries": 1435
+        },
+        "candidate": {
+          "all": 0.9153774680603949,
+          "known": 0.8949732956330506,
+          "unseen": 0.9732620320855615,
+          "queries": 1435
+        },
+        "oracle_delta": 0.007084785133565622,
+        "moved_first": 0,
+        "top5_rescues": 3,
+        "test_like_baseline": 0.8811962904154409,
+        "test_like_candidate": 0.88282170922457
+      }
+    }
+  },
+  "development_splits": [
+    6300,
+    51901,
+    44291
+  ],
+  "untuned_split": 8881,
+  "test_first_changes": 6,
+  "rows": 2791
+}

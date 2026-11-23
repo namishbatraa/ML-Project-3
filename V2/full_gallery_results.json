@@ -1,0 +1,796 @@
+{
+  "reference": "submission_background_sift.csv",
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "action": [
+          "trees",
+          0.017
+        ],
+        "blend": [
+          3,
+          0.13,
+          "missing"
+        ]
+      },
+      "validation": {
+        "action": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.01631679389312977,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.016433021806853583,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.006340579710144928,
+            "first_changes": 1
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.011068139963167588,
+            "first_changes": 0
+          }
+        },
+        "blend": {
+          "6300": {
+            "baseline": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "candidate": {
+              "all": 0.892589058524173,
+              "known": 0.9042654028436019,
+              "unseen": 0.8442810457516339,
+              "queries": 524
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.01631679389312977,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8522585669781932,
+              "known": 0.8361347517730496,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "candidate": {
+              "all": 0.8528816199376946,
+              "known": 0.8369858156028369,
+              "unseen": 0.8963178294573643,
+              "queries": 642
+            },
+            "test_like_gain": 0.000541661013535854,
+            "oracle_delta": 0.016433021806853583,
+            "first_changes": 0
+          },
+          "90131": {
+            "baseline": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "candidate": {
+              "all": 0.722493961352657,
+              "known": 0.6505233494363929,
+              "unseen": 0.9384057971014492,
+              "queries": 552
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.006340579710144928,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "candidate": {
+              "all": 0.8760589318600369,
+              "known": 0.8464285714285714,
+              "unseen": 0.9241545893719806,
+              "queries": 905
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.011068139963167588,
+            "first_changes": 0
+          }
+        }
+      },
+      "retrieval": {
+        "6300": {
+          "known_queries": 422,
+          "missing_view_queries": 31,
+          "raw": {
+            "known_map": 0.8521721958925751,
+            "missing_view_map": 0.30107526881720426,
+            "known_found_at_20": 399
+          },
+          "white": {
+            "known_map": 0.8650868878357031,
+            "missing_view_map": 0.30376344086021506,
+            "known_found_at_20": 406
+          },
+          "impostor_normalized": {
+            "known_map": 0.8674565560821484,
+            "missing_view_map": 0.3091397849462365,
+            "known_found_at_20": 405
+          },
+          "linear": {
+            "known_map": 0.656911532385466,
+            "missing_view_map": 0.17580645161290323,
+            "known_found_at_20": 375
+          },
+          "trees": {
+            "known_map": 0.4337677725118484,
+            "missing_view_map": 0.08333333333333333,
+            "known_found_at_20": 324
+          },
+          "combined": {
+            "known_map": 0.45509478672985787,
+            "missing_view_map": 0.06559139784946236,
+            "known_found_at_20": 343
+          },
+          "evidence_count": {
+            "known_map": 0.4658372827804107,
+            "missing_view_map": 0.059139784946236555,
+            "known_found_at_20": 345
+          },
+          "same_view": {
+            "known_map": 0.619826224328594,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 326
+          },
+          "other_view": {
+            "known_map": 0.23278041074249606,
+            "missing_view_map": 0.06559139784946236,
+            "known_found_at_20": 331
+          }
+        },
+        "51901": {
+          "known_queries": 470,
+          "missing_view_queries": 46,
+          "raw": {
+            "known_map": 0.7577659574468084,
+            "missing_view_map": 0.2713768115942029,
+            "known_found_at_20": 422
+          },
+          "white": {
+            "known_map": 0.7828014184397162,
+            "missing_view_map": 0.3307971014492753,
+            "known_found_at_20": 437
+          },
+          "impostor_normalized": {
+            "known_map": 0.8097163120567377,
+            "missing_view_map": 0.41557971014492756,
+            "known_found_at_20": 446
+          },
+          "linear": {
+            "known_map": 0.5679078014184398,
+            "missing_view_map": 0.11485507246376811,
+            "known_found_at_20": 414
+          },
+          "trees": {
+            "known_map": 0.4357801418439716,
+            "missing_view_map": 0.06521739130434782,
+            "known_found_at_20": 337
+          },
+          "combined": {
+            "known_map": 0.4175531914893617,
+            "missing_view_map": 0.06521739130434782,
+            "known_found_at_20": 353
+          },
+          "evidence_count": {
+            "known_map": 0.44680851063829785,
+            "missing_view_map": 0.1,
+            "known_found_at_20": 354
+          },
+          "same_view": {
+            "known_map": 0.49351063829787234,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 295
+          },
+          "other_view": {
+            "known_map": 0.24560283687943263,
+            "missing_view_map": 0.06521739130434782,
+            "known_found_at_20": 401
+          }
+        },
+        "90131": {
+          "known_queries": 414,
+          "missing_view_queries": 299,
+          "raw": {
+            "known_map": 0.39694041867954905,
+            "missing_view_map": 0.20445930880713492,
+            "known_found_at_20": 303
+          },
+          "white": {
+            "known_map": 0.4667874396135266,
+            "missing_view_map": 0.2954292084726868,
+            "known_found_at_20": 332
+          },
+          "impostor_normalized": {
+            "known_map": 0.5527375201288245,
+            "missing_view_map": 0.4116499442586399,
+            "known_found_at_20": 366
+          },
+          "linear": {
+            "known_map": 0.24915458937198068,
+            "missing_view_map": 0.05462653288740245,
+            "known_found_at_20": 178
+          },
+          "trees": {
+            "known_map": 0.18405797101449273,
+            "missing_view_map": 0.033444816053511704,
+            "known_found_at_20": 134
+          },
+          "combined": {
+            "known_map": 0.19802737520128824,
+            "missing_view_map": 0.0370680044593088,
+            "known_found_at_20": 145
+          },
+          "evidence_count": {
+            "known_map": 0.20305958132045088,
+            "missing_view_map": 0.04208472686733556,
+            "known_found_at_20": 149
+          },
+          "same_view": {
+            "known_map": 0.19887278582930756,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 100
+          },
+          "other_view": {
+            "known_map": 0.14074074074074075,
+            "missing_view_map": 0.06198439241917502,
+            "known_found_at_20": 359
+          }
+        },
+        "73991": {
+          "known_queries": 560,
+          "missing_view_queries": 86,
+          "raw": {
+            "known_map": 0.807470238095238,
+            "missing_view_map": 0.273062015503876,
+            "known_found_at_20": 521
+          },
+          "white": {
+            "known_map": 0.8267559523809525,
+            "missing_view_map": 0.3862403100775194,
+            "known_found_at_20": 531
+          },
+          "impostor_normalized": {
+            "known_map": 0.8383333333333333,
+            "missing_view_map": 0.4521317829457365,
+            "known_found_at_20": 538
+          },
+          "linear": {
+            "known_map": 0.6159523809523808,
+            "missing_view_map": 0.05503875968992248,
+            "known_found_at_20": 471
+          },
+          "trees": {
+            "known_map": 0.3857738095238095,
+            "missing_view_map": 0.011627906976744186,
+            "known_found_at_20": 365
+          },
+          "combined": {
+            "known_map": 0.4308630952380952,
+            "missing_view_map": 0.031395348837209305,
+            "known_found_at_20": 406
+          },
+          "evidence_count": {
+            "known_map": 0.44279761904761905,
+            "missing_view_map": 0.031395348837209305,
+            "known_found_at_20": 408
+          },
+          "same_view": {
+            "known_map": 0.5046130952380952,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 380
+          },
+          "other_view": {
+            "known_map": 0.23488095238095244,
+            "missing_view_map": 0.03372093023255814,
+            "known_found_at_20": 459
+          }
+        }
+      }
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "action": [
+          "trees",
+          0.045
+        ],
+        "blend": [
+          5,
+          0.13,
+          "all"
+        ]
+      },
+      "validation": {
+        "action": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.010893854748603351,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.009515604058969942,
+            "first_changes": 0
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.847932222860425,
+              "known": 0.8050513022888713,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.847932222860425,
+              "known": 0.8050513022888713,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.017193183993873255,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8336485421591806,
+              "known": 0.8128652886671417,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8335500394011033,
+              "known": 0.8127464956046566,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": -0.00010132111181154857,
+            "oracle_delta": 0.024162726556343578,
+            "first_changes": 0
+          },
+          "8881": {
+            "baseline": {
+              "all": 0.9158188153310103,
+              "known": 0.8969839773798304,
+              "unseen": 0.9692513368983957,
+              "queries": 1435
+            },
+            "candidate": {
+              "all": 0.9158188153310103,
+              "known": 0.8969839773798304,
+              "unseen": 0.9692513368983957,
+              "queries": 1435
+            },
+            "test_like_gain": 0.0,
+            "oracle_delta": 0.010243902439024389,
+            "first_changes": 0
+          }
+        },
+        "blend": {
+          "6300": {
+            "baseline": {
+              "all": 0.9045158286778399,
+              "known": 0.8939732836284561,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "candidate": {
+              "all": 0.9046554934823091,
+              "known": 0.8941596769182977,
+              "unseen": 0.9360259981429897,
+              "queries": 1432
+            },
+            "test_like_gain": 0.0002588276426835677,
+            "oracle_delta": 0.010893854748603351,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": {
+              "all": 0.8903120811793988,
+              "known": 0.873832271762208,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8903216542217117,
+              "known": 0.8738455414012738,
+              "unseen": 0.9329896907216495,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0002913504462540469,
+            "oracle_delta": 0.009515604058969942,
+            "first_changes": 6
+          },
+          "44291": {
+            "baseline": {
+              "all": 0.847932222860425,
+              "known": 0.8050513022888713,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "candidate": {
+              "all": 0.8479130767757994,
+              "known": 0.8050249934227834,
+              "unseen": 0.9625527426160337,
+              "queries": 1741
+            },
+            "test_like_gain": 0.0001855951422786703,
+            "oracle_delta": 0.017193183993873255,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": {
+              "all": 0.8336485421591806,
+              "known": 0.8128652886671417,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "candidate": {
+              "all": 0.8323187549251378,
+              "known": 0.8112615823235921,
+              "unseen": 0.9345444059976932,
+              "queries": 1692
+            },
+            "test_like_gain": -0.0012086605523560878,
+            "oracle_delta": 0.024162726556343578,
+            "first_changes": 4
+          },
+          "8881": {
+            "baseline": {
+              "all": 0.9158188153310103,
+              "known": 0.8969839773798304,
+              "unseen": 0.9692513368983957,
+              "queries": 1435
+            },
+            "candidate": {
+              "all": 0.9158304297328688,
+              "known": 0.896999685830977,
+              "unseen": 0.9692513368983957,
+              "queries": 1435
+            },
+            "test_like_gain": -0.0001571871750188658,
+            "oracle_delta": 0.010243902439024389,
+            "first_changes": 0
+          }
+        }
+      },
+      "retrieval": {
+        "6300": {
+          "known_queries": 1073,
+          "missing_view_queries": 76,
+          "raw": {
+            "known_map": 0.847856477166822,
+            "missing_view_map": 0.193859649122807,
+            "known_found_at_20": 1010
+          },
+          "white": {
+            "known_map": 0.8663094128611369,
+            "missing_view_map": 0.24364035087719296,
+            "known_found_at_20": 1017
+          },
+          "impostor_normalized": {
+            "known_map": 0.8679558869214041,
+            "missing_view_map": 0.27258771929824566,
+            "known_found_at_20": 1018
+          },
+          "linear": {
+            "known_map": 0.8273842808325567,
+            "missing_view_map": 0.12280701754385963,
+            "known_found_at_20": 992
+          },
+          "trees": {
+            "known_map": 0.7048772910841876,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 938
+          },
+          "combined": {
+            "known_map": 0.7196023609816713,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 968
+          },
+          "evidence_count": {
+            "known_map": 0.727865796831314,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 969
+          },
+          "same_view": {
+            "known_map": 0.72856477166822,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 922
+          },
+          "other_view": {
+            "known_map": 0.5739204721963342,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 922
+          }
+        },
+        "51901": {
+          "known_queries": 1256,
+          "missing_view_queries": 112,
+          "raw": {
+            "known_map": 0.7869426751592357,
+            "missing_view_map": 0.26339285714285715,
+            "known_found_at_20": 1162
+          },
+          "white": {
+            "known_map": 0.7984076433121019,
+            "missing_view_map": 0.2819940476190476,
+            "known_found_at_20": 1177
+          },
+          "impostor_normalized": {
+            "known_map": 0.8069665605095543,
+            "missing_view_map": 0.2982142857142857,
+            "known_found_at_20": 1182
+          },
+          "linear": {
+            "known_map": 0.7276804670912952,
+            "missing_view_map": 0.07142857142857142,
+            "known_found_at_20": 1140
+          },
+          "trees": {
+            "known_map": 0.639676220806794,
+            "missing_view_map": 0.013392857142857142,
+            "known_found_at_20": 1103
+          },
+          "combined": {
+            "known_map": 0.6459925690021231,
+            "missing_view_map": 0.01294642857142857,
+            "known_found_at_20": 1116
+          },
+          "evidence_count": {
+            "known_map": 0.6535828025477707,
+            "missing_view_map": 0.01294642857142857,
+            "known_found_at_20": 1118
+          },
+          "same_view": {
+            "known_map": 0.6460456475583864,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 1074
+          },
+          "other_view": {
+            "known_map": 0.5587579617834395,
+            "missing_view_map": 0.01294642857142857,
+            "known_found_at_20": 1117
+          }
+        },
+        "44291": {
+          "known_queries": 1267,
+          "missing_view_queries": 135,
+          "raw": {
+            "known_map": 0.7258484609313339,
+            "missing_view_map": 0.34641975308641976,
+            "known_found_at_20": 1181
+          },
+          "white": {
+            "known_map": 0.7525651144435674,
+            "missing_view_map": 0.36197530864197525,
+            "known_found_at_20": 1176
+          },
+          "impostor_normalized": {
+            "known_map": 0.762694027887398,
+            "missing_view_map": 0.4175308641975308,
+            "known_found_at_20": 1190
+          },
+          "linear": {
+            "known_map": 0.6484872401999474,
+            "missing_view_map": 0.07185185185185185,
+            "known_found_at_20": 1129
+          },
+          "trees": {
+            "known_map": 0.5322152065245987,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 1094
+          },
+          "combined": {
+            "known_map": 0.5346093133385951,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 1108
+          },
+          "evidence_count": {
+            "known_map": 0.547119179163378,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 1115
+          },
+          "same_view": {
+            "known_map": 0.5330439358063668,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 1034
+          },
+          "other_view": {
+            "known_map": 0.4441462772954486,
+            "missing_view_map": 0.0014814814814814816,
+            "known_found_at_20": 1095
+          }
+        },
+        "73991": {
+          "known_queries": 1403,
+          "missing_view_queries": 292,
+          "raw": {
+            "known_map": 0.7436802090757899,
+            "missing_view_map": 0.5417808219178083,
+            "known_found_at_20": 1288
+          },
+          "white": {
+            "known_map": 0.7482656212877168,
+            "missing_view_map": 0.5350456621004567,
+            "known_found_at_20": 1299
+          },
+          "impostor_normalized": {
+            "known_map": 0.7590520313613683,
+            "missing_view_map": 0.5638127853881278,
+            "known_found_at_20": 1312
+          },
+          "linear": {
+            "known_map": 0.6743288191969589,
+            "missing_view_map": 0.261472602739726,
+            "known_found_at_20": 1236
+          },
+          "trees": {
+            "known_map": 0.5099667379425041,
+            "missing_view_map": 0.02779680365296804,
+            "known_found_at_20": 1210
+          },
+          "combined": {
+            "known_map": 0.5427061059634117,
+            "missing_view_map": 0.05302511415525113,
+            "known_found_at_20": 1207
+          },
+          "evidence_count": {
+            "known_map": 0.5599548586362556,
+            "missing_view_map": 0.053025114155251137,
+            "known_found_at_20": 1223
+          },
+          "same_view": {
+            "known_map": 0.5399976241387503,
+            "missing_view_map": 0.0008561643835616438,
+            "known_found_at_20": 998
+          },
+          "other_view": {
+            "known_map": 0.4619743406985032,
+            "missing_view_map": 0.07220319634703194,
+            "known_found_at_20": 1192
+          }
+        },
+        "8881": {
+          "known_queries": 1061,
+          "missing_view_queries": 76,
+          "raw": {
+            "known_map": 0.8698868991517437,
+            "missing_view_map": 0.255921052631579,
+            "known_found_at_20": 999
+          },
+          "white": {
+            "known_map": 0.8801602262016965,
+            "missing_view_map": 0.2774122807017544,
+            "known_found_at_20": 1003
+          },
+          "impostor_normalized": {
+            "known_map": 0.8801916431039899,
+            "missing_view_map": 0.31008771929824563,
+            "known_found_at_20": 1008
+          },
+          "linear": {
+            "known_map": 0.8257618598806158,
+            "missing_view_map": 0.1118421052631579,
+            "known_found_at_20": 977
+          },
+          "trees": {
+            "known_map": 0.7105717876217404,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 933
+          },
+          "combined": {
+            "known_map": 0.7355639333961671,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 957
+          },
+          "evidence_count": {
+            "known_map": 0.7466069745523091,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 956
+          },
+          "same_view": {
+            "known_map": 0.7511467169337104,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 925
+          },
+          "other_view": {
+            "known_map": 0.5978479421928998,
+            "missing_view_map": 0.0,
+            "known_found_at_20": 926
+          }
+        }
+      }
+    }
+  }
+}

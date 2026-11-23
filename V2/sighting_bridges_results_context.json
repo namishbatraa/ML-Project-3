@@ -1,0 +1,531 @@
+{
+  "reference": "submission_portfolio_ranker.csv",
+  "species": {
+    "hyena": {
+      "selected": null,
+      "settings": {
+        "known": [
+          "local_scene",
+          0.8,
+          "known"
+        ],
+        "joint": [
+          "triangle_scene",
+          0.8,
+          "joint"
+        ]
+      },
+      "validation": {
+        "known": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.9002226463104326,
+            "weighted_gain": 0.0,
+            "queries": 524,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.8628764278296989,
+            "weighted_gain": 0.0010589170762126563,
+            "queries": 642,
+            "known_gain": 0.0010638297872340426,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7636171497584541,
+            "weighted_gain": 0.0,
+            "queries": 552,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8805709023941068,
+            "weighted_gain": 0.0007250391371078795,
+            "queries": 905,
+            "known_gain": 0.0008928571428571428,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.866358024691358,
+            "weighted_gain": 0.0,
+            "queries": 648,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          }
+        },
+        "joint": {
+          "6300": {
+            "baseline": 0.9002226463104326,
+            "candidate": 0.8992684478371502,
+            "weighted_gain": -0.0017648147895301298,
+            "queries": 524,
+            "known_gain": -0.001184834123222749,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "51901": {
+            "baseline": 0.862097611630322,
+            "candidate": 0.8633956386292834,
+            "weighted_gain": -0.0032678134753260893,
+            "queries": 642,
+            "known_gain": 0.007092198581560283,
+            "unseen_gain": -0.014534883720930232,
+            "first_changes": 14
+          },
+          "90131": {
+            "baseline": 0.7636171497584541,
+            "candidate": 0.7654287439613526,
+            "weighted_gain": 0.0011358416901888278,
+            "queries": 552,
+            "known_gain": 0.0024154589371980675,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "73991": {
+            "baseline": 0.8800184162062616,
+            "candidate": 0.8792817679558012,
+            "weighted_gain": -0.0009750358876032711,
+            "queries": 905,
+            "known_gain": 0.001488095238095238,
+            "unseen_gain": -0.004347826086956522,
+            "first_changes": 7
+          },
+          "69761": {
+            "baseline": 0.866358024691358,
+            "candidate": 0.866358024691358,
+            "weighted_gain": 0.0005730400270460941,
+            "queries": 648,
+            "known_gain": 0.002197802197802198,
+            "unseen_gain": -0.0051813471502590676,
+            "first_changes": 4
+          }
+        }
+      },
+      "retrieval": {
+        "6300": {
+          "direct_scene": {
+            "receivers": 11,
+            "correct_donors": 3,
+            "same_animal_links": 7,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "local_scene": {
+            "receivers": 2,
+            "correct_donors": 1,
+            "same_animal_links": 1,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "triangle_scene": {
+            "receivers": 9,
+            "correct_donors": 2,
+            "same_animal_links": 7,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "two_hop_scene": {
+            "receivers": 15,
+            "correct_donors": 4,
+            "same_animal_links": 9,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          }
+        },
+        "51901": {
+          "direct_scene": {
+            "receivers": 54,
+            "correct_donors": 31,
+            "same_animal_links": 43,
+            "absent_from_top_five": 1,
+            "correct_cross_view": 3
+          },
+          "local_scene": {
+            "receivers": 15,
+            "correct_donors": 5,
+            "same_animal_links": 9,
+            "absent_from_top_five": 1,
+            "correct_cross_view": 2
+          },
+          "triangle_scene": {
+            "receivers": 43,
+            "correct_donors": 29,
+            "same_animal_links": 37,
+            "absent_from_top_five": 1,
+            "correct_cross_view": 3
+          },
+          "two_hop_scene": {
+            "receivers": 77,
+            "correct_donors": 36,
+            "same_animal_links": 49,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 3
+          }
+        },
+        "90131": {
+          "direct_scene": {
+            "receivers": 49,
+            "correct_donors": 42,
+            "same_animal_links": 45,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 40
+          },
+          "local_scene": {
+            "receivers": 13,
+            "correct_donors": 8,
+            "same_animal_links": 11,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 8
+          },
+          "triangle_scene": {
+            "receivers": 45,
+            "correct_donors": 39,
+            "same_animal_links": 40,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 37
+          },
+          "two_hop_scene": {
+            "receivers": 57,
+            "correct_donors": 43,
+            "same_animal_links": 45,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 41
+          }
+        },
+        "73991": {
+          "direct_scene": {
+            "receivers": 43,
+            "correct_donors": 18,
+            "same_animal_links": 27,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 11
+          },
+          "local_scene": {
+            "receivers": 15,
+            "correct_donors": 7,
+            "same_animal_links": 12,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 6
+          },
+          "triangle_scene": {
+            "receivers": 35,
+            "correct_donors": 19,
+            "same_animal_links": 24,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 10
+          },
+          "two_hop_scene": {
+            "receivers": 67,
+            "correct_donors": 23,
+            "same_animal_links": 24,
+            "absent_from_top_five": 1,
+            "correct_cross_view": 11
+          }
+        },
+        "69761": {
+          "direct_scene": {
+            "receivers": 48,
+            "correct_donors": 39,
+            "same_animal_links": 45,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 2
+          },
+          "local_scene": {
+            "receivers": 0,
+            "correct_donors": 0,
+            "same_animal_links": 0,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "triangle_scene": {
+            "receivers": 37,
+            "correct_donors": 34,
+            "same_animal_links": 35,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 1
+          },
+          "two_hop_scene": {
+            "receivers": 65,
+            "correct_donors": 43,
+            "same_animal_links": 51,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 2
+          }
+        }
+      }
+    },
+    "leopard": {
+      "selected": null,
+      "settings": {
+        "known": [
+          "local_scene",
+          0.64,
+          "known"
+        ],
+        "joint": [
+          "local_scene",
+          0.8,
+          "joint"
+        ]
+      },
+      "validation": {
+        "known": {
+          "6300": {
+            "baseline": 0.9053421787709496,
+            "candidate": 0.9053421787709496,
+            "weighted_gain": 0.0,
+            "queries": 1432,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.8916044418916331,
+            "candidate": 0.8916044418916331,
+            "weighted_gain": 0.0,
+            "queries": 1741,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "44291": {
+            "baseline": 0.8490235496840897,
+            "candidate": 0.8490235496840897,
+            "weighted_gain": 0.0,
+            "queries": 1741,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "73991": {
+            "baseline": 0.8359535066981876,
+            "candidate": 0.8359535066981876,
+            "weighted_gain": 0.0,
+            "queries": 1692,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "8881": {
+            "baseline": 0.9169802555168408,
+            "candidate": 0.9169802555168408,
+            "weighted_gain": 0.0,
+            "queries": 1435,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          }
+        },
+        "joint": {
+          "6300": {
+            "baseline": 0.9053421787709496,
+            "candidate": 0.9053421787709496,
+            "weighted_gain": 0.0,
+            "queries": 1432,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "51901": {
+            "baseline": 0.8916044418916331,
+            "candidate": 0.8918916331610186,
+            "weighted_gain": 0.00022356166993605728,
+            "queries": 1741,
+            "known_gain": 0.0003980891719745223,
+            "unseen_gain": 0.0,
+            "first_changes": 1
+          },
+          "44291": {
+            "baseline": 0.8490235496840897,
+            "candidate": 0.8495979322228605,
+            "weighted_gain": 0.00031634791324748303,
+            "queries": 1741,
+            "known_gain": 0.0007892659826361484,
+            "unseen_gain": 0.0,
+            "first_changes": 2
+          },
+          "73991": {
+            "baseline": 0.8359535066981876,
+            "candidate": 0.8359535066981876,
+            "weighted_gain": 0.0,
+            "queries": 1692,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          },
+          "8881": {
+            "baseline": 0.9169802555168408,
+            "candidate": 0.9169802555168408,
+            "weighted_gain": 0.0,
+            "queries": 1435,
+            "known_gain": 0.0,
+            "unseen_gain": 0.0,
+            "first_changes": 0
+          }
+        }
+      },
+      "retrieval": {
+        "6300": {
+          "direct_scene": {
+            "receivers": 42,
+            "correct_donors": 19,
+            "same_animal_links": 20,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 1
+          },
+          "local_scene": {
+            "receivers": 8,
+            "correct_donors": 6,
+            "same_animal_links": 7,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 1
+          },
+          "triangle_scene": {
+            "receivers": 29,
+            "correct_donors": 8,
+            "same_animal_links": 7,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "two_hop_scene": {
+            "receivers": 100,
+            "correct_donors": 24,
+            "same_animal_links": 26,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 1
+          }
+        },
+        "51901": {
+          "direct_scene": {
+            "receivers": 210,
+            "correct_donors": 160,
+            "same_animal_links": 192,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 3
+          },
+          "local_scene": {
+            "receivers": 141,
+            "correct_donors": 120,
+            "same_animal_links": 141,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "triangle_scene": {
+            "receivers": 205,
+            "correct_donors": 161,
+            "same_animal_links": 190,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 4
+          },
+          "two_hop_scene": {
+            "receivers": 295,
+            "correct_donors": 172,
+            "same_animal_links": 237,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 2
+          }
+        },
+        "44291": {
+          "direct_scene": {
+            "receivers": 268,
+            "correct_donors": 237,
+            "same_animal_links": 253,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 12
+          },
+          "local_scene": {
+            "receivers": 154,
+            "correct_donors": 142,
+            "same_animal_links": 154,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 1
+          },
+          "triangle_scene": {
+            "receivers": 275,
+            "correct_donors": 238,
+            "same_animal_links": 257,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 12
+          },
+          "two_hop_scene": {
+            "receivers": 387,
+            "correct_donors": 278,
+            "same_animal_links": 312,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 13
+          }
+        },
+        "73991": {
+          "direct_scene": {
+            "receivers": 152,
+            "correct_donors": 122,
+            "same_animal_links": 136,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 6
+          },
+          "local_scene": {
+            "receivers": 77,
+            "correct_donors": 67,
+            "same_animal_links": 76,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 4
+          },
+          "triangle_scene": {
+            "receivers": 119,
+            "correct_donors": 93,
+            "same_animal_links": 106,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 3
+          },
+          "two_hop_scene": {
+            "receivers": 202,
+            "correct_donors": 139,
+            "same_animal_links": 151,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 6
+          }
+        },
+        "8881": {
+          "direct_scene": {
+            "receivers": 32,
+            "correct_donors": 12,
+            "same_animal_links": 16,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "local_scene": {
+            "receivers": 3,
+            "correct_donors": 1,
+            "same_animal_links": 3,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "triangle_scene": {
+            "receivers": 22,
+            "correct_donors": 10,
+            "same_animal_links": 13,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          },
+          "two_hop_scene": {
+            "receivers": 66,
+            "correct_donors": 21,
+            "same_animal_links": 26,
+            "absent_from_top_five": 0,
+            "correct_cross_view": 0
+          }
+        }
+      }
+    }
+  }
+}
