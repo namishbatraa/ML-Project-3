@@ -31,6 +31,16 @@ For each test image, the model ranks up to five species-valid identities or `new
 
 Reserved for the next model version.
 
-## V3
+## V3: V2 portfolio model + verified-evidence decision layer
 
-Reserved for the next model version.
+V3 keeps V2's rankings and adds a decision layer for leopards. It reconsiders only the order of `new_individual`
+and the best known candidate, using evidence V2 does not use: a second retrieval pipeline over five similarity
+spaces, SIFT geometric verification (ratio test, one-to-one matching, RANSAC) for both pipelines' candidates, and
+**verified chains** through SIFT-linked query photos. LightGBM estimates P(new) and P(animal | known); V2's order
+changes only when expected AP improves by more than 0.05.
+
+Validated on V2's 10 test-like splits with identity-grouped folds (no Kaggle feedback): leopards +0.0095 MAP@5
+(5/5 splits improved), hyenas +0.0020 (3/5, so V2's hyena predictions are kept). 129 of 1,574 test leopards change.
+
+The submission generator is `V3/build_v13.py` (full run order in `V3/run_v3.sh`, details in `V3/README.md`).
+The submitted V3 model received a **public Kaggle score of 0.86279**.
