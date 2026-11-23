@@ -1,0 +1,14 @@
+#!/bin/sh
+# V3: reproduce submission_v13.csv. Requires the V2 pipeline outputs (forecast caches + its 0.858 submission).
+set -e
+export WILDLIFE_DATA=${WILDLIFE_DATA:-data} WILDLIFE_WORK=${WILDLIFE_WORK:-work_cache} SHASHANK_DIR=${SHASHANK_DIR:-../V2}
+python pack.py                     # 1. pack the provided per-image SIFT arrays
+python make_pca_trainonly.py       # 2. PCA-whitened global descriptors (fitted on train only)
+python mkval_s.py                  # 3. candidate features on the 10 V2 test-like validation splits
+python mktest6.py                  # 4. candidate features for the test set
+python make_links.py               # 5. SIFT-verified links between query photos
+python decision_data.py val        # 6. decision dataset (fills SIFT for V2-only candidates)
+python decision_data.py test
+python exp_decision.py             # 7. leak-free validation of the decision layer
+python exp_decision2.py            #    ... with verified-chain features (prints per-split results)
+python build_v13.py                # 8. writes submission_v13.csv (format-checked)
