@@ -1,6 +1,12 @@
 # V3: V2 portfolio model + verified-evidence decision layer
 
-**Public Kaggle MAP@5: 0.86279** (`submission_v13.csv`, 2026-11-23). V2 alone: 0.85819.
+The latest V3 submission is [`submission_v3_hyena_confidence.csv`](submission_v3_hyena_confidence.csv).
+It uses V3's leopard predictions and adjusts the hyena identity probabilities using
+gallery frequency across query groups. Lower-confidence sightings contribute less
+to the frequency estimate. The CSV has 2,791 predictions in the official test order.
+
+The original V3 submission (`submission_v13.csv`, 2026-11-23) scored **0.86279**
+public MAP@5. V2 scored 0.85819.
 
 ## Idea
 V2 (the portfolio model in `../V2`) is the strongest single model on the realistic test-like validation
