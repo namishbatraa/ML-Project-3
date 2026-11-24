@@ -1,6 +1,7 @@
 # V3: V2 portfolio model + verified-evidence decision layer
 
-The latest V3 submission is [`submission_v3_hyena_confidence.csv`](submission_v3_hyena_confidence.csv).
+The latest V3 submission, [`submission_v3_hyena_confidence.csv`](submission_v3_hyena_confidence.csv),
+scored **0.86313 public MAP@5**.
 It uses V3's leopard predictions and adjusts the hyena identity probabilities using
 gallery frequency across query groups. Lower-confidence sightings contribute less
 to the frequency estimate. The CSV has 2,791 predictions in the official test order.
