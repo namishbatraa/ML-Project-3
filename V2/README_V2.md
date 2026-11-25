@@ -1,3 +1,5 @@
+> **Earlier development notes.** The submitted V2 is `submission_joint_specialists_leopard.csv` (public MAP@5 0.85819); see [README.md](README.md). Files recommended below were superseded.
+
 # V2: adaptive identity ranking
 
 Recommended new submission: `submission_v2.csv`. The original `submission.csv`
