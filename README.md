@@ -53,8 +53,5 @@ changes only when expected AP improves by more than 0.05.
 Validated on V2's 10 test-like splits with identity-grouped folds (no Kaggle feedback): leopards +0.0095 MAP@5
 (5/5 splits improved), hyenas +0.0020 (3/5, so V2's hyena predictions are kept). 129 of 1,574 test leopards change.
 
-The original V3 submission generator is `V3/build_v13.py` (full run order in `V3/run_v3.sh`, details in `V3/README.md`).
-The original V3 submission received a **public Kaggle score of 0.86279**.
-The latest V3 submission adds confidence-weighted hyena catalog adjustment and scored
-**0.86313 public MAP@5**. See
-[`submission_v3_hyena_confidence.csv`](V3/submission_v3_hyena_confidence.csv).
+The submission generator is `V3/build_v13.py` (full run order in `V3/run_v3.sh`, details in `V3/README.md`).
+The submitted V3 model received a **public Kaggle score of 0.86279**.
