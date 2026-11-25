@@ -1,3 +1,5 @@
+> **Earlier development notes.** The submitted V2 is `submission_joint_specialists_leopard.csv` (public MAP@5 0.85819); see [README.md](README.md). Files recommended below were superseded.
+
 # Recommended submission
 
 Use `submission_best.csv` for the next upload. Other candidate files are experiments, not extra submission requests. The daily limit is three submissions; these scripts have made no Kaggle submissions.

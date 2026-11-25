@@ -1,3 +1,5 @@
+> **Earlier development notes.** The submitted V2 is `submission_joint_specialists_leopard.csv` (public MAP@5 0.85819); see [README.md](README.md). Files recommended below were superseded.
+
 # Results
 
 Final file: `submission.csv` (2,791 test rows; five distinct species-consistent predictions per row).

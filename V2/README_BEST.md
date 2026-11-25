@@ -1,3 +1,5 @@
+> **Earlier development notes.** The submitted V2 is `submission_joint_specialists_leopard.csv` (public MAP@5 0.85819); see [README.md](README.md). Files recommended below were superseded.
+
 # Additional retrieval experiments and one recommended submission
 
 `submission_best.csv` is the single recommended output of the additional

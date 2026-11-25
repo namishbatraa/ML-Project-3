@@ -1,4 +1,39 @@
-# Wildlife re-identification
+# V2: portfolio of feature-only specialists
+
+## Submitted V2 (start here)
+
+| | |
+|---|---|
+| Submitted file | [`submission_joint_specialists_leopard.csv`](submission_joint_specialists_leopard.csv) |
+| Public Kaggle MAP@5 | **0.85819** (V1: 0.80558) |
+| Git tag | `v2-2026-11-21` |
+| Reproduce the CSV | `python best.py --data-dir /path/to/projectwild3 --verify` |
+
+`best.py` rebuilds the submitted CSV from the saved forecasts in `portfolio_forecast_cache/`: it refits the Ridge and
+histogram gradient boosting models on the four specialist signals and assembles both species' predictions. With
+`--verify` it stops unless the output matches the submitted file's SHA-256 checksum. `--rebuild-specialists`
+recomputes the specialist features from the competition descriptors instead of reading their caches.
+`latest_portfolio_forecasts.py` replays the same leopard reranker on the validation splits and the test set, checks
+that the test rankings equal the submitted file, and writes `latest_portfolio_forecast_cache/`, which V3 reads.
+Caches too large for GitHub are listed in [`CACHES.md`](CACHES.md).
+
+**Model in brief.** Candidate animals come from several retrieval channels on the supplied descriptors (whitened
+cosine, graph label diffusion, kernel ridge, learned linear metrics). Evidence per candidate includes a Gaussian
+within/between-animal likelihood, SIFT ratio-test matching with geometric verification, viewpoint-aware gallery
+statistics and links between query sightings. Gradient boosting and scratch-trained MLP rankers score each
+candidate and `new_individual`; a portfolio stage combines their forecasts per species, and for leopards a
+joint-specialist reranker revises the final order. Models are chosen on test-like simulated splits of the training
+data with identity-grouped validation. The stages are described in the sections below and run through `main.py`.
+
+**Other files.** This folder is the full development record. The other `submission_*.csv` files are candidates
+that were evaluated during development, not the submitted model; `public_regression_audit.json` records the public
+scores reported for uploaded files. `README_V2.md`, `V2_RESULTS.md`, `RESULTS.md`, `BEST_RESULTS.md` and
+`README_BEST.md` are notes from earlier development stages, and their "recommended" files are superseded by the
+file above.
+
+---
+
+# Development notes
 
 Classical feature-only retrieval using the supplied 2,152-dimensional global
 descriptors, SIFT descriptors, keypoint coordinates, species, and viewpoints.
