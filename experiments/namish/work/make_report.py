@@ -7,7 +7,7 @@ C = []
 
 C.append(md("""# Wildlife Re-Identification: ML Project 3 (team Nashta)
 
-Namish Batra, Shashank Kumar, Tarandeep
+Namish Batra, Shashank Kumar, Tarandeep Singh Wadhwa
 
 **Task.** For each test photo of a spotted hyena or a leopard, name the individual animal: up to five guesses from the
 training catalogue, or `new_individual` for an animal not in it. Scored with MAP@5 (1 for a correct first guess, 1/2 for
@@ -207,11 +207,11 @@ C.append(md("""## 8. Capabilities and limitations
 C.append(md("""## 9. Contributions
 | Member | Contribution |
 |---|---|
-| Tarandeep | V1: MLP + random forest pipeline, 33 vs 53 feature study, gradient boosting comparison |
-| Shashank Kumar | V2: portfolio of specialists, test-like validation splits; V3.1 hyena experiment |
-| Namish Batra | V3: decision layer (v13, v30), SIFT verification and chains, ablations, repository documentation |
+| Tarandeep Singh Wadhwa | V1: MLP + random forest pipeline, 33 vs 53 feature study, gradient boosting comparison |
+| Shashank Kumar | V2: portfolio of specialists, test-like validation splits; later V3 experiments on hyena and leopard ordering |
+| Namish Batra | V3: decision layer (v13, v30), SIFT verification and chains, ablations and error analysis, report and repository documentation |
 
-Full history: `git log`; every Kaggle submission is tagged with its version and date."""))
+All 30 Kaggle uploads with date, member, score and tag: `SUBMISSIONS.md`; contributions: `CONTRIBUTIONS.md`."""))
 
 nb = nbf.v4.new_notebook(); nb.cells = C
 nb.metadata['kernelspec'] = {'name': 'python3', 'display_name': 'Python 3', 'language': 'python'}
