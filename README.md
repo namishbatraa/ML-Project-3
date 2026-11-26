@@ -53,5 +53,10 @@ changes only when expected AP improves by more than 0.05.
 Validated on V2's 10 test-like splits with identity-grouped folds (no Kaggle feedback): leopards +0.0095 MAP@5
 (5/5 splits improved), hyenas +0.0020 (3/5, so V2's hyena predictions are kept). 129 of 1,574 test leopards change.
 
-The submission generator is `V3/build_v13.py` (full run order in `V3/run_v3.sh`, details in `V3/README.md`).
-The submitted V3 model received a **public Kaggle score of 0.86279**.
+The first V3 submission (`V3/build_v13.py`) received a **public Kaggle score of 0.86279**.
+
+**v30** refines the decision layer: more regularised LightGBM, no "new_individual first" moves for leopards, and
+known animals re-ordered by P(animal | known) for both species (hyenas keep V2's new/known decision). Validated
+with identity-grouped folds on the same splits: +0.0031 to +0.0039 MAP@5 per species over v13, 5/5 splits for both
+species on two seed sets (`V3/exp_v30.py`). Generator: `V3/build_v30.py` (run order in `V3/run_v3.sh`).
+v30 received a **public Kaggle score of 0.86376**.
