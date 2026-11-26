@@ -1,5 +1,5 @@
 #!/bin/sh
-# V3: reproduce submission_v13.csv. Requires the V2 pipeline outputs (forecast caches + its 0.858 submission).
+# V3: reproduce submission_v13.csv and submission_v30.csv. Requires the V2 pipeline outputs (forecast caches + its 0.858 submission).
 set -e
 export WILDLIFE_DATA=${WILDLIFE_DATA:-data} WILDLIFE_WORK=${WILDLIFE_WORK:-work_cache} SHASHANK_DIR=${SHASHANK_DIR:-../V2}
 python pack.py                     # 1. pack the provided per-image SIFT arrays
@@ -12,3 +12,5 @@ python decision_data.py test
 python exp_decision.py             # 7. leak-free validation of the decision layer
 python exp_decision2.py            #    ... with verified-chain features (prints per-split results)
 python build_v13.py                # 8. writes submission_v13.csv (format-checked)
+python exp_v30.py                  # 9. leak-free validation of the v30 changes (prints per-split results)
+python build_v30.py                # 10. writes submission_v30.csv (format-checked)

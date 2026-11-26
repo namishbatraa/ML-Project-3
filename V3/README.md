@@ -1,6 +1,7 @@
 # V3: V2 portfolio model + verified-evidence decision layer
 
-**Public Kaggle MAP@5: 0.86279** (`submission_v13.csv`, 2026-11-23). V2 alone: 0.85819.
+**Latest V3 submission: v30, public Kaggle MAP@5 0.86376** (`submission_v30.csv`, 2026-11-26).
+First V3 submission: v13, 0.86279 (`submission_v13.csv`, 2026-11-23). V2 alone: 0.85819.
 
 ## Idea
 V2 (the portfolio model in `../V2`) is the strongest single model on the realistic test-like validation
@@ -35,6 +36,26 @@ New-animal detection AUC: 0.938 (V2's own probability: 0.933). On the test set 1
 change. A simpler rule (move a strongly verified leopard to first place when V2 says new; `exp_override.py`) gave
 +0.0042 on validation and 0.85839 public; the learned decision layer replaced it.
 
+## v30: three changes to the decision layer
+An ablation of v13's layer (each part removed in turn) and a round of untried modifications, all on the same
+test-like splits with identity-grouped folds, found three changes that improve both species:
+
+1. **More regularised LightGBM** (`P_V30` in `decision.py`: 15 leaves, at least 80 rows per leaf instead of 31 / 40).
+2. **Leopards: the "new_individual first" option is removed.** On validation, the layer's moves of
+   `new_individual` ahead of a known animal were right only 27% of the time (121 moves: 33 helped, 55 hurt).
+3. **Known animals re-ordered by P(animal | known)** (`reorder_known`), with `new_individual` kept in its slot.
+   For hyenas this is the only change: V2's new/known decision is kept, only the order of known animals changes.
+
+| Species | V2 | v13 | v30 | v30 vs v13, seeds 0-2 | fresh seeds 3-5 |
+|---|---|---|---|---|---|
+| Leopard | 0.8799 | 0.8886 | 0.8917 | +0.0031, 5/5 splits (worst +0.0019) | +0.0039, 5/5 (worst +0.0018) |
+| Hyena | 0.8545 | 0.8545 | 0.8575 | +0.0031, 5/5 splits (worst +0.0011) | +0.0031, 5/5 (worst +0.0010) |
+
+`exp_v30.py` reproduces this table. On the test set the first answer changes for 111 of 1,574 leopards and 6 of
+1,217 hyenas; most other changes reorder slots 2-5. Public score 0.86376 (v13: 0.86279).
+Tested without gain: isotonic calibration of the probabilities, tuning the 0.05 margin, separate leopard-only or
+hyena-only models, larger trees, a slower learning rate, 10 seeds instead of 3, removing feature groups.
+
 ## Lessons recorded during development
 * Evaluation leak: simulated splits reuse the same photos; split-grouped cross-validation let the ranker memorise
   photos. Identity-grouped folds fixed it (see `hardeval.py`, `oof.py`). Only leak-free results are reported here.
@@ -50,7 +71,7 @@ pip install -r requirements.txt
 export WILDLIFE_DATA=/path/to/data      # train.csv, test.csv, miewid_*, sift_features_*.npz/ folders
 export SHASHANK_DIR=../V2               # V2 outputs: portfolio_forecast_cache/, latest_portfolio_forecast_cache/,
                                         # submission_joint_specialists_leopard.csv
-./run_v3.sh                             # writes submission_v13.csv
+./run_v3.sh                             # writes submission_v13.csv and submission_v30.csv
 ```
 The final step checks 2,791 rows in test order, five distinct labels per image and species-consistent labels.
 
