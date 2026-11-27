@@ -1,7 +1,7 @@
 # Experimental submissions (Namish Batra)
 
 `submissions/` holds every experimental file Namish uploaded to Kaggle that is not one of the three model versions
-(V3's v13 and v30 are in `V3/`). `SUBMISSIONS.md` in the repository root lists each upload with its date, public score,
+(V3's v13, v30 and v34 are in `V3/`). `SUBMISSIONS.md` in the repository root lists each upload with its date, public score,
 generating script and tag.
 
 `work/` and `scratch/` are the development code as it was run: `work/` is the V3 decision-layer line (validation

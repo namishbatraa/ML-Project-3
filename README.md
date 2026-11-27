@@ -1,4 +1,20 @@
-# Wildlife Re-Identification
+# Wildlife Re-Identification (ML Project 3, team Nashta)
+
+Namish Batra, Shashank Kumar, Tarandeep Singh Wadhwa
+
+For each test photo of a spotted hyena or a leopard, rank up to five training identities or `new_individual`
+(MAP@5). Only the provided MiewID descriptors, SIFT keypoints, species and viewpoint are used.
+
+| Version | Public MAP@5 | Folder | Idea |
+|---|---|---|---|
+| V1 | 0.80558 | `V1/` | Scratch MLP + random forest on 33 identity features |
+| V2 | 0.85819 | `V2/` | Portfolio of feature-only specialists |
+| V3 (v13) | 0.86279 | `V3/` | Verified-evidence decision layer on V2 |
+| V3 (v30) | 0.86376 | `V3/` | Regularised layer, known animals re-ordered |
+| **V3 (v34, final)** | **0.86902** | `V3/` | + LNBNN keypoint matching and extra similarity spaces |
+
+Also in this repository: `report.ipynb` (report notebook), `SUBMISSIONS.md` (every Kaggle upload, with tags),
+`CONTRIBUTIONS.md` (who did what), `experiments/` (experimental uploads and their code).
 
 ## V1: MLP + Random Forest
 
@@ -44,8 +60,8 @@ The submitted V2 model (`submission_joint_specialists_leopard.csv`) received a *
 
 ## V3: V2 portfolio model + verified-evidence decision layer
 
-V3 keeps V2's rankings and adds a decision layer for leopards. It reconsiders only the order of `new_individual`
-and the best known candidate, using evidence V2 does not use: a second retrieval pipeline over five similarity
+V3 keeps V2's rankings and adds a decision layer (v13: leopards only; v30 and v34: both species). It reconsiders the order of
+`new_individual` and the known candidates, using evidence V2 does not use: a second retrieval pipeline over five similarity
 spaces, SIFT geometric verification (ratio test, one-to-one matching, RANSAC) for both pipelines' candidates, and
 **verified chains** through SIFT-linked query photos. LightGBM estimates P(new) and P(animal | known); V2's order
 changes only when expected AP improves by more than 0.05.
@@ -61,9 +77,9 @@ with identity-grouped folds on the same splits: +0.0031 to +0.0039 MAP@5 per spe
 species on two seed sets (`V3/exp_v30.py`). Generator: `V3/build_v30.py` (run order in `V3/run_v3.sh`).
 v30 received a **public Kaggle score of 0.86376**.
 
-**v34** adds keypoint and descriptor evidence to the decision layer: LNBNN one-vs-many matching of the provided SIFT descriptors (with LNBNN candidates
-and a camera-trap background check on RANSAC matches), plus gallery-fitted within-identity whitening, PCA-LDA,
-hubness-corrected cosine and k-reciprocal re-ranking as extra candidate features. Validated on the same splits:
+**v34** adds keypoint and descriptor evidence to the decision layer: LNBNN one-vs-many matching of the provided SIFT
+descriptors (with LNBNN candidates and a camera-trap background check on RANSAC matches), plus gallery-fitted
+within-identity whitening, PCA-LDA, hubness-corrected cosine and k-reciprocal re-ranking as extra candidate features. Validated on the same splits:
 leopards +0.0108 / +0.0101 MAP@5 over v30 (5/5 splits on both seed sets), hyenas +0.0042 / +0.0023 (5/5, 4/5)
 (`V3/exp_v34.py`). Generator: `V3/build_v34.py` (steps 11-14 of `V3/run_v3.sh`).
 v34 received a **public Kaggle score of 0.86902** (final submission).

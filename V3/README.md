@@ -9,8 +9,8 @@ V2 (the portfolio model in `../V2`) is the strongest single model on the realist
 splits. Its main remaining error is calling known animals `new_individual`: on its own validation splits,
 0.083 of the 0.128 lost MAP per query comes from known animals placed behind `new_individual`.
 
-V3 keeps V2's rankings and adds a decision layer for **leopards** that reconsiders only the order of
-`new_individual` and the best known candidate, using evidence V2 does not use:
+V3 keeps V2's rankings and adds a decision layer (v13: **leopards** only; extended to both species in v30 and v34) that
+reconsiders the order of `new_individual` and the best known candidate, using evidence V2 does not use:
 
 1. **Candidate features from a second retrieval pipeline** (`feats6.py`): five similarity spaces on the
    global descriptors (PCA-whitened cosine, within-identity whitening, Gaussian-copula rank transform with and
@@ -113,7 +113,7 @@ pip install -r requirements.txt
 export WILDLIFE_DATA=/path/to/data      # train.csv, test.csv, miewid_*, sift_features_*.npz/ folders
 export SHASHANK_DIR=../V2               # V2 outputs: portfolio_forecast_cache/, latest_portfolio_forecast_cache/,
                                         # submission_joint_specialists_leopard.csv
-./run_v3.sh                             # writes submission_v13.csv and submission_v30.csv
+./run_v3.sh                             # writes submission_v13.csv, submission_v30.csv and submission_v34.csv
 ```
 The final step checks 2,791 rows in test order, five distinct labels per image and species-consistent labels.
 
