@@ -1,0 +1,22 @@
+--- seeds [0, 1, 2]
+v30                                    leopard  unweighted 0.8919  test-mix 0.8529
+v30                                    hyena    unweighted 0.8570  test-mix 0.8574
+A v30w                                 leopard  unweighted 0.8922  test-mix 0.8558  d_unw +0.0003 (3/5)  d_mix +0.0029 (5/5, worst +0.0009)
+A v30w                                 hyena    unweighted 0.8578  test-mix 0.8581  d_unw +0.0008 (3/5)  d_mix +0.0008 (3/5, worst -0.0006)
+B v30w + new-first                     leopard  unweighted 0.8904  test-mix 0.8566  d_unw -0.0014 (1/5)  d_mix +0.0036 (5/5, worst +0.0015)
+B v30w + new-first                     hyena    unweighted 0.8578  test-mix 0.8581  d_unw +0.0008 (3/5)  d_mix +0.0008 (3/5, worst -0.0006)
+C v30w + new-first + prior .25         leopard  unweighted 0.8887  test-mix 0.8575  d_unw -0.0032 (1/5)  d_mix +0.0045 (5/5, worst +0.0028)
+C v30w + new-first + prior .25         hyena    unweighted 0.8578  test-mix 0.8582  d_unw +0.0008 (3/5)  d_mix +0.0008 (3/5, worst -0.0006)
+D v30w + prior .25                     leopard  unweighted 0.8907  test-mix 0.8565  d_unw -0.0011 (1/5)  d_mix +0.0035 (5/5, worst +0.0011)
+D v30w + prior .25                     hyena    unweighted 0.8578  test-mix 0.8582  d_unw +0.0008 (3/5)  d_mix +0.0008 (3/5, worst -0.0006)
+--- seeds [3, 4, 5]
+v30                                    leopard  unweighted 0.8923  test-mix 0.8531
+v30                                    hyena    unweighted 0.8574  test-mix 0.8577
+A v30w                                 leopard  unweighted 0.8925  test-mix 0.8564  d_unw +0.0002 (3/5)  d_mix +0.0033 (5/5, worst +0.0001)
+A v30w                                 hyena    unweighted 0.8574  test-mix 0.8578  d_unw -0.0000 (3/5)  d_mix +0.0001 (3/5, worst -0.0009)
+B v30w + new-first                     leopard  unweighted 0.8906  test-mix 0.8571  d_unw -0.0017 (2/5)  d_mix +0.0040 (5/5, worst +0.0021)
+B v30w + new-first                     hyena    unweighted 0.8574  test-mix 0.8578  d_unw -0.0000 (3/5)  d_mix +0.0001 (3/5, worst -0.0009)
+C v30w + new-first + prior .25         leopard  unweighted 0.8883  test-mix 0.8572  d_unw -0.0039 (1/5)  d_mix +0.0041 (5/5, worst +0.0027)
+C v30w + new-first + prior .25         hyena    unweighted 0.8572  test-mix 0.8577  d_unw -0.0002 (2/5)  d_mix +0.0000 (3/5, worst -0.0011)
+D v30w + prior .25                     leopard  unweighted 0.8906  test-mix 0.8562  d_unw -0.0017 (1/5)  d_mix +0.0031 (5/5, worst +0.0001)
+D v30w + prior .25                     hyena    unweighted 0.8572  test-mix 0.8577  d_unw -0.0002 (2/5)  d_mix +0.0000 (3/5, worst -0.0011)

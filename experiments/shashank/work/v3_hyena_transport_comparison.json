@@ -1,0 +1,35 @@
+{
+  "reference": "V3/submission_v13.csv",
+  "hyena_source": "submission_cohort_mass_transport.csv",
+  "changed": 65,
+  "top1_changed": 6,
+  "upper_full_test": 0.00406664278036546,
+  "validation": {
+    "73991": {
+      "baseline": 0.8800184162062616,
+      "candidate": 0.8855985267034991,
+      "weighted_gain": 0.008896929346120333,
+      "queries": 905,
+      "known_gain": 0.0036607142857142854,
+      "unseen_gain": 0.008695652173913044,
+      "first_changes": 22,
+      "paired_interval": [
+        -0.002448745256425109,
+        0.013135330388828234
+      ]
+    },
+    "69761": {
+      "baseline": 0.866358024691358,
+      "candidate": 0.8706018518518518,
+      "weighted_gain": 0.004976180032809556,
+      "queries": 648,
+      "known_gain": 0.002380952380952381,
+      "unseen_gain": 0.008635578583765112,
+      "first_changes": 12,
+      "paired_interval": [
+        -0.0012886043804029904,
+        0.010352369360753969
+      ]
+    }
+  }
+}

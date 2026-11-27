@@ -1,0 +1,18 @@
+--- seeds 012
+margin 0.0: rescues 72 (0.009), right 0.29, truth new 0.29
+  pool + narrow, rescue margin 0.0     leopard  unweighted 0.8938  test-mix 0.8566  d_unw +0.0020 (5/5)  d_mix +0.0037 (5/5, worst +0.0018)
+margin 0.05: rescues 46 (0.006), right 0.33, truth new 0.26
+  pool + narrow, rescue margin 0.05    leopard  unweighted 0.8940  test-mix 0.8567  d_unw +0.0021 (5/5)  d_mix +0.0037 (5/5, worst +0.0006)
+margin 0.1: rescues 30 (0.004), right 0.27, truth new 0.20
+  pool + narrow, rescue margin 0.1     leopard  unweighted 0.8939  test-mix 0.8565  d_unw +0.0021 (5/5)  d_mix +0.0035 (5/5, worst +0.0004)
+margin 0.2: rescues 6 (0.001), right 0.00, truth new 0.67
+  pool + narrow, rescue margin 0.2     leopard  unweighted 0.8935  test-mix 0.8557  d_unw +0.0017 (5/5)  d_mix +0.0028 (5/5, worst +0.0007)
+--- seeds 345
+margin 0.0: rescues 73 (0.009), right 0.27, truth new 0.29
+  pool + narrow, rescue margin 0.0     leopard  unweighted 0.8943  test-mix 0.8571  d_unw +0.0021 (5/5)  d_mix +0.0040 (5/5, worst +0.0018)
+margin 0.05: rescues 47 (0.006), right 0.30, truth new 0.26
+  pool + narrow, rescue margin 0.05    leopard  unweighted 0.8945  test-mix 0.8572  d_unw +0.0023 (5/5)  d_mix +0.0041 (5/5, worst +0.0012)
+margin 0.1: rescues 28 (0.003), right 0.32, truth new 0.21
+  pool + narrow, rescue margin 0.1     leopard  unweighted 0.8946  test-mix 0.8571  d_unw +0.0023 (5/5)  d_mix +0.0040 (5/5, worst +0.0011)
+margin 0.2: rescues 7 (0.001), right 0.14, truth new 0.57
+  pool + narrow, rescue margin 0.2     leopard  unweighted 0.8942  test-mix 0.8564  d_unw +0.0019 (5/5)  d_mix +0.0033 (5/5, worst +0.0008)

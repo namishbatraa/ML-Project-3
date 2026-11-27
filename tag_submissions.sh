@@ -30,5 +30,14 @@ t namish-v28-2026-11-25 $EXP "Kaggle submission 2026-11-25 18:04 IST, submission
 t v30-2026-11-26 d4aa6f7 "Kaggle submission 2026-11-26 11:26 IST, submission_v30.csv, public MAP@5 0.86376 (Namish Batra)"
 t namish-v32-2026-11-26 $EXP "Kaggle submission 2026-11-26 14:38 IST, submission_v32.csv, public MAP@5 0.86277 (Namish Batra)"
 t namish-v31-2026-11-26 $EXP "Kaggle submission 2026-11-26 14:39 IST, submission_v31.csv, public MAP@5 0.85831 (Namish Batra)"
+SH=$(git log -1 --format=%H origin/main -- experiments/shashank/README.md)
+t shashank-v3_hyena_transport-2026-11-24 $SH "Kaggle submission 2026-11-24 12:29 IST, submission_v3_hyena_transport.csv, public MAP@5 0.86313 (Shashank Kumar)"
+t shashank-v4_leopard_tail-2026-11-24 $SH "Kaggle submission 2026-11-24 21:46 IST, submission_v4_leopard_tail.csv, public MAP@5 0.86313 (Shashank Kumar)"
+t shashank-v7_catalog_consensus-2026-11-24 $SH "Kaggle submission 2026-11-24 22:32 IST, submission_v7_catalog_consensus.csv, public MAP@5 0.86335 (Shashank Kumar)"
+t shashank-v8_flank_geometry-2026-11-24 $SH "Kaggle submission 2026-11-24 22:56 IST, submission_v8_flank_geometry.csv, public MAP@5 0.86349 (Shashank Kumar)"
+t shashank-v10_case_specialists-2026-11-25 $SH "Kaggle submission 2026-11-25 13:33 IST, submission_v10_case_specialists.csv, public MAP@5 0.86349 (Shashank Kumar)"
+t shashank-v16_leopard_novelty-2026-11-25 $SH "Kaggle submission 2026-11-25 13:56 IST, submission_v16_leopard_novelty.csv, public MAP@5 0.86349 (Shashank Kumar)"
+t shashank-v4_testmix-2026-11-26 $SH "Kaggle submission 2026-11-26, submission_v4_testmix.csv, public MAP@5 0.86321 (Shashank Kumar)"
+t shashank-v5_linked_pooling-2026-11-27 $SH "Kaggle submission 2026-11-27, submission_v5_linked_pooling.csv, public MAP@5 0.86321 (Shashank Kumar)"
+t shashank-v5c_plus_shashank_line-2026-11-27 $SH "Kaggle submission 2026-11-27, submission_v5c_plus_shashank_line.csv, public MAP@5 0.86327 (Shashank Kumar)"
 [ -z "$NEWTAGS" ] || git push origin $NEWTAGS
-echo "pending until their code is pushed: shashank-v3_hyena_transport-2026-11-24 shashank-v4_leopard_tail-2026-11-24 shashank-v7_catalog_consensus-2026-11-24 shashank-v8_flank_geometry-2026-11-24 shashank-v10_case_specialists-2026-11-25 shashank-v16_leopard_novelty-2026-11-25"

@@ -1,6 +1,6 @@
 # Kaggle submissions
 
-All 30 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
+All 33 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
 with its version and submission date (`sh tag_submissions.sh` creates the tags). The final submission is
 **v30** (`V3/submission_v30.csv`, public MAP@5 0.86376).
 
@@ -23,20 +23,22 @@ with its version and submission date (`sh tag_submissions.sh` creates the tags).
 | 15 | 2026-11-23 14:23 | Namish Batra | `submission_v13.csv` | 0.86279 | `V3/submission_v13.csv` | **V3 (first)**: V3/build_v13.py | `v3-2026-11-23` |
 | 16 | 2026-11-23 18:05 | Namish Batra | `submission_v14.csv` | 0.86248 | `experiments/namish/submissions/submission_v14.csv` | work/build_v14.py: v13 layer also for hyenas | `namish-v14-2026-11-23` |
 | 17 | 2026-11-24 00:16 | Namish Batra | `submission_v16.csv` | 0.86168 | `experiments/namish/submissions/submission_v16.csv` | work/build_v16.py: extra side features | `namish-v16-2026-11-24` |
-| 18 | 2026-11-24 12:29 | Shashank Kumar | `submission_v3_hyena_transport.csv` | 0.86313 | not in repository | not in repository | `shashank-v3_hyena_transport-2026-11-24` (pending: code not pushed) |
-| 19 | 2026-11-24 21:46 | Shashank Kumar | `submission_v4_leopard_tail.csv` | 0.86313 | not in repository | not in repository | `shashank-v4_leopard_tail-2026-11-24` (pending: code not pushed) |
+| 18 | 2026-11-24 12:29 | Shashank Kumar | `submission_v3_hyena_transport.csv` | 0.86313 | `experiments/shashank/submissions/submission_v3_hyena_transport.csv` | experiments/shashank/work/cohort_mass_transport.py, merged onto v13 (see experiments/shashank/README.md) | `shashank-v3_hyena_transport-2026-11-24` |
+| 19 | 2026-11-24 21:46 | Shashank Kumar | `submission_v4_leopard_tail.csv` | 0.86313 | `experiments/shashank/submissions/submission_v4_leopard_tail.csv` | experiments/shashank/work/v4_decision_trials.py tail | `shashank-v4_leopard_tail-2026-11-24` |
 | 20 | 2026-11-24 22:01 | Namish Batra | `submission_v17.csv` | 0.85421 | `experiments/namish/submissions/submission_v17.csv` | work/build_v17.py: evidence pooled across test photos | `namish-v17-2026-11-24` |
-| 21 | 2026-11-24 22:32 | Shashank Kumar | `submission_v7_catalog_consensus.csv` | 0.86335 | not in repository | not in repository | `shashank-v7_catalog_consensus-2026-11-24` (pending: code not pushed) |
-| 22 | 2026-11-24 22:56 | Shashank Kumar | `submission_v8_flank_geometry.csv` | 0.86349 | not in repository | not in repository | `shashank-v8_flank_geometry-2026-11-24` (pending: code not pushed) |
+| 21 | 2026-11-24 22:32 | Shashank Kumar | `submission_v7_catalog_consensus.csv` | 0.86335 | `experiments/shashank/submissions/submission_v7_catalog_consensus.csv` | experiments/shashank/work/v7_release.py (commands in v7_experiment_log.md) | `shashank-v7_catalog_consensus-2026-11-24` |
+| 22 | 2026-11-24 22:56 | Shashank Kumar | `submission_v8_flank_geometry.csv` | 0.86349 | `experiments/shashank/submissions/submission_v8_flank_geometry.csv` | experiments/shashank/work/v8_release.py (commands in v8_experiment_log.md) | `shashank-v8_flank_geometry-2026-11-24` |
 | 23 | 2026-11-25 13:12 | Namish Batra | `submission_v24s.csv` | 0.85074 | `experiments/namish/submissions/submission_v24s.csv` | scratch model: scratch/build_s10test.py + build_s10test_seeds.py, two runs averaged (averaging step not saved) | `namish-v24s-2026-11-25` |
-| 24 | 2026-11-25 13:33 | Shashank Kumar | `submission_v10_case_specialists.csv` | 0.86349 | not in repository | not in repository | `shashank-v10_case_specialists-2026-11-25` (pending: code not pushed) |
-| 25 | 2026-11-25 13:56 | Shashank Kumar | `submission_v16_leopard_novelty.csv` | 0.86349 | not in repository | not in repository | `shashank-v16_leopard_novelty-2026-11-25` (pending: code not pushed) |
+| 24 | 2026-11-25 13:33 | Shashank Kumar | `submission_v10_case_specialists.csv` | 0.86349 | `experiments/shashank/submissions/submission_v10_case_specialists.csv` | experiments/shashank/work/v10_specialists.py | `shashank-v10_case_specialists-2026-11-25` |
+| 25 | 2026-11-25 13:56 | Shashank Kumar | `submission_v16_leopard_novelty.csv` | 0.86349 | `experiments/shashank/submissions/submission_v16_leopard_novelty.csv` | experiments/shashank/work/v16_first_choice_release.py | `shashank-v16_leopard_novelty-2026-11-25` |
 | 26 | 2026-11-25 17:09 | Namish Batra | `submission_v27.csv` | 0.85665 | `experiments/namish/submissions/submission_v27.csv` | scratch/build_v27.py: hyena re-order + cluster vote | `namish-v27-2026-11-25` |
 | 27 | 2026-11-25 18:04 | Namish Batra | `submission_v28.csv` | 0.86253 | `experiments/namish/submissions/submission_v28.csv` | work/build_v28.py: layer without new-first moves | `namish-v28-2026-11-25` |
 | 28 | 2026-11-26 11:26 | Namish Batra | `submission_v30.csv` | 0.86376 | `V3/submission_v30.csv` | **V3 (final)**: V3/build_v30.py | `v30-2026-11-26` |
 | 29 | 2026-11-26 14:38 | Namish Batra | `submission_v32.csv` | 0.86277 | `experiments/namish/submissions/submission_v32.csv` | v3_variants/build_v32.py: leopards without base-retrieval features | `namish-v32-2026-11-26` |
 | 30 | 2026-11-26 14:39 | Namish Batra | `submission_v31.csv` | 0.85831 | `experiments/namish/submissions/submission_v31.csv` | work/build_v30.py (writes v30 and v31): hyena known/new decisions | `namish-v31-2026-11-26` |
+| 31 | 2026-11-26 | Shashank Kumar | `submission_v4_testmix.csv` | 0.86321 | `experiments/shashank/submissions/submission_v4_testmix.csv` | experiments/shashank/v3_variants/build_w.py + build_final.py: test-mix weighted leopard layer | `shashank-v4_testmix-2026-11-26` |
+| 32 | 2026-11-27 | Shashank Kumar | `submission_v5_linked_pooling.csv` | 0.86321 | `experiments/shashank/submissions/submission_v5_linked_pooling.csv` | experiments/shashank/v3_variants/build_pool.py: linked-photo pooling | `shashank-v5_linked_pooling-2026-11-27` |
+| 33 | 2026-11-27 | Shashank Kumar | `submission_v5c_plus_shashank_line.csv` | 0.86327 | `experiments/shashank/submissions/submission_v5c_plus_shashank_line.csv` | experiments/shashank/v3_variants/make_v5b.py + make_v5c.py | `shashank-v5c_plus_shashank_line-2026-11-27` |
 
-Six of Shashank's uploads from 24-25 Nov are not in the repository yet; their tags are created once their code is
-pushed. The `experiments/` folder holds Namish's experimental uploads and the development code that produced them
-(see `experiments/README.md`).
+The `experiments/` folder holds the experimental uploads of Namish (`experiments/namish`, see `experiments/README.md`)
+and Shashank (`experiments/shashank`, see `experiments/shashank/README.md`), with the development code that produced them.
