@@ -98,13 +98,56 @@ Run with LNBNN_NPROBE=16 (the default).
 
 Steps 11-14 of `run_v3.sh`. Extra requirement: `faiss-cpu` (classical nearest-neighbour search on the provided descriptors).
 
+## v34p: viewpoint coverage and linked-photo pooling on top of v34
+Two additions to v34, both from Shashank's experiments (`experiments/shashank`):
+
+1. **Viewpoint coverage** (`vpfeat.py`). For each candidate:
+   - how its catalogue covers the query's viewpoint: photos with the same viewpoint, the same flank and the opposite flank;
+   - whether the query's flank is missing from it entirely.
+
+   For each query: its viewpoint, and whether V2's top animal and the other candidates lack its flank.
+
+   Most remaining errors are queries showing a flank that the true animal's catalogue does not contain. These features let the model distinguish weak evidence because it is another animal from weak evidence because this flank was never photographed. On v30 alone they gave no gain (see Lessons); with v34's LNBNN evidence they do.
+2. **Linked-photo pooling** (`pool34.py`). P(new) and P(animal) are averaged over strongly linked test photos before v34's rule is applied:
+   - a link is ≥ 15 SIFT inliers or a global cosine ≥ 0.5 between two query photos (about 99% are the same animal);
+   - each photo keeps weight 1 and each neighbour gets 0.5.
+
+v34's rules are unchanged: the expected-AP layer for leopards, and the layer with new-first moves for hyenas. `build_v34p.py` takes a row from this build only where a rebuild of v34 makes the same decision (first answer and `new_individual` slot) as `submission_v34.csv`. That holds for 2,756 of 2,791 rows.
+
+Results (`exp_v34p.py`, same 10 test-like splits and identity-grouped folds as `exp_v34.py`). v34 is rebuilt in the same run: leopard +0.0102 and hyena +0.0039 over v30.
+
+| Species | v34 (seeds 0-2) | v34p (seeds 0-2) | splits improved | fresh seeds 3-5 |
+|---|---|---|---|---|
+| Leopard | 0.9021 | 0.9053 (+0.0031) | 5/5 (worst +0.0013) | +0.0034, 5/5 |
+| Hyena | 0.8609 | 0.8668 (+0.0059) | 5/5 (worst +0.0013) | +0.0072, 4/5 |
+
+Each part on its own (seeds 0-2 / 3-5):
+
+| Part | Leopard | Hyena |
+|---|---|---|
+| Pooling | +0.0016 / +0.0018 | +0.0021 / +0.0028 |
+| Viewpoint coverage | +0.0016 / +0.0013 | +0.0034 / +0.0047 |
+
+First-answer changes on validation (`exp_v34p_changes.py`):
+
+| Change | Leopard: v34p right vs v34 right | Hyena: v34p right vs v34 right |
+|---|---|---|
+| animal → new | 62% vs 25% | 59% vs 25% |
+| new → animal | 38% vs 38% | 55% vs 23% |
+
+On the test set, against `submission_v34.csv`:
+- leopards: 26 first answers change (10 animal → new, 5 new → animal);
+- hyenas: 25 first answers change (17 animal → new, 1 new → animal).
+
+Steps 15-16 of `run_v3.sh`.
+
 ## Lessons recorded during development
 * Evaluation leak: simulated splits reuse the same photos; split-grouped cross-validation let the ranker memorise
   photos. Identity-grouped folds fixed it (see `hardeval.py`, `oof.py`). Only leak-free results are reported here.
 * A degenerate-RANSAC bug (transforms collapsing to a point counted as inliers) was fixed: strong-match precision
   rose from 0.42 to 0.92 (hyena) and 0.80 to 0.98 (leopard).
 * Tried and rejected (no leak-free gain): encounter-aware metric learning, collaborative representation,
-  bag-of-visual-words, viewpoint-coverage features, per-species rankers, a third propagation stage,
+  bag-of-visual-words, viewpoint-coverage features (on v30; on top of v34 they help, see v34p), per-species rankers, a third propagation stage,
   exhaustive SIFT against every catalogue photo (finds only 4% extra matches).
 
 ## Reproduce
@@ -113,7 +156,8 @@ pip install -r requirements.txt
 export WILDLIFE_DATA=/path/to/data      # train.csv, test.csv, miewid_*, sift_features_*.npz/ folders
 export SHASHANK_DIR=../V2               # V2 outputs: portfolio_forecast_cache/, latest_portfolio_forecast_cache/,
                                         # submission_joint_specialists_leopard.csv
-./run_v3.sh                             # writes submission_v13.csv, submission_v30.csv and submission_v34.csv
+./run_v3.sh                             # writes submission_v13.csv, submission_v30.csv, submission_v34.csv
+                                        # and submission_v34p_viewpoint_pooling.csv
 ```
 The final step checks 2,791 rows in test order, five distinct labels per image and species-consistent labels.
 

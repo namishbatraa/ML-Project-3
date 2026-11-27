@@ -20,3 +20,6 @@ python v34_data.py val             # 12. LNBNN features, LNBNN candidate rows, b
 python v34_data.py test
 python exp_v34.py                  # 13. leak-free validation vs v30; writes the per-species rule to v34_choice.json
 python build_v34.py                # 14. writes submission_v34.csv (format-checked)
+# v34p: viewpoint coverage + linked-photo pooling on top of v34
+python exp_v34p.py                 # 15. leak-free validation of v34p against v30 and v34 (per split, two seed sets)
+VP=1 POOL=1 python build_v34p.py submission_v34.csv submission_v34p_viewpoint_pooling.csv   # 16. writes submission_v34p_viewpoint_pooling.csv (format-checked)
