@@ -1,6 +1,7 @@
 # V3: V2 portfolio model + verified-evidence decision layer
 
-**Latest V3 submission: v30, public Kaggle MAP@5 0.86376** (`submission_v30.csv`, 2026-11-26).
+**Latest V3 submission: v34, public Kaggle MAP@5 0.86902** (`submission_v34.csv`, 2026-11-27).
+Previous: v30, 0.86376 (`submission_v30.csv`, 2026-11-26).
 First V3 submission: v13, 0.86279 (`submission_v13.csv`, 2026-11-23). V2 alone: 0.85819.
 
 ## Idea
@@ -56,6 +57,47 @@ test-like splits with identity-grouped folds, found three changes that improve b
 Tested without gain: isotonic calibration of the probabilities, tuning the 0.05 margin, separate leopard-only or
 hyena-only models, larger trees, a slower learning rate, 10 seeds instead of 3, removing feature groups.
 
+## v34: LNBNN keypoint evidence and extra similarity spaces (public 0.86902)
+v30's main remaining error is the same as V2's: known animals seen in a different encounter, where the global
+descriptors are far apart and pairwise SIFT against the 20 most similar catalogue photos finds nothing. v34 adds
+one-vs-many keypoint matching and further gallery-fitted similarity spaces:
+
+1. **LNBNN** (`lnbnn_build.py`, `lnbnn.py`; HotSpotter-style local naive-Bayes nearest neighbour): every RootSIFT
+   descriptor of a photo finds its 50 nearest descriptors among all training photos of the species (faiss-cpu IVF).
+   Each descriptor votes for gallery photos/animals among its 10 nearest gallery descriptors, weighted by how much
+   closer they are than the 11th ("background") neighbour. Scores per animal: identity-level, image-level (best single
+   photo), strict K=3, background-suppressed (margin to the nearest *other* animal, so keypoints shared by several
+   animals count ~0) and a cross-animal ratio test. The split's gallery is masked at scoring time and the query never
+   matches itself, so validation stays leak-free.
+2. **LNBNN candidates**: the top 5 animals by image-level LNBNN that neither V2 nor our retrieval proposed become extra
+   candidate rows, so `reorder_known` and the expected-AP layer can promote them.
+3. **LNBNN-guided SIFT with a camera-trap background check** (`sift_bg.py`): for the candidates that matter (V2's top 3,
+   LNBNN's top 3, our SIFT top 3, all new rows) the 2 best LNBNN photos and 2 best cosine photos are verified with the
+   same RANSAC matcher. Matches with almost no rotation (< 0.5 deg) whose inliers cover a small patch (< 0.25 of the
+   photo) are static scenery/overlays from the same camera, not the animal, and count as 0 ("clean" inliers).
+4. **More gallery-fitted similarity spaces** (`v34_extra.py`): full 2152-dim
+   within-identity whitening, PCA(512)-LDA, a hubness-corrected cosine (minus each gallery photo's mean similarity to
+   other animals) and k-reciprocal re-ranking; per-candidate similarity/rank/gap features, and the top 3 animals in the
+   whitened and LDA spaces become candidates too. Plus a transductive neighbour feature: how strongly the 5 most
+   similar other query photos match the candidate by LNBNN (no labels).
+5. **Decision** (`exp_v34.py`, `build_v34.py`): v30's LightGBM models with these features added. Three rules are
+   compared per species against v30 on the same 10 splits with identity-grouped folds and two seed sets; a rule is
+   used only if it improves the mean on both seed sets and at least 4 of 5 splits each (fixed before running),
+   otherwise that species keeps v30 exactly. The choice is written to `v34_choice.json` and read by the build.
+
+Results (`exp_v34.py`, same 10 test-like splits, identity-grouped folds; v30 recomputed in the same run and
+reproduced byte-for-byte): truth among candidates for known queries 0.9597 -> 0.9662; P(new) AUC 0.9396 -> 0.9431.
+
+| Species | rule chosen | v30 | v34 (seeds 0-2) | splits improved | fresh seeds 3-5 |
+|---|---|---|---|---|---|
+| Leopard | expected-AP layer, no new-first | 0.8917 | 0.9025 (+0.0108) | 5/5 (worst +0.0070) | +0.0101, 5/5 |
+| Hyena | expected-AP layer with new-first | 0.8575 | 0.8618 (+0.0042) | 5/5 (worst +0.0015) | +0.0023, 4/5 |
+
+On the test set the first answer changes for 74 of 1,574 leopards and 49 of 1,217 hyenas (`submission_v34.csv`).
+Run with LNBNN_NPROBE=16 (the default).
+
+Steps 11-14 of `run_v3.sh`. Extra requirement: `faiss-cpu` (classical nearest-neighbour search on the provided descriptors).
+
 ## Lessons recorded during development
 * Evaluation leak: simulated splits reuse the same photos; split-grouped cross-validation let the ranker memorise
   photos. Identity-grouped folds fixed it (see `hardeval.py`, `oof.py`). Only leak-free results are reported here.
@@ -78,4 +120,5 @@ The final step checks 2,791 rows in test order, five distinct labels per image a
 ## Compliance
 Only the provided global descriptors, SIFT keypoints/descriptors, species and viewpoint are used; no images,
 external data or pretrained models. Models: PCA, nearest-neighbour retrieval, scratch-trained MLP, LightGBM,
-SIFT ratio-test matching and RANSAC (OpenCV only for matching/verification of the provided keypoints).
+SIFT ratio-test matching and RANSAC (OpenCV only for matching/verification of the provided keypoints), and (v34) LNBNN
+nearest-neighbour keypoint voting with faiss-cpu on the provided descriptors.

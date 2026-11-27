@@ -60,3 +60,10 @@ known animals re-ordered by P(animal | known) for both species (hyenas keep V2's
 with identity-grouped folds on the same splits: +0.0031 to +0.0039 MAP@5 per species over v13, 5/5 splits for both
 species on two seed sets (`V3/exp_v30.py`). Generator: `V3/build_v30.py` (run order in `V3/run_v3.sh`).
 v30 received a **public Kaggle score of 0.86376**.
+
+**v34** adds keypoint and descriptor evidence to the decision layer: LNBNN one-vs-many matching of the provided SIFT descriptors (with LNBNN candidates
+and a camera-trap background check on RANSAC matches), plus gallery-fitted within-identity whitening, PCA-LDA,
+hubness-corrected cosine and k-reciprocal re-ranking as extra candidate features. Validated on the same splits:
+leopards +0.0108 / +0.0101 MAP@5 over v30 (5/5 splits on both seed sets), hyenas +0.0042 / +0.0023 (5/5, 4/5)
+(`V3/exp_v34.py`). Generator: `V3/build_v34.py` (steps 11-14 of `V3/run_v3.sh`).
+v34 received a **public Kaggle score of 0.86902** (final submission).

@@ -1,8 +1,8 @@
 # Kaggle submissions
 
-All 33 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
+All 34 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
 with its version and submission date (`sh tag_submissions.sh` creates the tags). The final submission is
-**v30** (`V3/submission_v30.csv`, public MAP@5 0.86376).
+**v34** (`V3/submission_v34.csv`, public MAP@5 0.86902).
 
 | # | Submitted | Member | Kaggle file | Public | File in repository | Code | Tag |
 |---|---|---|---|---|---|---|---|
@@ -33,12 +33,13 @@ with its version and submission date (`sh tag_submissions.sh` creates the tags).
 | 25 | 2026-11-25 13:56 | Shashank Kumar | `submission_v16_leopard_novelty.csv` | 0.86349 | `experiments/shashank/submissions/submission_v16_leopard_novelty.csv` | experiments/shashank/work/v16_first_choice_release.py | `shashank-v16_leopard_novelty-2026-11-25` |
 | 26 | 2026-11-25 17:09 | Namish Batra | `submission_v27.csv` | 0.85665 | `experiments/namish/submissions/submission_v27.csv` | scratch/build_v27.py: hyena re-order + cluster vote | `namish-v27-2026-11-25` |
 | 27 | 2026-11-25 18:04 | Namish Batra | `submission_v28.csv` | 0.86253 | `experiments/namish/submissions/submission_v28.csv` | work/build_v28.py: layer without new-first moves | `namish-v28-2026-11-25` |
-| 28 | 2026-11-26 11:26 | Namish Batra | `submission_v30.csv` | 0.86376 | `V3/submission_v30.csv` | **V3 (final)**: V3/build_v30.py | `v30-2026-11-26` |
+| 28 | 2026-11-26 11:26 | Namish Batra | `submission_v30.csv` | 0.86376 | `V3/submission_v30.csv` | V3 (v30): V3/build_v30.py | `v30-2026-11-26` |
 | 29 | 2026-11-26 14:38 | Namish Batra | `submission_v32.csv` | 0.86277 | `experiments/namish/submissions/submission_v32.csv` | v3_variants/build_v32.py: leopards without base-retrieval features | `namish-v32-2026-11-26` |
 | 30 | 2026-11-26 14:39 | Namish Batra | `submission_v31.csv` | 0.85831 | `experiments/namish/submissions/submission_v31.csv` | work/build_v30.py (writes v30 and v31): hyena known/new decisions | `namish-v31-2026-11-26` |
 | 31 | 2026-11-26 | Shashank Kumar | `submission_v4_testmix.csv` | 0.86321 | `experiments/shashank/submissions/submission_v4_testmix.csv` | experiments/shashank/v3_variants/build_w.py + build_final.py: test-mix weighted leopard layer | `shashank-v4_testmix-2026-11-26` |
 | 32 | 2026-11-27 | Shashank Kumar | `submission_v5_linked_pooling.csv` | 0.86321 | `experiments/shashank/submissions/submission_v5_linked_pooling.csv` | experiments/shashank/v3_variants/build_pool.py: linked-photo pooling | `shashank-v5_linked_pooling-2026-11-27` |
 | 33 | 2026-11-27 | Shashank Kumar | `submission_v5c_plus_shashank_line.csv` | 0.86327 | `experiments/shashank/submissions/submission_v5c_plus_shashank_line.csv` | experiments/shashank/v3_variants/make_v5b.py + make_v5c.py | `shashank-v5c_plus_shashank_line-2026-11-27` |
+| 34 | 2026-11-27 | Namish Batra | `submission_v34.csv` | 0.86902 | `V3/submission_v34.csv` | **V3 (final)**: V3/build_v34.py (LNBNN + extra similarity spaces) | `v34-2026-11-27` |
 
 The `experiments/` folder holds the experimental uploads of Namish (`experiments/namish`, see `experiments/README.md`)
 and Shashank (`experiments/shashank`, see `experiments/shashank/README.md`), with the development code that produced them.

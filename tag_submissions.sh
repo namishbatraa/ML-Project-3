@@ -40,4 +40,6 @@ t shashank-v16_leopard_novelty-2026-11-25 $SH "Kaggle submission 2026-11-25 13:5
 t shashank-v4_testmix-2026-11-26 $SH "Kaggle submission 2026-11-26, submission_v4_testmix.csv, public MAP@5 0.86321 (Shashank Kumar)"
 t shashank-v5_linked_pooling-2026-11-27 $SH "Kaggle submission 2026-11-27, submission_v5_linked_pooling.csv, public MAP@5 0.86321 (Shashank Kumar)"
 t shashank-v5c_plus_shashank_line-2026-11-27 $SH "Kaggle submission 2026-11-27, submission_v5c_plus_shashank_line.csv, public MAP@5 0.86327 (Shashank Kumar)"
+V34=$(git log -1 --format=%H origin/main -- V3/submission_v34.csv)
+t v34-2026-11-27 $V34 "Kaggle submission 2026-11-27, submission_v34.csv, public MAP@5 0.86902 (Namish Batra)"
 [ -z "$NEWTAGS" ] || git push origin $NEWTAGS
