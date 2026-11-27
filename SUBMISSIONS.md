@@ -1,8 +1,8 @@
 # Kaggle submissions
 
-All 34 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
+All 35 uploads of team Nashta, from the Kaggle submissions page (times in IST). Each is tagged in this repository
 with its version and submission date (`sh tag_submissions.sh` creates the tags). The final submission is
-**v34** (`V3/submission_v34.csv`, public MAP@5 0.86902).
+**v34p** (`V3/submission_v34p_viewpoint_pooling.csv`, public MAP@5 0.87449).
 
 | # | Submitted | Member | Kaggle file | Public | File in repository | Code | Tag |
 |---|---|---|---|---|---|---|---|
@@ -39,7 +39,8 @@ with its version and submission date (`sh tag_submissions.sh` creates the tags).
 | 31 | 2026-11-26 | Shashank Kumar | `submission_v4_testmix.csv` | 0.86321 | `experiments/shashank/submissions/submission_v4_testmix.csv` | experiments/shashank/v3_variants/build_w.py + build_final.py: test-mix weighted leopard layer | `shashank-v4_testmix-2026-11-26` |
 | 32 | 2026-11-27 | Shashank Kumar | `submission_v5_linked_pooling.csv` | 0.86321 | `experiments/shashank/submissions/submission_v5_linked_pooling.csv` | experiments/shashank/v3_variants/build_pool.py: linked-photo pooling | `shashank-v5_linked_pooling-2026-11-27` |
 | 33 | 2026-11-27 | Shashank Kumar | `submission_v5c_plus_shashank_line.csv` | 0.86327 | `experiments/shashank/submissions/submission_v5c_plus_shashank_line.csv` | experiments/shashank/v3_variants/make_v5b.py + make_v5c.py | `shashank-v5c_plus_shashank_line-2026-11-27` |
-| 34 | 2026-11-27 | Namish Batra | `submission_v34.csv` | 0.86902 | `V3/submission_v34.csv` | **V3 (final)**: V3/build_v34.py (LNBNN + extra similarity spaces) | `v34-2026-11-27` |
+| 34 | 2026-11-27 | Namish Batra | `submission_v34.csv` | 0.86902 | `V3/submission_v34.csv` | V3: V3/build_v34.py (LNBNN + extra similarity spaces) | `v34-2026-11-27` |
+| 35 | 2026-11-27 | Shashank Kumar | `submission_v34p_viewpoint_pooling.csv` | 0.87449 | `V3/submission_v34p_viewpoint_pooling.csv` | **V3 (final)**: V3/build_v34p.py (v34 + viewpoint coverage + linked-photo pooling) | `v34p-2026-11-27` |
 
 The `experiments/` folder holds the experimental uploads of Namish (`experiments/namish`, see `experiments/README.md`)
 and Shashank (`experiments/shashank`, see `experiments/shashank/README.md`), with the development code that produced them.

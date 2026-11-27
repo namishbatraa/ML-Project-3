@@ -1,7 +1,7 @@
 # V3: V2 portfolio model + verified-evidence decision layer
 
-**Latest V3 submission: v34, public Kaggle MAP@5 0.86902** (`submission_v34.csv`, 2026-11-27).
-Previous: v30, 0.86376 (`submission_v30.csv`, 2026-11-26).
+**Latest V3 submission: v34p, public Kaggle MAP@5 0.87449** (`submission_v34p_viewpoint_pooling.csv`, 2026-11-27).
+Previous: v34, 0.86902 (`submission_v34.csv`, 2026-11-27); v30, 0.86376 (`submission_v30.csv`, 2026-11-26).
 First V3 submission: v13, 0.86279 (`submission_v13.csv`, 2026-11-23). V2 alone: 0.85819.
 
 ## Idea
@@ -98,7 +98,7 @@ Run with LNBNN_NPROBE=16 (the default).
 
 Steps 11-14 of `run_v3.sh`. Extra requirement: `faiss-cpu` (classical nearest-neighbour search on the provided descriptors).
 
-## v34p: viewpoint coverage and linked-photo pooling on top of v34
+## v34p: viewpoint coverage and linked-photo pooling on top of v34 (public 0.87449)
 Two additions to v34, both from Shashank's experiments (`experiments/shashank`):
 
 1. **Viewpoint coverage** (`vpfeat.py`). For each candidate:

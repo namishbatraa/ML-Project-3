@@ -11,7 +11,8 @@ For each test photo of a spotted hyena or a leopard, rank up to five training id
 | V2 | 0.85819 | `V2/` | Portfolio of feature-only specialists |
 | V3 (v13) | 0.86279 | `V3/` | Verified-evidence decision layer on V2 |
 | V3 (v30) | 0.86376 | `V3/` | Regularised layer, known animals re-ordered |
-| **V3 (v34, final)** | **0.86902** | `V3/` | + LNBNN keypoint matching and extra similarity spaces |
+| V3 (v34) | 0.86902 | `V3/` | + LNBNN keypoint matching and extra similarity spaces |
+| **V3 (v34p, final)** | **0.87449** | `V3/` | + viewpoint coverage and pooling over linked test photos |
 
 Also in this repository: `report.ipynb` (report notebook), `SUBMISSIONS.md` (every Kaggle upload, with tags),
 `CONTRIBUTIONS.md` (who did what), `experiments/` (experimental uploads and their code).
@@ -82,4 +83,17 @@ descriptors (with LNBNN candidates and a camera-trap background check on RANSAC 
 within-identity whitening, PCA-LDA, hubness-corrected cosine and k-reciprocal re-ranking as extra candidate features. Validated on the same splits:
 leopards +0.0108 / +0.0101 MAP@5 over v30 (5/5 splits on both seed sets), hyenas +0.0042 / +0.0023 (5/5, 4/5)
 (`V3/exp_v34.py`). Generator: `V3/build_v34.py` (steps 11-14 of `V3/run_v3.sh`).
-v34 received a **public Kaggle score of 0.86902** (final submission).
+v34 received a **public Kaggle score of 0.86902**.
+
+**v34p** adds two pieces from Shashank's experiments on top of v34:
+
+- viewpoint-coverage features: does each candidate's catalogue show the query's viewpoint and flank?
+- pooling of P(new) and P(animal) over strongly linked test photos (>= 15 SIFT inliers or global cosine >= 0.5).
+
+Validated on the same splits:
+
+- leopards +0.0031 / +0.0034 MAP@5 over v34 (5/5 splits on both seed sets);
+- hyenas +0.0059 / +0.0072 (5/5, 4/5).
+
+Validation: `V3/exp_v34p.py`. Generator: `V3/build_v34p.py` (steps 15-16 of `V3/run_v3.sh`).
+v34p received a **public Kaggle score of 0.87449** (final submission).
