@@ -4,3 +4,4 @@ scipy
 scikit-learn
 lightgbm
 opencv-python
+faiss-cpu
